@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <polygon points="214.600,190.500 214.600,200.500 205.940,205.500 205.940,195.500" fill="#9abfe5" data-gg-layer="body" data-gg-role="accent"/>
+  <polygon points="214.600,190.500 214.600,200.500 205.940,205.500 205.940,195.500" fill="#17283b" data-gg-layer="shade" opacity="0.22"/>
+  <polygon points="119.340,145.500 205.940,195.500 205.940,205.500 119.340,155.500" fill="#9abfe5" data-gg-layer="body" data-gg-role="accent"/>
+  <polygon points="128.000,140.500 214.600,190.500 205.940,195.500 119.340,145.500" fill="#9abfe5" data-gg-layer="body" data-gg-role="accent"/>
+  <polygon points="128.000,140.500 214.600,190.500 205.940,195.500 119.340,145.500" fill="#ffffff" data-gg-layer="highlight" opacity="0.42"/>
+  <polygon points="136.660,145.500 136.660,155.500 50.060,205.500 50.060,195.500" fill="#c7d3df" data-gg-layer="body" data-gg-role="metal"/>
+  <polygon points="136.660,145.500 136.660,155.500 50.060,205.500 50.060,195.500" fill="#17283b" data-gg-layer="shade" opacity="0.22"/>
+  <polygon points="41.400,190.500 50.060,195.500 50.060,205.500 41.400,200.500" fill="#c7d3df" data-gg-layer="body" data-gg-role="metal"/>
+  <polygon points="128.000,140.500 136.660,145.500 50.060,195.500 41.400,190.500" fill="#c7d3df" data-gg-layer="body" data-gg-role="metal"/>
+  <polygon points="128.000,140.500 136.660,145.500 50.060,195.500 41.400,190.500" fill="#ffffff" data-gg-layer="highlight" opacity="0.42"/>
+  <polygon points="136.660,55.500 136.660,155.500 128.000,160.500 128.000,60.500" fill="#b3c2d1" data-gg-layer="body" data-gg-role="frame"/>
+  <polygon points="136.660,55.500 136.660,155.500 128.000,160.500 128.000,60.500" fill="#17283b" data-gg-layer="shade" opacity="0.22"/>
+  <polygon points="119.340,55.500 128.000,60.500 128.000,160.500 119.340,155.500" fill="#b3c2d1" data-gg-layer="body" data-gg-role="frame"/>
+  <polygon points="128.000,50.500 136.660,55.500 128.000,60.500 119.340,55.500" fill="#b3c2d1" data-gg-layer="body" data-gg-role="frame"/>
+  <polygon points="128.000,50.500 136.660,55.500 128.000,60.500 119.340,55.500" fill="#ffffff" data-gg-layer="highlight" opacity="0.42"/>
+</svg>

@@ -10,10 +10,9 @@ The Nx projects are `core`, `assets`, `react`, `angular`, `cli`, `catalog`,
 `pnpm nx serve <project>`. Use `pnpm nx graph` for the interactive graph or
 `pnpm nx graph --file=dist/project-graph.html` for a file.
 
-The next task, GG-002, starts from the existing design system tokens and
-primitive specifications. The generate, validate, and optimize scripts belong
-to the SVG pipeline work. Change source and regenerate derived output once
-that pipeline exists.
+Run `pnpm generate` to regenerate the [Aeris primitive fixtures](../design-system/fixtures/README.md)
+from the authoring source and shared tokens. GG-003 extends generation with
+the asset pipeline and adds validation and optimization.
 
 Work on `gg/<id>-slug`, review the diff, update the task status and handoff, and
 commit the task changes with its ID. Publication requires owner approval.

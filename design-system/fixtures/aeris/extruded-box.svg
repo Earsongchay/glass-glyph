@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <polygon points="219.796,105.000 219.796,169.000 143.588,213.000 143.588,149.000" fill="#94a3b8" data-gg-layer="body" data-gg-role="frame"/>
+  <polygon points="219.796,105.000 219.796,169.000 143.588,213.000 143.588,149.000" fill="#17283b" data-gg-layer="shade" opacity="0.22"/>
+  <polygon points="36.204,87.000 143.588,149.000 143.588,213.000 36.204,151.000" fill="#94a3b8" data-gg-layer="body" data-gg-role="frame"/>
+  <polygon points="112.412,43.000 219.796,105.000 143.588,149.000 36.204,87.000" fill="#94a3b8" data-gg-layer="body" data-gg-role="frame"/>
+  <polygon points="112.412,43.000 219.796,105.000 143.588,149.000 36.204,87.000" fill="#ffffff" data-gg-layer="highlight" opacity="0.42"/>
+</svg>
