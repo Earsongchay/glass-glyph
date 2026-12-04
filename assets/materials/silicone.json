@@ -1,0 +1,21 @@
+{
+  "id": "silicone",
+  "label": "Silicone",
+  "category": "materials",
+  "tags": ["silicone", "sealant", "caulk", "bead"],
+  "aliases": [],
+  "source": "assets/materials/silicone.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "accent",
+  "roles": ["accent", "glass", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

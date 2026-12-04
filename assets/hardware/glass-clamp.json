@@ -1,0 +1,21 @@
+{
+  "id": "glass-clamp",
+  "label": "Glass clamp",
+  "category": "hardware",
+  "tags": ["clamp", "fitting", "glass", "railing"],
+  "aliases": [],
+  "source": "assets/hardware/glass-clamp.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["glass", "hardware", "metal", "rubber"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "silicone-gun",
+  "label": "Silicone gun",
+  "category": "tools",
+  "tags": ["silicone", "caulking", "applicator", "gun"],
+  "aliases": [],
+  "source": "assets/tools/silicone-gun.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "accent",
+  "roles": ["accent", "hardware", "metal", "rubber"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "insulated-glass",
+  "label": "Insulated glass",
+  "category": "materials",
+  "tags": ["glass", "insulated", "double-glazing", "igu"],
+  "aliases": [],
+  "source": "assets/materials/insulated-glass.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["glass", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "spirit-level",
+  "label": "Spirit level",
+  "category": "tools",
+  "tags": ["level", "bubble", "alignment", "spirit"],
+  "aliases": [],
+  "source": "assets/tools/spirit-level.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "frame",
+  "roles": ["accent", "frame", "glass", "hardware", "rubber"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

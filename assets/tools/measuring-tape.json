@@ -1,0 +1,21 @@
+{
+  "id": "measuring-tape",
+  "label": "Measuring tape",
+  "category": "tools",
+  "tags": ["tape", "measure", "length", "marking"],
+  "aliases": [],
+  "source": "assets/tools/measuring-tape.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "accent",
+  "roles": ["accent", "hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

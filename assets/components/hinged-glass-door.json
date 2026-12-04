@@ -1,0 +1,21 @@
+{
+  "id": "hinged-glass-door",
+  "label": "Hinged glass door",
+  "category": "components",
+  "tags": ["door", "hinged", "frameless", "glass"],
+  "aliases": [],
+  "source": "assets/components/hinged-glass-door.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["glass", "hardware", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

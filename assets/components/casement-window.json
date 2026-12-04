@@ -1,0 +1,21 @@
+{
+  "id": "casement-window",
+  "label": "Casement window",
+  "category": "components",
+  "tags": ["window", "casement", "hinged", "sash"],
+  "aliases": [],
+  "source": "assets/components/casement-window.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "frame",
+  "roles": ["frame", "glass", "hardware", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

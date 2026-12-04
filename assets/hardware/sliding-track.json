@@ -1,0 +1,21 @@
+{
+  "id": "sliding-track",
+  "label": "Sliding track",
+  "category": "hardware",
+  "tags": ["track", "rail", "sliding", "guide"],
+  "aliases": [],
+  "source": "assets/hardware/sliding-track.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

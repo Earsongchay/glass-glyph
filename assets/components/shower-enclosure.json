@@ -1,0 +1,21 @@
+{
+  "id": "shower-enclosure",
+  "label": "Shower enclosure",
+  "category": "components",
+  "tags": ["shower", "bathroom", "enclosure", "glass"],
+  "aliases": [],
+  "source": "assets/components/shower-enclosure.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["glass", "hardware", "metal", "primary"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

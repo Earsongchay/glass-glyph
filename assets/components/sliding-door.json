@@ -1,0 +1,21 @@
+{
+  "id": "sliding-door",
+  "label": "Sliding door",
+  "category": "components",
+  "tags": ["door", "sliding", "patio", "glazing"],
+  "aliases": [],
+  "source": "assets/components/sliding-door.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "frame",
+  "roles": ["frame", "glass", "hardware", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

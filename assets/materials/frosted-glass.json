@@ -1,0 +1,21 @@
+{
+  "id": "frosted-glass",
+  "label": "Frosted glass",
+  "category": "materials",
+  "tags": ["glass", "frosted", "obscure", "privacy"],
+  "aliases": [],
+  "source": "assets/materials/frosted-glass.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["glass"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

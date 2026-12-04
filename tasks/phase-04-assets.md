@@ -1,7 +1,7 @@
 # Phase 04-assets
 
 ## GG-005 — Reference and initial collection
-Status: IN PROGRESS (reference style approved by owner; 5/50 drafted, none promoted to approved)
+Status: IN PROGRESS (50/50 distinct glyphs authored as `review` drafts; 0/50 approved, so not DONE)
 Dependencies: 002,003,004
 Context: AGENTS.md; specs/product-spec.md; docs/asset-creation-guide.md; design-system/quality-checklist.md
 Implementation: Create five reference glyphs, obtain review, then batches of remaining 45; track each review and provenance separately.
@@ -10,5 +10,7 @@ Acceptance: 50 approved distinct glyphs; if review pending mark blocked, not don
 Handoff: record changed files, actual test results, blockers and commit SHA. Do not mark complete without implementation.
 Progress: five reference glyphs authored as original vectors with status `review` (sliding-window, clear-glass, glass-cutter, door-hinge, cutting-table) via `packages/assets/authoring/reference-assets.ts`; `node packages/assets/authoring/author-references.mjs` writes `assets/<category>/<id>.{svg,json}`. Not approved, so not in the public manifest.
 Evidence: `pnpm validate` (5 assets), `pnpm generate`, `pnpm nx test assets`, `pnpm nx run-many -t test` and `pnpm lint` pass. Previews were rendered locally via qlmanage at 384px for sliding-window, glass-cutter and cutting-table only; 48/96/128/256, dark background, recolor and multi-instance checks not yet run. Owner feedback round 1 applied after research: sliding-window interlock stile now sits inside the frame under the head; door-hinge opened flat with 3 round holes per leaf (new `screwHole` primitive); glass-cutter redrawn alone as a pencil-style cutter (ball end, knurled handle, neck, wheel head) with no glass sheet. Owner replied "u get my approval" (2026-12-04) after the revisions: recorded as approval of the reference style/direction for the five drafts. Assets stay `review` (not `approved`) because checklist evidence is still missing: 48/96/128/256 and dark-background renders, role recolor and multi-instance tests (need adapters), and the license gate. Promote per asset on an explicit `approve image <id>` once that evidence exists.
+Catalog batch: the remaining 45 glyphs (components 11, materials 9, tools 11, hardware 9, equipment 5) are authored in `packages/assets/authoring/catalog-assets.ts` with new primitives `rod` and `screwHole` plane "xy"; metadata roles are derived from geometry and every glyph is auto-fitted to the safe margin. All 50 match the product-spec catalog list and have unique ids. Local contact-sheet renders were inspected for every glyph; weakest, most likely to need owner revision: glass-running-pliers and glass-nippers (similar silhouettes), grinder, rubber-seal, tempered-glass vs clear-glass distinction. Evidence: `pnpm validate` (50), `pnpm generate`, `pnpm optimize` (50, max 31 KB), `pnpm nx run-many -t test`, `pnpm lint`, prettier check all pass.
+Remaining to reach DONE: owner review/approval per asset (45 new, 5 earlier), 48/96/128/256 and dark-background checks, recolor and multi-instance tests once adapters exist, license gate. Then promote to `approved` with reviewer provenance and regenerate the manifest.
 Blockers: promotion evidence listed above; license pending; 45 remaining assets not started, to follow after reference approval.
 

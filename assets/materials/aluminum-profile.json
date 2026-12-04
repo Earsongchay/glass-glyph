@@ -1,0 +1,21 @@
+{
+  "id": "aluminum-profile",
+  "label": "Aluminum profile",
+  "category": "materials",
+  "tags": ["aluminum", "profile", "extrusion", "frame"],
+  "aliases": [],
+  "source": "assets/materials/aluminum-profile.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "frame",
+  "roles": ["frame"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

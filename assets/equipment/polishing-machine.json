@@ -1,0 +1,21 @@
+{
+  "id": "polishing-machine",
+  "label": "Polishing machine",
+  "category": "equipment",
+  "tags": ["polisher", "edge", "polishing", "machine"],
+  "aliases": [],
+  "source": "assets/equipment/polishing-machine.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "frame",
+  "roles": ["accent", "frame", "hardware", "metal", "rubber"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

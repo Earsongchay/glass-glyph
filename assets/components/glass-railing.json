@@ -1,0 +1,21 @@
+{
+  "id": "glass-railing",
+  "label": "Glass railing",
+  "category": "components",
+  "tags": ["railing", "balustrade", "balcony", "glass"],
+  "aliases": [],
+  "source": "assets/components/glass-railing.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["glass", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

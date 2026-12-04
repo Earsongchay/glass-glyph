@@ -1,0 +1,21 @@
+{
+  "id": "corner-connector",
+  "label": "Corner connector",
+  "category": "hardware",
+  "tags": ["corner", "connector", "frame", "joint"],
+  "aliases": [],
+  "source": "assets/hardware/corner-connector.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "hardware",
+  "roles": ["frame", "hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

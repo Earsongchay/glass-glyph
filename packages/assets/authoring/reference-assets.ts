@@ -13,9 +13,10 @@ export type ReferenceAsset = {
   label: string;
   category: string;
   tags: string[];
-  roles: string[];
+  roles?: string[];
   primaryRole: string;
-  supportsGlassOpacity: boolean;
+  supportsGlassOpacity?: boolean;
+  fit?: boolean;
   geometry: Geometry;
 };
 
@@ -123,8 +124,35 @@ export const referenceAssets: ReferenceAsset[] = [
   },
 ];
 
+function fitGeometry(geometry: Geometry): Geometry {
+  const points = geometry.flatMap((polygon) => polygon.points);
+  const xs = points.map(([x]) => x);
+  const ys = points.map(([, y]) => y);
+  const size = Math.max(
+    Math.max(...xs) - Math.min(...xs),
+    Math.max(...ys) - Math.min(...ys),
+  );
+  const scale = 216 / size;
+  return geometry.map((polygon) => ({
+    ...polygon,
+    points: polygon.points.map(([x, y]) => [x * scale, y * scale] as const),
+  }));
+}
+
 export function renderReference(asset: ReferenceAsset) {
-  const svg = renderSvg(asset.geometry, "aeris");
+  const geometry = asset.fit ? fitGeometry(asset.geometry) : asset.geometry;
+  const used = [
+    ...new Set(geometry.flatMap(({ role }) => (role ? [role] : []))),
+  ].sort();
+  const roles = asset.roles ?? used;
+  if (
+    !roles.includes(asset.primaryRole) ||
+    used.some((r) => !roles.includes(r))
+  )
+    throw new Error(`role mismatch ${asset.id}`);
+  const supportsGlassOpacity =
+    asset.supportsGlassOpacity ?? roles.includes("glass");
+  const svg = renderSvg(geometry, "aeris");
   const metadata = {
     id: asset.id,
     label: asset.label,
@@ -135,8 +163,8 @@ export function renderReference(asset: ReferenceAsset) {
     viewBox: [0, 0, 256, 256],
     styleVersion: 1,
     primaryRole: asset.primaryRole,
-    roles: asset.roles,
-    supportsGlassOpacity: asset.supportsGlassOpacity,
+    roles,
+    supportsGlassOpacity,
     supportsShadow: true,
     status: "review",
     provenance: {

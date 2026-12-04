@@ -1,0 +1,21 @@
+{
+  "id": "grinder",
+  "label": "Grinder",
+  "category": "tools",
+  "tags": ["grinder", "angle-grinder", "polishing", "power-tool"],
+  "aliases": [],
+  "source": "assets/tools/grinder.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "accent",
+  "roles": ["accent", "hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

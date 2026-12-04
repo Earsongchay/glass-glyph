@@ -1,0 +1,21 @@
+{
+  "id": "washing-machine",
+  "label": "Washing machine",
+  "category": "equipment",
+  "tags": ["washer", "washing", "conveyor", "machine"],
+  "aliases": [],
+  "source": "assets/equipment/washing-machine.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "frame",
+  "roles": ["accent", "frame", "glass", "hardware", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

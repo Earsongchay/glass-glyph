@@ -1,7 +1,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { referenceAssets, renderReference } from "./reference-assets.ts";
+import { catalogAssets } from "./catalog-assets.ts";
 
-for (const asset of referenceAssets) {
+const all = [...referenceAssets, ...catalogAssets];
+for (const asset of all) {
   const { svg, metadata } = renderReference(asset);
   const dir = new URL(`../../../assets/${asset.category}/`, import.meta.url);
   await mkdir(dir, { recursive: true });
@@ -11,4 +13,4 @@ for (const asset of referenceAssets) {
     JSON.stringify(metadata, null, 2) + "\n",
   );
 }
-console.log(`Authored ${referenceAssets.length} reference assets`);
+console.log(`Authored ${all.length} assets`);

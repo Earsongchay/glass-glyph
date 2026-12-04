@@ -1,0 +1,21 @@
+{
+  "id": "drill",
+  "label": "Drill",
+  "category": "tools",
+  "tags": ["drill", "power-tool", "drilling", "cordless"],
+  "aliases": [],
+  "source": "assets/tools/drill.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "accent",
+  "roles": ["accent", "hardware", "metal", "rubber"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

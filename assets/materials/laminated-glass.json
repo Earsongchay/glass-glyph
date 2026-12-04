@@ -1,0 +1,21 @@
+{
+  "id": "laminated-glass",
+  "label": "Laminated glass",
+  "category": "materials",
+  "tags": ["glass", "laminated", "interlayer", "safety"],
+  "aliases": [],
+  "source": "assets/materials/laminated-glass.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["accent", "glass"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

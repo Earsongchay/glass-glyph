@@ -1,0 +1,21 @@
+{
+  "id": "caliper",
+  "label": "Caliper",
+  "category": "tools",
+  "tags": ["caliper", "measure", "thickness", "vernier"],
+  "aliases": [],
+  "source": "assets/tools/caliper.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

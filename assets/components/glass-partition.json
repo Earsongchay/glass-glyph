@@ -1,0 +1,21 @@
+{
+  "id": "glass-partition",
+  "label": "Glass partition",
+  "category": "components",
+  "tags": ["partition", "wall", "office", "glass"],
+  "aliases": [],
+  "source": "assets/components/glass-partition.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["glass", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

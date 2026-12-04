@@ -236,7 +236,7 @@ export function suctionCup(
 export function screwHole(
   radius: number,
   [x, y, z]: Position,
-  plane: "xz" | "yz" = "xz",
+  plane: "xz" | "yz" | "xy" = "xz",
   role: Role = "hardware",
 ): Geometry {
   positive(radius);
@@ -245,10 +245,50 @@ export function screwHole(
       const angle = (index * Math.PI) / 10;
       const u = radius * Math.cos(angle);
       const v = radius * Math.sin(angle);
+      if (plane === "xy") return [x + u, y + v, z];
       return plane === "xz" ? [x + u, y, z + v] : [x, y + u, z + v];
     }),
     role,
   );
+}
+
+export function rod(
+  axis: "x" | "y",
+  radius: number,
+  length: number,
+  role: Role = "hardware",
+  [x, y, z]: Position = [0, 0, 0],
+): Geometry {
+  positive(radius, length);
+  const steps = 16;
+  const ring = (offset: number, angle: number): Position => {
+    const u = radius * Math.cos(angle);
+    const v = radius * Math.sin(angle);
+    return axis === "x"
+      ? [x + offset, y + u, z + v]
+      : [x + u, y + offset, z + v];
+  };
+  const faces = Array.from({ length: steps }, (_, index) => {
+    const a = (index * 2 * Math.PI) / steps;
+    const b = ((index + 1) * 2 * Math.PI) / steps;
+    const mid = (a + b) / 2;
+    const c = Math.cos(mid);
+    const s = Math.sin(mid);
+    // The visible half faces the positive x, y and z viewing direction.
+    if (c + s <= 0) return [];
+    const face = [ring(0, a), ring(0, b), ring(length, b), ring(length, a)];
+    if (s > 0.5) return litFace(face, role, "highlight");
+    if (s < -0.2 || (axis === "y" && c > 0.5))
+      return litFace(face, role, "shade");
+    return materialFace(face, role);
+  }).flat();
+  const cap = Array.from({ length: steps }, (_, index) =>
+    ring(length, (index * 2 * Math.PI) / steps),
+  );
+  return [
+    ...faces,
+    ...(axis === "x" ? litFace(cap, role, "shade") : materialFace(cap, role)),
+  ];
 }
 
 export function bevel(

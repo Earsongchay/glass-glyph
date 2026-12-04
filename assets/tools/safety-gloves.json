@@ -1,0 +1,21 @@
+{
+  "id": "safety-gloves",
+  "label": "Safety gloves",
+  "category": "tools",
+  "tags": ["gloves", "ppe", "protection", "hands"],
+  "aliases": [],
+  "source": "assets/tools/safety-gloves.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "accent",
+  "roles": ["accent", "hardware", "rubber"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

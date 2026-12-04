@@ -1,0 +1,21 @@
+{
+  "id": "straight-edge",
+  "label": "Straight edge",
+  "category": "tools",
+  "tags": ["ruler", "straight-edge", "guide", "cutting"],
+  "aliases": [],
+  "source": "assets/tools/straight-edge.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["hardware", "metal", "rubber"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

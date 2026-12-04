@@ -9,6 +9,7 @@ import {
   materialFace,
   reflection,
   renderSvg,
+  rod,
   screwHole,
   rubberGasket,
   suctionCup,
@@ -29,6 +30,10 @@ const fixtures = {
   fastener: fastener(52, 26),
   "rubber-gasket": rubberGasket(156, 134, 10, 8),
   "suction-cup": suctionCup(82, 62),
+  rod: [
+    ...rod("x", 20, 120, "metal"),
+    ...rod("y", 14, 80, "hardware", [30, 10, 60]),
+  ],
   "screw-hole": [
     ...extrudedBox(120, 6, 90, "metal"),
     ...screwHole(14, [60, 6.2, 45]),
