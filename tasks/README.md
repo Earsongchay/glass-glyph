@@ -3,7 +3,7 @@
 ## Quick commands
 From a Codex or Claude Code session opened at the repository root, type `implement task GG-001` or `implement next task`. The shared [AGENTS.md](../AGENTS.md) protocol handles task discovery, dependencies, context, implementation, tests, status and local commit. Each command executes only one task. `review task GG-001` is review-only. Start a new session for the next task when useful.
 
-GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 is in progress: reference subset approved, remaining glyphs awaiting review. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
+GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 is complete (50 V1 glyphs approved). GG-006 to GG-010 are complete. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
 
 | ID | Task | Dependencies | Status |
 |---|---|---|---|
