@@ -12,7 +12,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-003 | [Secure SVG pipeline](phase-03-pipeline.md) | 001,002 | DONE |
 | GG-004 | [Registry and resolver](phase-04-core.md) | 003 | DONE |
 | GG-005 | [Reference and initial collection](phase-04-assets.md) | 002,003,004 | IN PROGRESS (5 reference glyphs approved; 74 drafts awaiting review) |
-| GG-006 | [React adapter](phase-05-adapters.md) | 004, reference subset of 005 | READY |
+| GG-006 | [React adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
 | GG-007 | [Angular adapter](phase-05-adapters.md) | 004, reference subset of 005 | READY |
 | GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | TODO |
 | GG-009 | [CLI and author workflow](phase-06-cli.md) | 003,004 | TODO |

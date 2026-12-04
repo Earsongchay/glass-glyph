@@ -11,6 +11,7 @@ export default defineConfig({
     },
     rolldownOptions: {
       external: ["react", "react/jsx-runtime", "react/jsx-dev-runtime"],
+      output: { preserveModules: true },
     },
   },
 });
