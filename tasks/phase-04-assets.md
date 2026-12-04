@@ -1,7 +1,7 @@
 # Phase 04-assets
 
 ## GG-005 — Reference and initial collection
-Status: IN PROGRESS (reference subset of 5 approved; 74 more authored as `review` drafts incl. 29 GlassFlow extension glyphs; 45 of the 50 V1 glyphs await technical promotion, so not DONE)
+Status: DONE (50 V1 glyphs approved by owner; 29 GlassFlow extension drafts remain `review` outside V1)
 Dependencies: 002,003,004
 Context: AGENTS.md; specs/product-spec.md; docs/asset-creation-guide.md; design-system/quality-checklist.md
 Implementation: Create five reference glyphs, obtain review, then batches of remaining 45; track each review and provenance separately.
@@ -18,3 +18,4 @@ Current owner decision: “I approve all” covers the 45 remaining V1 designs i
 
 
 Catalog listing: the 74 pending glyphs have searchable SVG previews labeled Experimental, including the 29 GlassFlow extension glyphs. Framework exports still require approval. Catalog tests (7), TypeScript, Vite build, ESLint, and validation of all 79 assets passed.
+Completion (2026-12-04): owner explicitly confirmed approval of the corrected skylight in session, completing owner signoff for all 50 V1 glyphs. License recorded as private and proprietary. Recolor and multi-instance checks passed in GG-010 (packed React and Angular consumers render all 50; adapter specs). Re-run: `pnpm validate` (79 assets), `pnpm generate` (clean), `pnpm nx test assets` pass.
