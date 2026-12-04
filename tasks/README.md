@@ -11,10 +11,10 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-002 | [Design tokens and primitives](phase-02-design.md) | 001 | DONE |
 | GG-003 | [Secure SVG pipeline](phase-03-pipeline.md) | 001,002 | DONE |
 | GG-004 | [Registry and resolver](phase-04-core.md) | 003 | DONE |
-| GG-005 | [Reference and initial collection](phase-04-assets.md) | 002,003,004 | IN PROGRESS (5 reference glyphs approved; 74 drafts listed as Experimental in the catalog, awaiting review) |
+| GG-005 | [Reference and initial collection](phase-04-assets.md) | 002,003,004 | IN PROGRESS (5 reference glyphs approved; 74 drafts listed as Experimental; owner signed off on the 45 V1 drafts) |
 | GG-006 | [React adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
 | GG-007 | [Angular adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
 | GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | DONE |
 | GG-009 | [CLI and author workflow](phase-06-cli.md) | 003,004 | DONE |
-| GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | BLOCKED (GG-005 awaits V1 approvals) |
+| GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | BLOCKED (GG-005 awaits V1 promotion) |
 | GG-011 | [Release and deployment dry run](phase-08-release.md) | 010 | TODO |
