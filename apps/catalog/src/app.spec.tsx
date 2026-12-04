@@ -3,6 +3,7 @@ import { afterEach, expect, test, vi } from "vitest";
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { CatalogApp } from "./app";
+import { assets } from "./catalog";
 
 globalThis.IS_REACT_ACT_ENVIRONMENT = true;
 let root: Root | undefined;
@@ -35,12 +36,12 @@ function input(element: HTMLInputElement, value: string) {
 
 test("search filters glyphs and exposes a clearable empty state", () => {
   const view = mount();
-  expect(view.querySelectorAll(".glyph-card")).toHaveLength(5);
+  expect(view.querySelectorAll(".glyph-card")).toHaveLength(assets.length);
   input(view.querySelector('input[type="search"]')!, "nothing-matches");
   expect(view.querySelectorAll(".glyph-card")).toHaveLength(0);
   expect(view.textContent).toContain("No glyphs found");
   act(() => (view.querySelector(".empty button") as HTMLButtonElement).click());
-  expect(view.querySelectorAll(".glyph-card")).toHaveLength(5);
+  expect(view.querySelectorAll(".glyph-card")).toHaveLength(assets.length);
 });
 
 test("detail exposes supported controls, framework snippets and reset", () => {
@@ -79,4 +80,13 @@ test("palette changes reach the snippet and copy action", async () => {
     ).click();
   });
   expect(writeText).toHaveBeenCalledWith(expect.stringContaining("#123456"));
+});
+
+test("experimental glyphs have searchable preview cards without package links", () => {
+  const view = mount();
+  input(view.querySelector('input[type="search"]')!, "awning window");
+  const card = view.querySelector("article.glyph-card");
+  expect(card?.textContent).toContain("Experimental");
+  expect(card?.querySelector("img")?.getAttribute("src")).toBeTruthy();
+  expect(card?.querySelector("a")).toBeNull();
 });

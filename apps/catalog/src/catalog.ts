@@ -7,7 +7,38 @@ import {
   type MaterialRole,
 } from "@glassglyph/core";
 
-export const assets = registry.assets;
+type CatalogMetadata = Pick<
+  AssetRecord,
+  "id" | "label" | "tags" | "aliases"
+> & {
+  category: string;
+  source: string;
+  status: "draft" | "review" | "approved";
+};
+
+const metadata = import.meta.glob<CatalogMetadata>("../../../assets/*/*.json", {
+  import: "default",
+  eager: true,
+});
+const previews = import.meta.glob<string>("../../../assets/*/*.svg", {
+  query: "?url&no-inline",
+  import: "default",
+  eager: true,
+});
+
+export const assets = [
+  ...registry.assets.map((asset) => ({
+    ...asset,
+    experimental: false as const,
+  })),
+  ...Object.values(metadata)
+    .filter((asset) => asset.status === "draft" || asset.status === "review")
+    .map((asset) => ({
+      ...asset,
+      experimental: true as const,
+      preview: previews[`../../../${asset.source}`],
+    })),
+];
 export const categories = [
   ...new Set(assets.map((asset) => asset.category)),
 ].sort();

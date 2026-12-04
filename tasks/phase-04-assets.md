@@ -14,5 +14,7 @@ Catalog batch: the remaining 45 glyphs (components 11, materials 9, tools 11, ha
 GlassFlow extension (owner request, outside the 50 V1 acceptance): 29 further `review` drafts tagged `glassflow-extension` in `packages/assets/authoring/glassflow-assets.ts` (79 sources in total) so every GlassFlow starter component maps to a glyph; see docs/glassflow-seed.md. The owner must decide whether these ship in the V1 package or stay a separate extension, because the product spec fixes V1 at 50 approved assets.
 Reference approval (2026-12-04): owner confirmed approval of sliding-window, clear-glass, glass-cutter, door-hinge and cutting-table via explicit choice in session. Verified before promotion: renders at 48/96/128/256 on light (#f8fafc) and dark (#17283b) backgrounds show no clipping. They are now `approved` with reviewer "owner", in the manifest and registry (GlyphName union has 5 names). Recolor and multi-instance checks remain for the adapters (GG-006/GG-007).
 Remaining to reach DONE: owner review/approval per asset (45 new, 5 earlier), 48/96/128/256 and dark-background checks, recolor and multi-instance tests once adapters exist, license gate. Then promote to `approved` with reviewer provenance and regenerate the manifest.
-Blockers: promotion evidence listed above; license pending; 45 remaining assets not started, to follow after reference approval.
+Blockers: promotion evidence listed above; license pending; 45 authored V1 assets await review.
 
+
+Catalog listing: the 74 pending glyphs have searchable SVG previews labeled Experimental, including the 29 GlassFlow extension glyphs. Framework exports still require approval. Catalog tests (7), TypeScript, Vite build, ESLint, and validation of all 79 assets passed.

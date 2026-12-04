@@ -481,31 +481,52 @@ export function CatalogApp() {
               </p>
               {results.length ? (
                 <div className="grid">
-                  {results.map((asset) => (
-                    <a
-                      className="glyph-card"
-                      key={asset.id}
-                      href={catalogUrl(route.query, route.category).replace(
-                        "#/",
-                        `#/glyph/${asset.id}`,
-                      )}
-                    >
-                      <div className="glyph-stage">
-                        <GlassGlyph
-                          name={asset.id}
-                          size={150}
-                          loading={<span>Loading…</span>}
-                        />
-                      </div>
-                      <div className="glyph-meta">
-                        <div>
-                          <h3>{asset.label}</h3>
-                          <span>{asset.category}</span>
+                  {results.map((asset) =>
+                    asset.experimental ? (
+                      <article className="glyph-card" key={asset.id}>
+                        <div className="glyph-stage">
+                          <img
+                            src={asset.preview}
+                            alt=""
+                            width={150}
+                            height={150}
+                            loading="lazy"
+                          />
                         </div>
-                        <b>↗</b>
-                      </div>
-                    </a>
-                  ))}
+                        <div className="glyph-meta">
+                          <div>
+                            <h3>{asset.label}</h3>
+                            <span>{asset.category}</span>
+                          </div>
+                          <span className="pill">Experimental</span>
+                        </div>
+                      </article>
+                    ) : (
+                      <a
+                        className="glyph-card"
+                        key={asset.id}
+                        href={catalogUrl(route.query, route.category).replace(
+                          "#/",
+                          `#/glyph/${asset.id}`,
+                        )}
+                      >
+                        <div className="glyph-stage">
+                          <GlassGlyph
+                            name={asset.id}
+                            size={150}
+                            loading={<span>Loading…</span>}
+                          />
+                        </div>
+                        <div className="glyph-meta">
+                          <div>
+                            <h3>{asset.label}</h3>
+                            <span>{asset.category}</span>
+                          </div>
+                          <b>↗</b>
+                        </div>
+                      </a>
+                    ),
+                  )}
                 </div>
               ) : (
                 <div className="empty">
@@ -553,7 +574,7 @@ function InfoPage({ path }: { path: string }) {
     "/contribute": [
       "AUTHORING",
       "Contribute a glyph",
-      "Source artwork is pure SVG. New art follows the Aeris 3D design system and passes validation and owner review before it joins the public catalog.",
+      "Source artwork is pure SVG. New art follows the Aeris 3D design system and passes validation and owner review before it becomes available in the framework packages.",
     ],
   };
   const [kicker, title, body] = pages[path] ?? [

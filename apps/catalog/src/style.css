@@ -282,7 +282,7 @@ select:focus-visible {
   display: grid;
   place-items: center;
 }
-.glyph-stage svg {
+.glyph-stage :is(svg, img) {
   max-width: 88%;
   max-height: 88%;
 }
@@ -652,7 +652,7 @@ footer b {
   .glyph-stage {
     height: 150px;
   }
-  .glyph-stage svg {
+  .glyph-stage :is(svg, img) {
     width: 115px;
   }
   .glyph-meta {

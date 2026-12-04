@@ -7,10 +7,13 @@ test("searches locally by tag and category", () => {
   expect(findAssets("window", "").map((item) => item.id)).toContain(
     "sliding-window",
   );
-  expect(findAssets("window", "hardware")).toEqual([]);
-  expect(findAssets("", "hardware").map((item) => item.id)).toEqual([
+  expect(findAssets("window", "hardware").map((item) => item.id)).toContain(
+    "window-stay",
+  );
+  expect(findAssets("sliding-window", "hardware")).toEqual([]);
+  expect(findAssets("", "hardware").map((item) => item.id)).toContain(
     "door-hinge",
-  ]);
+  );
 });
 
 test("generates importable React and Angular examples", () => {
