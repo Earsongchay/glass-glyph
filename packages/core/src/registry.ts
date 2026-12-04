@@ -1,5 +1,5 @@
-import { aliases as generatedAliases, manifest } from "./generated/registry";
-import type { AssetRecord } from "./types";
+import { aliases as generatedAliases, manifest } from "./generated/registry.js";
+import type { AssetRecord } from "./types.js";
 
 export const defaultSearchLimit = 10;
 export const maxSearchLimit = 50;

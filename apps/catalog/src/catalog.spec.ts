@@ -28,7 +28,7 @@ test("generates importable React and Angular examples", () => {
   );
   expect(code.react).toContain('colors={{"frame":"#123456"}}');
   expect(code.angular).toContain(
-    "import { SlidingWindowComponent } from '@glassglyph/angular'",
+    "import { GgSlidingWindowComponent } from '@glassglyph/angular'",
   );
   expect(code.angular).toContain("<gg-sliding-window ");
   expect(code.angular).toContain('[shadow]="false"');

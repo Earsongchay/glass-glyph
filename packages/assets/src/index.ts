@@ -1,1 +1,1 @@
-export const assetKeys: readonly string[] = [];
+export { assetKeys } from "./keys.generated.js";

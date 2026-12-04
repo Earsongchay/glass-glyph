@@ -1,1 +1,1 @@
-export const assetKeys = [];
+export { assetKeys } from "./keys.generated.js";

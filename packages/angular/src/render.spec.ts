@@ -1,3 +1,4 @@
+import { registry } from "@glassglyph/core";
 import { TestBed } from "@angular/core/testing";
 import { Component } from "@angular/core";
 import { expect, test } from "vitest";
@@ -46,4 +47,46 @@ test("standalone glyphs apply colors, accessibility and scoped defaults", () => 
 test("dynamic loader resolves only known local glyphs", async () => {
   expect(await loadGlassGlyph("glass-cutter")).toBeDefined();
   expect(await loadGlassGlyph("missing")).toBeUndefined();
+});
+
+test("every V1 glyph supports independent roles and instance descriptions", async () => {
+  expect(registry.assets).toHaveLength(50);
+  for (const asset of registry.assets) {
+    const component = await loadGlassGlyph(asset.id);
+    expect(component).toBeDefined();
+    for (const instance of ["first", "second"]) {
+      const fixture = TestBed.createComponent(component!);
+      const colors = Object.fromEntries(
+        asset.roles.map((role, i) => [
+          role,
+          (instance === "first" ? "#aabb" : "#ccdd") +
+            String(i).padStart(2, "0"),
+        ]),
+      );
+      for (const [key, value] of Object.entries({
+        colors,
+        instanceId: instance,
+        title: asset.label,
+        description: instance,
+        shadow: false,
+        glassOpacity: 0.3,
+      }))
+        fixture.componentRef.setInput(key, value);
+      fixture.detectChanges();
+      const svg = fixture.nativeElement.querySelector("svg") as SVGElement;
+      expect(svg.getAttribute("aria-describedby")).toBe(
+        instance + "-description",
+      );
+      expect(svg.querySelector('[data-gg-layer="shadow"]')).toBeNull();
+      for (const role of asset.roles) {
+        const nodes = svg.querySelectorAll('[data-gg-role="' + role + '"]');
+        expect(nodes.length).toBeGreaterThan(0);
+        for (const node of nodes)
+          expect(node.getAttribute("fill")).toBe(
+            colors[role === "primary" ? asset.primaryRole : role],
+          );
+      }
+      fixture.destroy();
+    }
+  }
 });

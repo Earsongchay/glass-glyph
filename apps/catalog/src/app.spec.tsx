@@ -54,7 +54,7 @@ test("detail exposes supported controls, framework snippets and reset", () => {
     buttons.find((button) => button.textContent === "Angular")!.click(),
   );
   expect(view.querySelector("pre")?.textContent).toContain(
-    "DoorHingeComponent",
+    "GgDoorHingeComponent",
   );
   act(() => buttons.find((button) => button.textContent === "Reset")!.click());
   expect(
@@ -84,7 +84,7 @@ test("palette changes reach the snippet and copy action", async () => {
 
 test("experimental glyphs have searchable preview cards without package links", () => {
   const view = mount();
-  input(view.querySelector('input[type="search"]')!, "awning window");
+  input(view.querySelector('input[type="search"]')!, "window stay");
   const card = view.querySelector("article.glyph-card");
   expect(card?.textContent).toContain("Experimental");
   expect(card?.querySelector("img")?.getAttribute("src")).toBeTruthy();

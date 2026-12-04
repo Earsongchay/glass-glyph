@@ -2,16 +2,16 @@ export type GlassGlyphStyle = "aeris-3d";
 
 export const defaultStyle: GlassGlyphStyle = "aeris-3d";
 
-export * from "./types";
-export type { GlyphName, GlyphCategory } from "./generated/registry";
-export { presets, defaultSize } from "./generated/presets";
+export * from "./types.js";
+export type { GlyphName, GlyphCategory } from "./generated/registry.js";
+export { presets, defaultSize } from "./generated/presets.js";
 export {
   createRegistry,
   registry,
   defaultSearchLimit,
   maxSearchLimit,
-} from "./registry";
-export type { SearchResult } from "./registry";
+} from "./registry.js";
+export type { SearchResult } from "./registry.js";
 export {
   resolveGlyph,
   mergeDefaults,
@@ -20,5 +20,5 @@ export {
   roles,
   viewBoxSize,
   center,
-} from "./resolve";
-export type { ResolvedGlyph } from "./resolve";
+} from "./resolve.js";
+export type { ResolvedGlyph } from "./resolve.js";

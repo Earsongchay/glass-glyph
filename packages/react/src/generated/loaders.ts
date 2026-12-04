@@ -3,12 +3,80 @@ import type { ComponentType } from "react";
 import type { GlyphProps } from "../renderer";
 export const loaders: Record<string, () => Promise<ComponentType<GlyphProps>>> =
   {
+    "aluminum-profile": () =>
+      import("./aluminum-profile").then((m) => m.AluminumProfile),
+    "awning-window": () =>
+      import("./awning-window").then((m) => m.AwningWindow),
+    bracket: () => import("./bracket").then((m) => m.Bracket),
+    caliper: () => import("./caliper").then((m) => m.Caliper),
+    "casement-window": () =>
+      import("./casement-window").then((m) => m.CasementWindow),
     "clear-glass": () => import("./clear-glass").then((m) => m.ClearGlass),
+    "corner-connector": () =>
+      import("./corner-connector").then((m) => m.CornerConnector),
     "cutting-table": () =>
       import("./cutting-table").then((m) => m.CuttingTable),
+    "door-handle": () => import("./door-handle").then((m) => m.DoorHandle),
     "door-hinge": () => import("./door-hinge").then((m) => m.DoorHinge),
+    drill: () => import("./drill").then((m) => m.Drill),
+    "fish-tank": () => import("./fish-tank").then((m) => m.FishTank),
+    "fixed-window": () => import("./fixed-window").then((m) => m.FixedWindow),
+    "floor-spring": () => import("./floor-spring").then((m) => m.FloorSpring),
+    "folding-door": () => import("./folding-door").then((m) => m.FoldingDoor),
+    "frosted-glass": () =>
+      import("./frosted-glass").then((m) => m.FrostedGlass),
+    "glass-clamp": () => import("./glass-clamp").then((m) => m.GlassClamp),
     "glass-cutter": () => import("./glass-cutter").then((m) => m.GlassCutter),
+    "glass-nippers": () =>
+      import("./glass-nippers").then((m) => m.GlassNippers),
+    "glass-partition": () =>
+      import("./glass-partition").then((m) => m.GlassPartition),
+    "glass-railing": () =>
+      import("./glass-railing").then((m) => m.GlassRailing),
+    "glass-running-pliers": () =>
+      import("./glass-running-pliers").then((m) => m.GlassRunningPliers),
+    grinder: () => import("./grinder").then((m) => m.Grinder),
+    "hinged-glass-door": () =>
+      import("./hinged-glass-door").then((m) => m.HingedGlassDoor),
+    "insulated-glass": () =>
+      import("./insulated-glass").then((m) => m.InsulatedGlass),
+    "laminated-glass": () =>
+      import("./laminated-glass").then((m) => m.LaminatedGlass),
+    lock: () => import("./lock").then((m) => m.Lock),
+    "measuring-tape": () =>
+      import("./measuring-tape").then((m) => m.MeasuringTape),
+    mirror: () => import("./mirror").then((m) => m.Mirror),
+    "polishing-machine": () =>
+      import("./polishing-machine").then((m) => m.PolishingMachine),
+    roller: () => import("./roller").then((m) => m.Roller),
+    "rubber-seal": () => import("./rubber-seal").then((m) => m.RubberSeal),
+    "safety-gloves": () =>
+      import("./safety-gloves").then((m) => m.SafetyGloves),
+    screw: () => import("./screw").then((m) => m.Screw),
+    "shower-enclosure": () =>
+      import("./shower-enclosure").then((m) => m.ShowerEnclosure),
+    silicone: () => import("./silicone").then((m) => m.Silicone),
+    "silicone-gun": () => import("./silicone-gun").then((m) => m.SiliconeGun),
+    skylight: () => import("./skylight").then((m) => m.Skylight),
+    "sliding-door": () => import("./sliding-door").then((m) => m.SlidingDoor),
+    "sliding-track": () =>
+      import("./sliding-track").then((m) => m.SlidingTrack),
     "sliding-window": () =>
       import("./sliding-window").then((m) => m.SlidingWindow),
+    "spirit-level": () => import("./spirit-level").then((m) => m.SpiritLevel),
+    "storage-rack": () => import("./storage-rack").then((m) => m.StorageRack),
+    "straight-edge": () =>
+      import("./straight-edge").then((m) => m.StraightEdge),
+    "suction-lifter": () =>
+      import("./suction-lifter").then((m) => m.SuctionLifter),
+    "tempered-glass": () =>
+      import("./tempered-glass").then((m) => m.TemperedGlass),
+    "tinted-glass": () => import("./tinted-glass").then((m) => m.TintedGlass),
+    "transport-trolley": () =>
+      import("./transport-trolley").then((m) => m.TransportTrolley),
+    "vacuum-lifter": () =>
+      import("./vacuum-lifter").then((m) => m.VacuumLifter),
+    "washing-machine": () =>
+      import("./washing-machine").then((m) => m.WashingMachine),
   };
 export const aliases: Readonly<Record<string, string>> = {};

@@ -1,47 +1,80 @@
-import { aliases as e, manifest as t } from "./index3.js";
-var n = (e) => e.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
-function r(e, t) {
-	let r = new Map(e.map((e) => [e.id, e]));
-	for (let [e, n] of Object.entries(t)) {
-		if (r.has(e)) throw Error(`alias shadows asset ${e}`);
-		if (!r.has(n)) throw Error(`alias target missing ${e}`);
-	}
-	let i = (e) => r.has(e) ? e : Object.prototype.hasOwnProperty.call(t, e) ? t[e] : void 0, a = (e) => {
-		let t = i(e);
-		return t === void 0 ? void 0 : r.get(t);
-	};
-	function o(e, t, r) {
-		let i = [
-			e.id,
-			e.label.toLowerCase(),
-			...e.aliases
-		];
-		if (i.some((e) => e === t)) return 300;
-		if (i.some((e) => e.startsWith(t))) return 200;
-		let a = [
-			...i.flatMap(n),
-			...e.tags.flatMap(n),
-			...n(e.category)
-		];
-		return r.length && r.every((e) => a.some((t) => t === e || t.startsWith(e))) ? 100 + r.filter((e) => a.includes(e)).length : 0;
-	}
-	function s(t, r = 10) {
-		let i = t.trim().toLowerCase(), a = Number.isFinite(r) ? Math.min(Math.max(Math.floor(r), 0), 50) : 10;
-		if (!i) return [];
-		let s = n(i);
-		return e.map((e) => ({
-			id: e.id,
-			label: e.label,
-			category: e.category,
-			score: o(e, i, s)
-		})).filter((e) => e.score > 0).sort((e, t) => t.score - e.score || (e.id < t.id ? -1 : 1)).slice(0, a);
-	}
-	return {
-		assets: e,
-		resolveName: i,
-		get: a,
-		search: s
-	};
+import { createContext as e, createElement as t, useContext as n, useId as r } from "react";
+import { mergeDefaults as i, resolveGlyph as a } from "./index3.js";
+import { jsx as o, jsxs as s } from "react/jsx-runtime";
+// src/renderer.tsx
+var c = e({});
+function l({ defaults: e, children: t }) {
+	let r = n(c);
+	return /* @__PURE__ */ o(c.Provider, {
+		value: i(r, e),
+		children: t
+	});
 }
-r(t, e);
-export { r as createRegistry };
+var u = {
+	"clip-path": "clipPath",
+	"fill-opacity": "fillOpacity",
+	"stroke-opacity": "strokeOpacity",
+	"stroke-width": "strokeWidth",
+	"stroke-linecap": "strokeLinecap",
+	"stroke-linejoin": "strokeLinejoin",
+	"stop-color": "stopColor",
+	"stop-opacity": "stopOpacity"
+};
+function d(e, n, r, i, a, o) {
+	let s = e.attributes;
+	if (!o && s["data-gg-layer"] === "shadow") return null;
+	let c = { key: n };
+	for (let [e, t] of Object.entries(s)) c[u[e] ?? e] = e === "id" ? `${r}-${t}` : e === "href" && t.startsWith("#") ? `#${r}-${t.slice(1)}` : /^url\(#[^)]+\)$/.test(t) ? `url(#${r}-${t.slice(5, -1)})` : t;
+	let l = s["data-gg-role"];
+	return l && i[l] && (s.fill && s.fill !== "none" && (c.fill = i[l]), s.stroke && s.stroke !== "none" && (c.stroke = i[l]), e.name === "stop" && (c.stopColor = i[l])), l === "glass" && a !== void 0 && s["data-gg-layer"] === "body" && (c.opacity = a), t(e.name, c, ...e.children.map((e, t) => d(e, t, r, i, a, o)));
+}
+function f({ asset: e, art: t, size: i, width: l, height: u, color: f, colors: p, theme: m, glassOpacity: h, opacity: g, shadow: _, rotate: v, flip: y, title: b, description: x, decorative: S, ref: C, style: w, ...T }) {
+	let E = n(c), D = `gg-${r().replace(/[^a-zA-Z0-9_-]/g, "")}`, O = typeof T["aria-label"] == "string" ? T["aria-label"] : void 0, k = a(e, {
+		size: i,
+		width: l,
+		height: u,
+		color: f,
+		colors: p,
+		theme: m,
+		glassOpacity: h,
+		opacity: g,
+		shadow: _,
+		rotate: v,
+		flip: y,
+		title: b ?? O,
+		description: x,
+		decorative: S
+	}, E), A = `${D}-title`, j = `${D}-description`, M = { ...w };
+	return /* @__PURE__ */ s("svg", {
+		...T,
+		ref: C,
+		style: M,
+		width: k.width,
+		height: k.height,
+		viewBox: "0 0 256 256",
+		preserveAspectRatio: "xMidYMid meet",
+		opacity: k.opacity,
+		role: k.decorative ? void 0 : "img",
+		"aria-hidden": k.decorative ? !0 : void 0,
+		focusable: !1,
+		"aria-labelledby": !k.decorative && b ? A : void 0,
+		"aria-label": !k.decorative && !b ? O : void 0,
+		"aria-describedby": k.description ? j : void 0,
+		children: [
+			k.title && b ? /* @__PURE__ */ o("title", {
+				id: A,
+				children: k.title
+			}) : null,
+			k.description ? /* @__PURE__ */ o("desc", {
+				id: j,
+				children: k.description
+			}) : null,
+			t.filter((e) => e.attributes["data-gg-layer"] === "shadow").map((e, t) => d(e, t, D, k.palette, k.glassOpacity, k.shadow)),
+			/* @__PURE__ */ o("g", {
+				transform: k.transform,
+				children: t.filter((e) => e.attributes["data-gg-layer"] !== "shadow").map((e, t) => d(e, t, D, k.palette, k.glassOpacity, k.shadow))
+			})
+		]
+	});
+}
+export { l as GlassGlyphProvider, f as GlyphRenderer };

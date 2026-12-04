@@ -13,5 +13,14 @@
   },
   "module": "./dist/esm2022/glassglyph-angular.js",
   "types": "./dist/glassglyph-angular.d.ts",
-  "sideEffects": false
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/glassglyph-angular.d.ts",
+      "default": "./dist/esm2022/glassglyph-angular.js"
+    }
+  }
 }

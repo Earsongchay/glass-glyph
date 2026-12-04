@@ -15,5 +15,8 @@
   },
   "dependencies": {
     "@glassglyph/core": "workspace:*"
-  }
+  },
+  "files": [
+    "dist"
+  ]
 }

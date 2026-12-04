@@ -11,11 +11,14 @@
   "roles": ["glass"],
   "supportsGlassOpacity": true,
   "supportsShadow": true,
-  "status": "review",
+  "status": "approved",
   "provenance": {
     "method": "original-vector",
     "source": "packages/assets/authoring/reference-assets.ts",
     "license": "private and proprietary",
-    "review": "required"
+    "review": "approved",
+    "reviewer": "owner",
+    "date": "2026-12-04",
+    "note": "Owner approved the V1 collection, including the revised skylight."
   }
 }

@@ -11,6 +11,7 @@
     "test": "nx run-many -t test",
     "build": "nx run-many -t build",
     "format:check": "prettier --check \"{apps,packages}/**/*.{ts,tsx,json,html}\"",
+    "qa:consumers": "node tools/qa/consumers.mjs",
     "generate": "node packages/assets/authoring/generate.mjs",
     "validate": "node packages/assets/authoring/validate.mjs",
     "optimize": "node packages/assets/authoring/optimize.mjs"

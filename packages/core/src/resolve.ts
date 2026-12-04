@@ -1,4 +1,4 @@
-import { defaultSize, presets } from "./generated/presets";
+import { defaultSize, presets } from "./generated/presets.js";
 import type {
   AssetRecord,
   CssSize,
@@ -8,7 +8,7 @@ import type {
   MaterialRole,
   Palette,
   Rotation,
-} from "./types";
+} from "./types.js";
 
 export const roles: readonly MaterialRole[] = [
   "primary",
@@ -200,6 +200,9 @@ export function resolveGlyph(
         : `var(--gg-${role}, ${base})`;
     palette[role] = explicit[role] ?? inherited;
   }
+
+  if (asset.roles.includes("primary"))
+    palette.primary = palette[asset.primaryRole];
 
   const label = options.title?.trim() || undefined;
   const decorative =

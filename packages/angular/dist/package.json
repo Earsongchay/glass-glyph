@@ -14,14 +14,17 @@
   "module": "esm2022/glassglyph-angular.js",
   "types": "./dist/glassglyph-angular.d.ts",
   "sideEffects": false,
-  "typings": "glassglyph-angular.d.ts",
+  "files": [
+    "dist"
+  ],
   "exports": {
-    "./package.json": {
-      "default": "./package.json"
-    },
     ".": {
       "types": "./glassglyph-angular.d.ts",
       "default": "./esm2022/glassglyph-angular.js"
+    },
+    "./package.json": {
+      "default": "./package.json"
     }
-  }
+  },
+  "typings": "glassglyph-angular.d.ts"
 }

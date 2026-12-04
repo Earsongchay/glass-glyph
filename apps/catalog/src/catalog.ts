@@ -106,7 +106,7 @@ export function snippets(asset: AssetRecord, options: GlyphOptions) {
   }
   const react = `import { ${asset.component} } from '@glassglyph/react';\n\n<${asset.component} ${parts.join(" ")} title={${JSON.stringify(asset.label)}} />`;
   const selector = asset.selector;
-  const angularText = `import { ${asset.component}Component } from '@glassglyph/angular';\n\n// Add ${asset.component}Component to your standalone component's imports.\n<${selector} ${angular.join(" ")} title="${asset.label}" />`;
+  const angularText = `import { Gg${asset.component}Component } from '@glassglyph/angular';\n\n// Add Gg${asset.component}Component to your standalone component's imports.\n<${selector} ${angular.join(" ")} title="${asset.label}" />`;
   return { react, angular: angularText };
 }
 

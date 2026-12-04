@@ -812,4 +812,9 @@ export const catalogAssets: ReferenceAsset[] = [
 ].map((entry) => ({
   ...asset(entry),
   license: "private and proprietary",
+  approval: {
+    reviewer: "owner",
+    date: "2026-12-04",
+    note: "Owner approved the V1 collection, including the revised skylight.",
+  },
 }));
