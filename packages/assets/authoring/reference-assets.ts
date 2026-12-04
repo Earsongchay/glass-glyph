@@ -1,7 +1,6 @@
 import {
   cylindricalHandle,
   extrudedBox,
-  frameProfile,
   glassPanel,
   groundShadow,
   renderSvg,
@@ -24,10 +23,13 @@ export type ReferenceAsset = {
 const slidingWindow: Geometry = [
   ...groundShadow(190, 60, [90, 8, -4]),
   ...glassPanel(146, 106, 5, "glass", [12, 5, 12]),
-  // The interlock stile stays inside the opening and frame depth so the head and sill overlap it.
+  // Painter order: sill, interlock stile standing on it, then jambs and head overlapping its top.
+  ...extrudedBox(170, 16, 12, "frame"),
   ...extrudedBox(8, 10, 106, "hardware", [81, 3, 12]),
   ...extrudedBox(3, 2, 26, "metal", [86, 13, 52]),
-  ...frameProfile(170, 130, 16, 12),
+  ...extrudedBox(12, 16, 106, "frame", [0, 0, 12]),
+  ...extrudedBox(12, 16, 106, "frame", [158, 0, 12]),
+  ...extrudedBox(170, 16, 12, "frame", [0, 0, 118]),
 ];
 
 const clearGlass: Geometry = [
