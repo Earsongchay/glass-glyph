@@ -1,0 +1,82 @@
+// @vitest-environment jsdom
+import { afterEach, expect, test, vi } from "vitest";
+import { act } from "react";
+import { createRoot, type Root } from "react-dom/client";
+import { CatalogApp } from "./app";
+
+globalThis.IS_REACT_ACT_ENVIRONMENT = true;
+let root: Root | undefined;
+let host: HTMLDivElement | undefined;
+afterEach(() => {
+  if (root) act(() => root?.unmount());
+  host?.remove();
+  root = undefined;
+  host = undefined;
+  location.hash = "";
+});
+function mount(hash = "#/") {
+  location.hash = hash;
+  host = document.createElement("div");
+  document.body.append(host);
+  root = createRoot(host);
+  act(() => root?.render(<CatalogApp />));
+  return host;
+}
+function input(element: HTMLInputElement, value: string) {
+  act(() => {
+    const setter = Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    )!.set!;
+    setter.call(element, value);
+    element.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+}
+
+test("search filters glyphs and exposes a clearable empty state", () => {
+  const view = mount();
+  expect(view.querySelectorAll(".glyph-card")).toHaveLength(5);
+  input(view.querySelector('input[type="search"]')!, "nothing-matches");
+  expect(view.querySelectorAll(".glyph-card")).toHaveLength(0);
+  expect(view.textContent).toContain("No glyphs found");
+  act(() => (view.querySelector(".empty button") as HTMLButtonElement).click());
+  expect(view.querySelectorAll(".glyph-card")).toHaveLength(5);
+});
+
+test("detail exposes supported controls, framework snippets and reset", () => {
+  const view = mount("#/glyph/door-hinge");
+  expect(view.textContent).toContain("Door hinge");
+  expect(view.textContent).not.toContain("Glass opacity");
+  expect(view.querySelector('input[aria-label="metal color"]')).not.toBeNull();
+  const buttons = [...view.querySelectorAll("button")];
+  act(() =>
+    buttons.find((button) => button.textContent === "Angular")!.click(),
+  );
+  expect(view.querySelector("pre")?.textContent).toContain(
+    "DoorHingeComponent",
+  );
+  act(() => buttons.find((button) => button.textContent === "Reset")!.click());
+  expect(
+    (view.querySelector('input[type="number"]') as HTMLInputElement).value,
+  ).toBe("128");
+});
+
+test("palette changes reach the snippet and copy action", async () => {
+  const writeText = vi.fn(async () => {});
+  Object.defineProperty(navigator, "clipboard", {
+    configurable: true,
+    value: { writeText },
+  });
+  const view = mount("#/glyph/sliding-window");
+  const color = view.querySelector(
+    'input[aria-label="frame color"]',
+  ) as HTMLInputElement;
+  input(color, "#123456");
+  expect(view.querySelector("pre")?.textContent).toContain("#123456");
+  await act(async () => {
+    (
+      view.querySelector(".snippet .panel-head button") as HTMLButtonElement
+    ).click();
+  });
+  expect(writeText).toHaveBeenCalledWith(expect.stringContaining("#123456"));
+});

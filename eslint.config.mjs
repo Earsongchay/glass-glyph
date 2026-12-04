@@ -7,7 +7,7 @@ const dependencies = {
   react: ["core", "assets"],
   angular: ["core", "assets"],
   cli: ["core", "assets"],
-  catalog: ["react"],
+  catalog: ["react", "core"],
   "react-playground": ["react"],
   "angular-playground": ["angular"],
 };

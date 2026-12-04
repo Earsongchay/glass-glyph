@@ -1,4 +1,4 @@
 import { createRoot } from "react-dom/client";
-import { WorkspacePreview } from "@glassglyph/react";
+import { CatalogApp } from "./app";
 
-createRoot(document.getElementById("root")!).render(<WorkspacePreview />);
+createRoot(document.getElementById("root")!).render(<CatalogApp />);

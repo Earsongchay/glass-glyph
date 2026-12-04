@@ -283,6 +283,9 @@ importers:
 
   apps/catalog:
     dependencies:
+      '@glassglyph/core':
+        specifier: workspace:*
+        version: link:../../packages/core
       '@glassglyph/react':
         specifier: workspace:*
         version: link:../../packages/react
