@@ -1,0 +1,24 @@
+{
+  "name": "cli",
+  "sourceRoot": "packages/cli/src",
+  "projectType": "library",
+  "tags": ["scope:cli"],
+  "targets": {
+    "lint": {
+      "command": "eslint packages/cli"
+    },
+    "test": {
+      "command": "vitest run",
+      "options": {
+        "cwd": "packages/cli"
+      }
+    },
+    "build": {
+      "command": "tsc -p tsconfig.json",
+      "options": {
+        "cwd": "packages/cli"
+      },
+      "outputs": ["{projectRoot}/dist"]
+    }
+  }
+}

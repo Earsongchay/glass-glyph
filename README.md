@@ -2,6 +2,19 @@
 
 Cross-framework 3D-style SVG illustrations for glass construction, materials, hardware, equipment and tools. Aeris-inspired soft enterprise visual language. Angular + React, Nx + pnpm.
 
+## Local development
+
+Use Node 24.22.2 and pnpm 12.16.1. The workspace pins Nx 24.1.0, TypeScript
+6.0.3, Angular 22.2.4, React 19.3.1, and ng-packagr 22.2.0.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm nx graph --file=dist/project-graph.html
+pnpm nx run-many -t lint test build
+pnpm format:check
+pnpm nx serve catalog
+```
+
 ## Documentation
 - [Product spec](specs/product-spec.md)
 - [Technical spec](specs/technical-spec.md)
@@ -23,4 +36,4 @@ Cross-framework 3D-style SVG illustrations for glass construction, materials, ha
 - [Codex](docs/codex-guide.md) / [Claude](docs/claude-guide.md)
 - [Contributing](CONTRIBUTING.md)
 
-Status: specification only; no packages or assets have been implemented. License and package scope availability are undecided; keep private and do not publicly publish until approved. API examples describe planned behavior, not existing exports.
+Status: The workspace contains package and app scaffolds. Glyph assets and the public API are planned. License and package scope availability are undecided; keep private and do not publicly publish until approved. API examples describe planned behavior, not existing exports.
