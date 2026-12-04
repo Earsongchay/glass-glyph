@@ -236,7 +236,7 @@ export function validateMetadata(meta, category, id, tree) {
     throw new Error(`undeclared role ${id}`);
 }
 
-export async function run(mode, root = process.cwd()) {
+export async function collect(root = process.cwd()) {
   const records = [];
   const names = new Set();
   for (const category of categories) {
@@ -285,6 +285,11 @@ export async function run(mode, root = process.cwd()) {
       });
     }
   }
+  return records;
+}
+
+export async function run(mode, root = process.cwd()) {
+  const records = await collect(root);
   if (mode === "validate") return records.length;
   const dir = join(root, "dist", "assets", mode);
   await rm(dir, { recursive: true, force: true });

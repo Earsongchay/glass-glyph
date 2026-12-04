@@ -1,5 +1,6 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { generateFixtures } from "./fixtures.ts";
+import { buildRegistrySources } from "./registry.mjs";
 
 for (const { path, svg } of generateFixtures()) {
   const output = new URL(
@@ -10,5 +11,18 @@ for (const { path, svg } of generateFixtures()) {
   await writeFile(output, svg);
 }
 
-const { run } = await import("./pipeline.mjs");
+const { run, collect } = await import("./pipeline.mjs");
 console.log(`Generated ${await run("generate")} assets`);
+
+const tokens = JSON.parse(
+  await readFile(
+    new URL("../../../design-system/tokens.json", import.meta.url),
+    "utf8",
+  ),
+);
+const outDir = new URL("../../core/src/generated/", import.meta.url);
+await mkdir(outDir, { recursive: true });
+for (const [name, source] of Object.entries(
+  await buildRegistrySources(await collect(), tokens),
+))
+  await writeFile(new URL(name, outDir), source);
