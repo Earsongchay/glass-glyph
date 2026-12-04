@@ -8,8 +8,8 @@
   "viewBox": [0, 0, 256, 256],
   "styleVersion": 1,
   "primaryRole": "hardware",
-  "roles": ["glass", "hardware", "metal", "accent"],
-  "supportsGlassOpacity": true,
+  "roles": ["hardware", "metal", "accent"],
+  "supportsGlassOpacity": false,
   "supportsShadow": true,
   "status": "review",
   "provenance": {

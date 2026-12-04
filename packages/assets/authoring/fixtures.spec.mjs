@@ -37,7 +37,7 @@ test("scales oversized geometry to the safe margin", () => {
 
 test("generates deterministic checked-in fixtures with palette parity and safe bounds", async () => {
   const fixtures = generateFixtures();
-  expect(fixtures).toHaveLength(26);
+  expect(fixtures).toHaveLength(28);
   expect(new Set(fixtures.map(({ path }) => path)).size).toBe(fixtures.length);
   expect(generateFixtures()).toEqual(fixtures);
 

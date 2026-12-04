@@ -174,6 +174,7 @@ export function cylindricalHandle(
   radius: number,
   height: number,
   origin: Position = [0, 0, 0],
+  role: Role = "hardware",
 ): Geometry {
   positive(radius, height);
   return roundProfile(
@@ -181,7 +182,7 @@ export function cylindricalHandle(
       [radius, 0],
       [radius, height],
     ],
-    "hardware",
+    role,
     origin,
   );
 }
@@ -229,6 +230,24 @@ export function suctionCup(
     ],
     "rubber",
     origin,
+  );
+}
+
+export function screwHole(
+  radius: number,
+  [x, y, z]: Position,
+  plane: "xz" | "yz" = "xz",
+  role: Role = "hardware",
+): Geometry {
+  positive(radius);
+  return materialFace(
+    Array.from({ length: 20 }, (_, index): Position => {
+      const angle = (index * Math.PI) / 10;
+      const u = radius * Math.cos(angle);
+      const v = radius * Math.sin(angle);
+      return plane === "xz" ? [x + u, y, z + v] : [x, y + u, z + v];
+    }),
+    role,
   );
 }
 

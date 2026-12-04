@@ -4,8 +4,8 @@ import {
   frameProfile,
   glassPanel,
   groundShadow,
-  materialFace,
   renderSvg,
+  screwHole,
   type Geometry,
 } from "./primitives.ts";
 
@@ -24,9 +24,10 @@ export type ReferenceAsset = {
 const slidingWindow: Geometry = [
   ...groundShadow(190, 60, [90, 8, -4]),
   ...glassPanel(146, 106, 5, "glass", [12, 5, 12]),
+  // The interlock stile stays inside the opening and frame depth so the head and sill overlap it.
+  ...extrudedBox(8, 10, 106, "hardware", [81, 3, 12]),
+  ...extrudedBox(3, 2, 26, "metal", [86, 13, 52]),
   ...frameProfile(170, 130, 16, 12),
-  ...extrudedBox(8, 20, 104, "hardware", [81, -2, 13]),
-  ...extrudedBox(4, 4, 28, "hardware", [92, 20, 52]),
 ];
 
 const clearGlass: Geometry = [
@@ -34,38 +35,25 @@ const clearGlass: Geometry = [
   ...glassPanel(160, 120, 10, "glass", [10, 20, 0]),
 ];
 
+// Pencil-style cutter: ball end, knurled handle, neck and a wheel head, drawn tip down.
 const glassCutter: Geometry = [
-  ...groundShadow(150, 100, [75, 50, -2]),
-  ...extrudedBox(140, 90, 5, "glass", [5, 5, 0]),
-  ...extrudedBox(16, 16, 22, "metal", [62, 40, 5]),
-  ...cylindricalHandle(10, 104, [70, 48, 27]),
-  ...extrudedBox(18, 5, 12, "metal", [61, 54, 5]),
-  ...extrudedBox(10, 10, 6, "accent", [66, 50, 131]),
+  ...groundShadow(120, 80, [0, 6, -2]),
+  ...extrudedBox(30, 9, 30, "metal", [-15, -4, 0]),
+  ...screwHole(12, [0, 5.2, 14], "xz", "accent"),
+  ...cylindricalHandle(8, 34, [0, 0, 30], "metal"),
+  ...cylindricalHandle(16, 100, [0, 0, 64]),
+  ...cylindricalHandle(19, 10, [0, 0, 164], "metal"),
+  ...cylindricalHandle(12, 10, [0, 0, 174], "metal"),
 ];
 
+// Opened flat: two leaves either side of the knuckle, three screw holes per leaf.
 const doorHinge: Geometry = [
-  ...groundShadow(140, 140, [20, 20, -2]),
-  ...extrudedBox(70, 4, 110, "metal", [-70, 0, 0]),
-  ...extrudedBox(4, 70, 110, "metal", [0, 0, 0]),
-  ...cylindricalHandle(8, 114, [0, 0, -2]),
-  ...materialFace(
-    [
-      [-58, 4.2, 20],
-      [-50, 4.2, 20],
-      [-50, 4.2, 28],
-      [-58, 4.2, 28],
-    ],
-    "hardware",
-  ),
-  ...materialFace(
-    [
-      [-58, 4.2, 80],
-      [-50, 4.2, 80],
-      [-50, 4.2, 88],
-      [-58, 4.2, 88],
-    ],
-    "hardware",
-  ),
+  ...groundShadow(190, 90, [0, 10, -2]),
+  ...extrudedBox(70, 4, 112, "metal", [-78, 0, 0]),
+  ...extrudedBox(70, 4, 112, "metal", [8, 0, 0]),
+  ...[24, 56, 88].flatMap((z) => screwHole(6, [-43, 4.2, z])),
+  ...[24, 56, 88].flatMap((z) => screwHole(6, [43, 4.2, z])),
+  ...cylindricalHandle(8, 116, [0, 2, -2]),
 ];
 
 const cuttingTable: Geometry = [
@@ -86,7 +74,7 @@ export const referenceAssets: ReferenceAsset[] = [
     label: "Sliding window",
     category: "components",
     tags: ["window", "aluminum", "glazing", "sliding"],
-    roles: ["frame", "glass", "hardware"],
+    roles: ["frame", "glass", "hardware", "metal"],
     primaryRole: "frame",
     supportsGlassOpacity: true,
     geometry: slidingWindow,
@@ -106,9 +94,9 @@ export const referenceAssets: ReferenceAsset[] = [
     label: "Glass cutter",
     category: "tools",
     tags: ["cutting", "scoring", "hand-tool", "glass"],
-    roles: ["glass", "hardware", "metal", "accent"],
+    roles: ["hardware", "metal", "accent"],
     primaryRole: "hardware",
-    supportsGlassOpacity: true,
+    supportsGlassOpacity: false,
     geometry: glassCutter,
   },
   {

@@ -9,6 +9,7 @@ import {
   materialFace,
   reflection,
   renderSvg,
+  screwHole,
   rubberGasket,
   suctionCup,
   type Geometry,
@@ -28,6 +29,10 @@ const fixtures = {
   fastener: fastener(52, 26),
   "rubber-gasket": rubberGasket(156, 134, 10, 8),
   "suction-cup": suctionCup(82, 62),
+  "screw-hole": [
+    ...extrudedBox(120, 6, 90, "metal"),
+    ...screwHole(14, [60, 6.2, 45]),
+  ],
   bevel: bevel(150, 106, 25, 12),
   "material-face": materialFace(
     [
