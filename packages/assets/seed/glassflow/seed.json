@@ -1302,8 +1302,8 @@
       "roles": ["frame", "glass", "hardware"],
       "supportsGlassOpacity": true,
       "svg": "svg/skylight.svg",
-      "hash": "4d0b6197dc93e66bed2bc8343f47d96b3c8cbd0f30455db69c7d26844a2145c5",
-      "bytes": 3965,
+      "hash": "26e8a77917828aed1ae0a3f4e8b5321a7858f2b72388ee12aaa4ad1d18af9de5",
+      "bytes": 4177,
       "glassFlow": { "matches": [] }
     },
     {

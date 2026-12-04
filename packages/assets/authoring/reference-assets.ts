@@ -17,6 +17,7 @@ export type ReferenceAsset = {
   primaryRole: string;
   supportsGlassOpacity?: boolean;
   fit?: boolean;
+  license?: "private and proprietary";
   approval?: { reviewer: string; date: string; note: string };
   geometry: Geometry;
 };
@@ -133,7 +134,7 @@ const referenceDrafts: ReferenceAsset[] = [
 ];
 
 export const referenceAssets: ReferenceAsset[] = referenceDrafts.map(
-  (asset) => ({ ...asset, approval }),
+  (asset) => ({ ...asset, approval, license: "private and proprietary" }),
 );
 
 function fitGeometry(geometry: Geometry): Geometry {
@@ -182,7 +183,7 @@ export function renderReference(asset: ReferenceAsset) {
     provenance: {
       method: "original-vector",
       source: "packages/assets/authoring/reference-assets.ts",
-      license: "owner-pending",
+      license: asset.license ?? "owner-pending",
       review: asset.approval ? "approved" : "required",
       ...(asset.approval ?? {}),
     },

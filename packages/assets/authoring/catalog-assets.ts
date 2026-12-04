@@ -5,6 +5,7 @@ import {
   glassPanel as G,
   groundShadow as S,
   reflection,
+  project,
   rod as R,
   rubberGasket,
   screwHole as D,
@@ -226,7 +227,15 @@ const components: Entry[] = [
       ...B(170, 14, 16, "frame", [15, 15, 8]),
       ...B(14, 120, 16, "frame", [15, 15, 8]),
       ...B(142, 92, 4, "glass", [29, 29, 18]),
-      ...reflection(80, 60, [45, 29, 20]),
+      {
+        layer: "highlight",
+        points: [
+          project(45, 35, 22),
+          project(61, 35, 22),
+          project(125, 95, 22),
+          project(109, 95, 22),
+        ],
+      },
       ...B(14, 120, 16, "frame", [171, 15, 8]),
       ...B(170, 14, 16, "frame", [15, 121, 8]),
     ],
@@ -800,4 +809,7 @@ export const catalogAssets: ReferenceAsset[] = [
   ...tools,
   ...hardware,
   ...equipment,
-].map(asset);
+].map((entry) => ({
+  ...asset(entry),
+  license: "private and proprietary",
+}));
