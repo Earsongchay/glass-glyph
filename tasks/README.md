@@ -3,7 +3,7 @@
 ## Quick commands
 From a Codex or Claude Code session opened at the repository root, type `implement task GG-001` or `implement next task`. The shared [AGENTS.md](../AGENTS.md) protocol handles task discovery, dependencies, context, implementation, tests, status and local commit. Each command executes only one task. `review task GG-001` is review-only. Start a new session for the next task when useful.
 
-GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 is complete (50 V1 glyphs approved). GG-006 to GG-010 are complete. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
+GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 is complete (50 V1 glyphs approved). GG-006 to GG-010 are complete, but the catalog header pages (Getting started, Frameworks, Design, Contribute) are stubs and are tracked in GG-011 to GG-014; the app is not release-ready. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
 
 | ID | Task | Dependencies | Status |
 |---|---|---|---|
@@ -14,7 +14,15 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-005 | [Reference and initial collection](phase-04-assets.md) | 002,003,004 | DONE (50 V1 glyphs approved; 29 extension drafts stay in review) |
 | GG-006 | [React adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
 | GG-007 | [Angular adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
-| GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | DONE |
+| GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | DONE for catalog, search, detail and export; the four header pages are tracked in GG-011 to GG-014 |
 | GG-009 | [CLI and author workflow](phase-06-cli.md) | 003,004 | DONE |
 | GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | DONE (acceptance checks pass; see docs/qa/gg-010-report.md) |
-| GG-011 | [Release and deployment dry run](phase-08-release.md) | 010 | TODO |
+| GG-011 | [Getting started page](phase-08-docs-site.md) | 008 | TODO |
+| GG-012 | [Frameworks page](phase-08-docs-site.md) | 011 | TODO |
+| GG-013 | [Design page](phase-08-docs-site.md) | 011 | TODO |
+| GG-014 | [Contribute page](phase-08-docs-site.md) | 011 | TODO |
+| GG-015 | [Open-source license and repository files](phase-09-public-readiness.md) | 010 | TODO (owner license and funding decisions required) |
+| GG-016 | [Sponsor and donate surfaces in the catalog](phase-09-public-readiness.md) | 014,015 | TODO |
+| GG-017 | [Glyph review polish and catalog audit](phase-09-public-readiness.md) | 010 | TODO |
+| GG-018 | [Visual snapshots, manual accessibility and housekeeping](phase-09-public-readiness.md) | 010,011-014 | TODO |
+| GG-019 | [Release and deployment dry run](phase-final.md) | 011-018 | TODO (final phase) |

@@ -1,0 +1,39 @@
+# Phase 08-docs-site
+
+The header navigation links to four routes that currently render a one-sentence stub. These tasks make them real. Reference sites studied: Lucide (Guide, Packages, Contributing, License, Sponsor), Iconoir (per-framework docs, FAQ, naming, contribute, donate) and Tabler (usage per framework, stroke width, license).
+
+## GG-011 — Getting started page
+Status: TODO
+Dependencies: 008
+Context: AGENTS.md; specs/catalog-spec.md; specs/component-api.md; packages/react/README.md
+Implementation: Route #/getting-started. Sections: what GlassGlyph is, requirements (Node, React and Angular versions from package.json), install (not-yet-published note), first glyph in React and in Angular, typed key and resolveName, recolor with role props, sizing, accessibility basics (title, description, decorative), offline and no-runtime-network guarantee, next steps links. Replace the `InfoPage` stub for this route in apps/catalog/src/app.tsx with a real page (split into a component per page if app.tsx grows). Hash route must work on direct load and reload, with a sidebar or in-page table of contents on desktop, headings, copyable code blocks reusing the existing copy control, and mobile layout at 390px. Snippets must be generated from or checked against real exports so they cannot drift. No raw HTML injection. Install commands may be shown only with a clear 'not yet published' note until GG-019 and owner gates pass; never claim @glassglyph is available.
+Acceptance commands: pnpm nx test catalog; pnpm nx lint catalog; pnpm nx build catalog
+Acceptance: Page renders real content on direct load; snippets match actual exports (test imports each snippet's names from the built packages); keyboard and mobile checks pass; no claim of publication.
+Handoff: record changed files, actual test results, blockers and commit SHA. Do not mark complete without implementation.
+
+## GG-012 — Frameworks page
+Status: TODO
+Dependencies: 011
+Context: AGENTS.md; specs/component-api.md; specs/technical-spec.md; docs/qa/gg-010-report.md
+Implementation: Route #/frameworks with React and Angular tabs or anchored sections. Cover named components, the dynamic GlassGlyph component and loaders, provideGlassGlyph defaults, props or inputs table, SSR and hydration notes, instance ids, tree-shaking and measured bundle sizes from docs/qa/gg-010-report.md, and the Angular linker note. Include an API table generated from specs or types so it cannot drift. Replace the `InfoPage` stub for this route in apps/catalog/src/app.tsx with a real page (split into a component per page if app.tsx grows). Hash route must work on direct load and reload, with a sidebar or in-page table of contents on desktop, headings, copyable code blocks reusing the existing copy control, and mobile layout at 390px. Snippets must be generated from or checked against real exports so they cannot drift. No raw HTML injection. Install commands may be shown only with a clear 'not yet published' note until GG-019 and owner gates pass; never claim @glassglyph is available.
+Acceptance commands: pnpm nx test catalog; pnpm nx lint catalog; pnpm nx build catalog
+Acceptance: Both frameworks documented with verified snippets; measured numbers match the QA report; table generated or tested against source.
+Handoff: record changed files, actual test results, blockers and commit SHA. Do not mark complete without implementation.
+
+## GG-013 — Design page
+Status: TODO
+Dependencies: 011
+Context: AGENTS.md; specs/svg-spec.md; design-system/README.md; design-system/tokens.json; design-system/primitives.md
+Implementation: Route #/design. Aeris 3D principles, isometric geometry, material roles with live swatches rendered from the real approved glyphs, palette tokens from tokens.json, size and safe-margin rules, shadow and glass-opacity behavior, light and dark guidance, accessibility rules, what is out of style. Replace the `InfoPage` stub for this route in apps/catalog/src/app.tsx with a real page (split into a component per page if app.tsx grows). Hash route must work on direct load and reload, with a sidebar or in-page table of contents on desktop, headings, copyable code blocks reusing the existing copy control, and mobile layout at 390px. Snippets must be generated from or checked against real exports so they cannot drift. No raw HTML injection. Install commands may be shown only with a clear 'not yet published' note until GG-019 and owner gates pass; never claim @glassglyph is available.
+Acceptance commands: pnpm nx test catalog; pnpm nx lint catalog; pnpm nx build catalog
+Acceptance: Tokens shown come from tokens.json at build time, not copied by hand; swatch demos use real components; contrast and keyboard checks pass.
+Handoff: record changed files, actual test results, blockers and commit SHA. Do not mark complete without implementation.
+
+## GG-014 — Contribute page
+Status: TODO
+Dependencies: 011
+Context: AGENTS.md; docs/asset-creation-guide.md; specs/cli-spec.md; design-system/quality-checklist.md; CONTRIBUTING.md
+Implementation: Route #/contribute. Add-one-asset workflow, the CLI commands and what they validate, the quality checklist, provenance and review gates, how to request a glyph, duplicate and recolor-variant rule, how to report issues, links to GitHub issues and CONTRIBUTING. Must reflect the final license from GG-015. Replace the `InfoPage` stub for this route in apps/catalog/src/app.tsx with a real page (split into a component per page if app.tsx grows). Hash route must work on direct load and reload, with a sidebar or in-page table of contents on desktop, headings, copyable code blocks reusing the existing copy control, and mobile layout at 390px. Snippets must be generated from or checked against real exports so they cannot drift. No raw HTML injection. Install commands may be shown only with a clear 'not yet published' note until GG-019 and owner gates pass; never claim @glassglyph is available.
+Acceptance commands: pnpm nx test catalog; pnpm nx lint catalog; pnpm nx build catalog
+Acceptance: Commands match specs/cli-spec.md and real CLI help output; links resolve; reflects the license decision.
+Handoff: record changed files, actual test results, blockers and commit SHA. Do not mark complete without implementation.
