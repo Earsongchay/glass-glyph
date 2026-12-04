@@ -8,7 +8,8 @@
     "@angular/common": "^22.2.4"
   },
   "dependencies": {
-    "tslib": "2.8.1"
+    "tslib": "2.8.1",
+    "@glassglyph/core": "workspace:*"
   },
   "module": "esm2022/glassglyph-angular.js",
   "types": "./dist/glassglyph-angular.d.ts",

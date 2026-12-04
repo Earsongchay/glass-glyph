@@ -1,4 +1,7 @@
 import { bootstrapApplication } from "@angular/platform-browser";
-import { WorkspacePreview } from "@glassglyph/angular";
+import { provideGlassGlyph } from "@glassglyph/angular";
+import { PlaygroundApp } from "./app";
 
-void bootstrapApplication(WorkspacePreview);
+void bootstrapApplication(PlaygroundApp, {
+  providers: [provideGlassGlyph({ shadow: true })],
+});

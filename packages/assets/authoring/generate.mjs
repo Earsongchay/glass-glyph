@@ -3,6 +3,7 @@ import { generateFixtures } from "./fixtures.ts";
 import { buildRegistrySources } from "./registry.mjs";
 import { writeGlassflowSeed } from "./glassflow-seed.mjs";
 import { writeReactSources } from "./react.mjs";
+import { writeAngularSources } from "./angular.mjs";
 
 for (const { path, svg } of generateFixtures()) {
   const output = new URL(
@@ -24,6 +25,7 @@ const tokens = JSON.parse(
 );
 const records = await collect();
 await writeReactSources(records);
+await writeAngularSources(records);
 console.log(`Wrote ${await writeGlassflowSeed(records)} GlassFlow seed glyphs`);
 const outDir = new URL("../../core/src/generated/", import.meta.url);
 await mkdir(outDir, { recursive: true });

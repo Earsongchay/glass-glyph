@@ -1,4 +1,3 @@
-import { Component } from "@angular/core";
-
-@Component({ selector: "gg-root", template: "<h1>GlassGlyph</h1>" })
-export class WorkspacePreview {}
+export { provideGlassGlyph, GLASS_GLYPH_DEFAULTS } from "./renderer";
+export { GlassGlyphComponent, loadGlassGlyph } from "./dynamic";
+export * from "./generated";

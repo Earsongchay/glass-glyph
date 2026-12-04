@@ -1,11 +1,11 @@
 import { TestBed } from "@angular/core/testing";
 import { expect, test } from "vitest";
-import { WorkspacePreview } from "@glassglyph/angular";
+import { PlaygroundApp } from "./app";
 
-test("renders the workspace heading", () => {
-  const fixture = TestBed.createComponent(WorkspacePreview);
+test("playground compiles standalone consumers", () => {
+  const fixture = TestBed.createComponent(PlaygroundApp);
   fixture.detectChanges();
-  expect(fixture.nativeElement.querySelector("h1").textContent).toBe(
-    "GlassGlyph",
-  );
+  expect(
+    fixture.nativeElement.querySelectorAll("gg-sliding-window svg"),
+  ).toHaveLength(2);
 });

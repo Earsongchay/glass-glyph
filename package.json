@@ -24,6 +24,8 @@
     "@angular/compiler-cli": "22.2.4",
     "@angular/core": "22.2.4",
     "@angular/platform-browser": "22.2.4",
+    "@angular/platform-server": "22.2.4",
+    "@glassglyph/core": "workspace:*",
     "@nx/angular": "24.1.0",
     "@nx/eslint-plugin": "24.1.0",
     "@schematics/angular": "22.2.4",
