@@ -1,0 +1,91 @@
+{
+  "clear-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": { "glass_type": ["float"], "tint": ["clear"] }
+    }
+  ],
+  "tempered-glass": [
+    { "skuPrefix": "GL-", "attributes": { "glass_type": ["tempered"] } }
+  ],
+  "laminated-glass": [
+    { "skuPrefix": "GL-", "attributes": { "glass_type": ["laminated"] } }
+  ],
+  "frosted-glass": [
+    { "skuPrefix": "GL-", "attributes": { "tint": ["frosted"] } }
+  ],
+  "tinted-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "tint": ["grey", "bronze", "blue", "green"],
+        "glass_type": ["float"]
+      }
+    }
+  ],
+  "mirror": [
+    { "skuPrefix": "GL-", "attributes": { "glass_type": ["mirror"] } }
+  ],
+  "insulated-glass": [
+    { "skuPrefix": "GL-", "attributes": { "glass_type": ["insulated"] } }
+  ],
+  "aluminum-profile": [{ "skuPrefix": "AL-" }],
+  "sliding-track": [{ "skuPrefix": "TRK-" }],
+  "rubber-seal": [
+    {
+      "skuPrefix": "SEAL-",
+      "attributes": {
+        "seal_type": [
+          "wedge_gasket",
+          "soft_gasket",
+          "channel_gasket",
+          "weather_seal"
+        ]
+      }
+    }
+  ],
+  "silicone": [
+    {
+      "skuPrefix": "SEAL-",
+      "attributes": {
+        "seal_type": ["silicone", "structural_silicone", "igu_sealant"]
+      }
+    }
+  ],
+  "door-hinge": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": { "hardware_type": ["hinge", "pivot"] }
+    }
+  ],
+  "door-handle": [
+    { "skuPrefix": "HW-", "attributes": { "hardware_type": ["handle"] } },
+    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["handle"] } }
+  ],
+  "roller": [
+    { "skuPrefix": "HW-", "attributes": { "hardware_type": ["roller"] } }
+  ],
+  "lock": [
+    { "skuPrefix": "HW-", "attributes": { "hardware_type": ["lock"] } },
+    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["lock"] } }
+  ],
+  "floor-spring": [
+    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["floor_spring"] } }
+  ],
+  "glass-clamp": [
+    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["railing_clamp"] } }
+  ],
+  "screw": [
+    { "skuPrefix": "CON-", "attributes": { "consumable_type": ["screw"] } }
+  ],
+  "bracket": [
+    { "skuPrefix": "CON-", "attributes": { "consumable_type": ["bracket"] } },
+    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["shelf_bracket"] } }
+  ],
+  "corner-connector": [
+    {
+      "skuPrefix": "CON-",
+      "attributes": { "consumable_type": ["corner_cleat"] }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { generateFixtures } from "./fixtures.ts";
 import { buildRegistrySources } from "./registry.mjs";
+import { writeGlassflowSeed } from "./glassflow-seed.mjs";
 
 for (const { path, svg } of generateFixtures()) {
   const output = new URL(
@@ -20,9 +21,11 @@ const tokens = JSON.parse(
     "utf8",
   ),
 );
+const records = await collect();
+console.log(`Wrote ${await writeGlassflowSeed(records)} GlassFlow seed glyphs`);
 const outDir = new URL("../../core/src/generated/", import.meta.url);
 await mkdir(outDir, { recursive: true });
 for (const [name, source] of Object.entries(
-  await buildRegistrySources(await collect(), tokens),
+  await buildRegistrySources(records, tokens),
 ))
   await writeFile(new URL(name, outDir), source);
