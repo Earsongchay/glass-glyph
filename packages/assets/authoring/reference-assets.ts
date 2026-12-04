@@ -17,6 +17,7 @@ export type ReferenceAsset = {
   primaryRole: string;
   supportsGlassOpacity?: boolean;
   fit?: boolean;
+  approval?: { reviewer: string; date: string; note: string };
   geometry: Geometry;
 };
 
@@ -71,7 +72,14 @@ const cuttingTable: Geometry = [
   ...extrudedBox(10, 10, 72, "frame", [182, 112, 0]),
 ];
 
-export const referenceAssets: ReferenceAsset[] = [
+// Owner signoff given in the Claude Code session of 2026-12-04 for the five reference glyphs.
+const approval = {
+  reviewer: "owner",
+  date: "2026-12-04",
+  note: "Visual style and silhouette approved by the owner in session; size and background renders checked.",
+};
+
+const referenceDrafts: ReferenceAsset[] = [
   {
     id: "sliding-window",
     label: "Sliding window",
@@ -124,6 +132,10 @@ export const referenceAssets: ReferenceAsset[] = [
   },
 ];
 
+export const referenceAssets: ReferenceAsset[] = referenceDrafts.map(
+  (asset) => ({ ...asset, approval }),
+);
+
 function fitGeometry(geometry: Geometry): Geometry {
   const points = geometry.flatMap((polygon) => polygon.points);
   const xs = points.map(([x]) => x);
@@ -166,12 +178,13 @@ export function renderReference(asset: ReferenceAsset) {
     roles,
     supportsGlassOpacity,
     supportsShadow: true,
-    status: "review",
+    status: asset.approval ? "approved" : "review",
     provenance: {
       method: "original-vector",
       source: "packages/assets/authoring/reference-assets.ts",
       license: "owner-pending",
-      review: "required",
+      review: asset.approval ? "approved" : "required",
+      ...(asset.approval ?? {}),
     },
   };
   return { svg, metadata };

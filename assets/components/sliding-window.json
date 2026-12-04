@@ -11,11 +11,14 @@
   "roles": ["frame", "glass", "hardware", "metal"],
   "supportsGlassOpacity": true,
   "supportsShadow": true,
-  "status": "review",
+  "status": "approved",
   "provenance": {
     "method": "original-vector",
     "source": "packages/assets/authoring/reference-assets.ts",
     "license": "owner-pending",
-    "review": "required"
+    "review": "approved",
+    "reviewer": "owner",
+    "date": "2026-12-04",
+    "note": "Visual style and silhouette approved by the owner in session; size and background renders checked."
   }
 }
