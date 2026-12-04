@@ -9,3 +9,6 @@ for (const { path, svg } of generateFixtures()) {
   await mkdir(new URL("./", output), { recursive: true });
   await writeFile(output, svg);
 }
+
+const { run } = await import("./pipeline.mjs");
+console.log(`Generated ${await run("generate")} assets`);
