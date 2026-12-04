@@ -1,0 +1,15 @@
+> vitest run
+
+(node:7868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+ RUN  v5.1.2 /Users/tem-earsongchhay/Documents/glass/glass-glyph/packages/cli
+
+(node:7885) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  11:07:18
+   Duration  100ms (transform 66%, import 22%, worker 7%, tests 5%)
+

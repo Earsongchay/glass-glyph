@@ -1,0 +1,1286 @@
+{
+  "apps/angular-playground": {
+    "root": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint.executor": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn.0": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.executor": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn.0": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.executor": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/angular-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/angular-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/angular-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/angular-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/angular-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/angular-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/angular-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:angular-playground": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.tsConfig": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.watch": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs.0": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.browser": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.index": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development.optimization": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn.0": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.buildTarget": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/angular-playground/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "apps/catalog": {
+    "root": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint.executor": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn.0": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.executor": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn.0": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.executor": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/catalog/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/catalog/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/catalog/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/catalog/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/catalog/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/catalog/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/catalog/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:catalog": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs.0": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn.0": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/catalog/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "apps/react-playground": {
+    "root": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint.executor": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn.0": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.executor": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn.0": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.executor": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/react-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/react-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/react-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/react-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/react-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/react-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/react-playground/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:react-playground": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs.0": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn.0": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/react-playground/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "packages/angular": {
+    "root": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint.executor": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn.0": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.executor": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn.0": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.executor": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/angular/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "packages/angular/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/angular/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/angular/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/angular/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "packages/angular/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/angular/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:angular": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.tsConfig": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.watch": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs.0": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.project": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "packages/angular/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "packages/assets": {
+    "root": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint.executor": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn.0": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.executor": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn.0": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.executor": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/assets/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "packages/assets/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/assets/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/assets/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/assets/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "packages/assets/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/assets/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/assets/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:assets": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs.0": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "packages/assets/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "packages/cli": {
+    "root": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint.executor": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn.0": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.executor": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn.0": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.executor": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/cli/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "packages/cli/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/cli/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/cli/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/cli/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "packages/cli/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/cli/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/cli/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:cli": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs.0": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "packages/cli/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "packages/core": {
+    "root": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint.executor": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn.0": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.executor": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn.0": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.executor": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:core": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs.0": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "packages/core/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "packages/react": {
+    "root": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.cache": [
+      "nx.json#targetDefaults.lint",
+      "nx/target-defaults"
+    ],
+    "targets.lint.executor": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options.command": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.options": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn.0": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json#targetDefaults.test",
+      "nx/target-defaults"
+    ],
+    "targets.test.executor": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.command": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn.0": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json#targetDefaults.build",
+      "nx/target-defaults"
+    ],
+    "targets.build.executor": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "packages/react/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "packages/react/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/react/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/react/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/react/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "packages/react/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/react/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/react/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "tags.scope:react": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.cwd": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs.0": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "packages/react/project.json",
+      "nx/core/project-json"
+    ]
+  }
+}

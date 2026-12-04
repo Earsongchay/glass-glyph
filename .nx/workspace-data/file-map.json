@@ -1,0 +1,492 @@
+{
+  "version": "6.0",
+  "nxVersion": "24.1.0",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "projectFileMap": {
+      "react": [
+        {
+          "file": "packages/react/package.json",
+          "hash": "15783879238603606689",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "packages/react/project.json",
+          "hash": "15650076590518983463"
+        },
+        {
+          "file": "packages/react/src/index.tsx",
+          "hash": "3841468022154862378"
+        },
+        {
+          "file": "packages/react/src/render.spec.tsx",
+          "hash": "14854865161685425978",
+          "deps": [
+            "npm:vitest",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "packages/react/tsconfig.json",
+          "hash": "5707153530108050021"
+        },
+        {
+          "file": "packages/react/vite.config.ts",
+          "hash": "15064783719582491834",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ],
+      "angular": [
+        {
+          "file": "packages/angular/ng-package.json",
+          "hash": "7595119218163801649"
+        },
+        {
+          "file": "packages/angular/package.json",
+          "hash": "3664684837719075439",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "packages/angular/project.json",
+          "hash": "14307257625850149939"
+        },
+        {
+          "file": "packages/angular/src/index.ts",
+          "hash": "14950281991796792206",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "packages/angular/src/render.spec.ts",
+          "hash": "2569584806113852864",
+          "deps": [
+            "npm:@angular/core",
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "packages/angular/tsconfig.json",
+          "hash": "4385220171475875655"
+        },
+        {
+          "file": "packages/angular/tsconfig.spec.json",
+          "hash": "2558591048094842670"
+        }
+      ],
+      "angular-playground": [
+        {
+          "file": "apps/angular-playground/package.json",
+          "hash": "4623714953718490222",
+          "deps": [
+            "angular",
+            "npm:@angular/core",
+            "npm:@angular/platform-browser",
+            "npm:rxjs",
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "apps/angular-playground/project.json",
+          "hash": "16251328978893811524"
+        },
+        {
+          "file": "apps/angular-playground/src/index.html",
+          "hash": "4430261844105320516"
+        },
+        {
+          "file": "apps/angular-playground/src/main.ts",
+          "hash": "10060526543585180668",
+          "deps": [
+            "npm:@angular/platform-browser",
+            "angular"
+          ]
+        },
+        {
+          "file": "apps/angular-playground/src/render.spec.ts",
+          "hash": "12802610404380851586",
+          "deps": [
+            "npm:@angular/core",
+            "npm:vitest",
+            "angular"
+          ]
+        },
+        {
+          "file": "apps/angular-playground/tsconfig.json",
+          "hash": "1139711325157131497"
+        },
+        {
+          "file": "apps/angular-playground/tsconfig.spec.json",
+          "hash": "10306652615374072841"
+        }
+      ],
+      "core": [
+        {
+          "file": "packages/core/package.json",
+          "hash": "1436601535537770932"
+        },
+        {
+          "file": "packages/core/project.json",
+          "hash": "14030452574054374843"
+        },
+        {
+          "file": "packages/core/src/index.spec.ts",
+          "hash": "1657607215772809111",
+          "deps": [
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "packages/core/src/index.ts",
+          "hash": "12206107185462742577"
+        },
+        {
+          "file": "packages/core/tsconfig.json",
+          "hash": "5707153530108050021"
+        }
+      ],
+      "catalog": [
+        {
+          "file": "apps/catalog/index.html",
+          "hash": "1305623393219586510"
+        },
+        {
+          "file": "apps/catalog/package.json",
+          "hash": "13720952721674457784",
+          "deps": [
+            "react",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/catalog/project.json",
+          "hash": "4581716858887403582"
+        },
+        {
+          "file": "apps/catalog/src/main.tsx",
+          "hash": "4590493344959361632",
+          "deps": [
+            "npm:react-dom",
+            "react"
+          ]
+        },
+        {
+          "file": "apps/catalog/src/render.spec.tsx",
+          "hash": "3661066891004949285",
+          "deps": [
+            "npm:vitest",
+            "npm:react-dom",
+            "react"
+          ]
+        },
+        {
+          "file": "apps/catalog/tsconfig.json",
+          "hash": "1139711325157131497"
+        },
+        {
+          "file": "apps/catalog/vite.config.ts",
+          "hash": "7675172469328220274",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ],
+      "cli": [
+        {
+          "file": "packages/cli/package.json",
+          "hash": "1266109778772212545"
+        },
+        {
+          "file": "packages/cli/project.json",
+          "hash": "9537125014249942698"
+        },
+        {
+          "file": "packages/cli/src/index.spec.ts",
+          "hash": "10895331992888285657",
+          "deps": [
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "packages/cli/src/index.ts",
+          "hash": "5509725483843497303"
+        },
+        {
+          "file": "packages/cli/tsconfig.json",
+          "hash": "16745934801515078965"
+        }
+      ],
+      "assets": [
+        {
+          "file": "packages/assets/package.json",
+          "hash": "9485895304004453932"
+        },
+        {
+          "file": "packages/assets/project.json",
+          "hash": "16282757542525178468"
+        },
+        {
+          "file": "packages/assets/src/index.spec.ts",
+          "hash": "1468028275231141656",
+          "deps": [
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "packages/assets/src/index.ts",
+          "hash": "8666658850793920065"
+        },
+        {
+          "file": "packages/assets/tsconfig.json",
+          "hash": "5707153530108050021"
+        }
+      ],
+      "react-playground": [
+        {
+          "file": "apps/react-playground/index.html",
+          "hash": "17810119160100441259"
+        },
+        {
+          "file": "apps/react-playground/package.json",
+          "hash": "5031688318419716653",
+          "deps": [
+            "react",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/react-playground/project.json",
+          "hash": "7997395447155716413"
+        },
+        {
+          "file": "apps/react-playground/src/main.tsx",
+          "hash": "4590493344959361632",
+          "deps": [
+            "npm:react-dom",
+            "react"
+          ]
+        },
+        {
+          "file": "apps/react-playground/src/render.spec.tsx",
+          "hash": "3661066891004949285",
+          "deps": [
+            "npm:vitest",
+            "npm:react-dom",
+            "react"
+          ]
+        },
+        {
+          "file": "apps/react-playground/tsconfig.json",
+          "hash": "1139711325157131497"
+        },
+        {
+          "file": "apps/react-playground/vite.config.ts",
+          "hash": "7675172469328220274",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ]
+    },
+    "nonProjectFiles": [
+      {
+        "file": ".github/workflows/ci.yml",
+        "hash": "9495015625706279014"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "3574766174962910852"
+      },
+      {
+        "file": ".nvmrc",
+        "hash": "13718107408034956705"
+      },
+      {
+        "file": "AGENTS.md",
+        "hash": "1078590069827930138"
+      },
+      {
+        "file": "CLAUDE.md",
+        "hash": "15759987187781968554"
+      },
+      {
+        "file": "CONTRIBUTING.md",
+        "hash": "13166784312442390327"
+      },
+      {
+        "file": "README.md",
+        "hash": "7344791755615675517"
+      },
+      {
+        "file": "design-system/README.md",
+        "hash": "12449313327206538711"
+      },
+      {
+        "file": "design-system/primitives.md",
+        "hash": "5629706839170103432"
+      },
+      {
+        "file": "design-system/quality-checklist.md",
+        "hash": "16877417402115420848"
+      },
+      {
+        "file": "design-system/tokens.json",
+        "hash": "15750563282729687595"
+      },
+      {
+        "file": "docs/ai-generation-guide.md",
+        "hash": "6795696614821105668"
+      },
+      {
+        "file": "docs/architecture.md",
+        "hash": "735237739779624461"
+      },
+      {
+        "file": "docs/asset-creation-guide.md",
+        "hash": "11447159485158293542"
+      },
+      {
+        "file": "docs/claude-guide.md",
+        "hash": "11572415887082827525"
+      },
+      {
+        "file": "docs/codex-guide.md",
+        "hash": "15812035006812182823"
+      },
+      {
+        "file": "docs/deployment-guide.md",
+        "hash": "14818138454221676627"
+      },
+      {
+        "file": "docs/development-guide.md",
+        "hash": "18423558398339862008"
+      },
+      {
+        "file": "docs/implementation-plan.md",
+        "hash": "6723850375586736732"
+      },
+      {
+        "file": "docs/publishing-guide.md",
+        "hash": "11101481262465153850"
+      },
+      {
+        "file": "docs/testing-guide.md",
+        "hash": "13403032709081282962"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "2066722699905696688"
+      },
+      {
+        "file": "nx.json",
+        "hash": "14629355106834224602"
+      },
+      {
+        "file": "package.json",
+        "hash": "15213429693101326232"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "7815430453893962439"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "5995932738447195261"
+      },
+      {
+        "file": "specs/asset-registry.md",
+        "hash": "8361145361013720371"
+      },
+      {
+        "file": "specs/catalog-spec.md",
+        "hash": "7671484621403159695"
+      },
+      {
+        "file": "specs/cli-spec.md",
+        "hash": "6750315222344139188"
+      },
+      {
+        "file": "specs/component-api.md",
+        "hash": "2425198349206807603"
+      },
+      {
+        "file": "specs/product-spec.md",
+        "hash": "9289995315452655683"
+      },
+      {
+        "file": "specs/svg-spec.md",
+        "hash": "11005071676390088596"
+      },
+      {
+        "file": "specs/technical-spec.md",
+        "hash": "16850778572115899687"
+      },
+      {
+        "file": "tasks/README.md",
+        "hash": "3075475938833222115"
+      },
+      {
+        "file": "tasks/phase-01-bootstrap.md",
+        "hash": "16374945227603710405"
+      },
+      {
+        "file": "tasks/phase-02-design.md",
+        "hash": "11208093728948136504"
+      },
+      {
+        "file": "tasks/phase-03-pipeline.md",
+        "hash": "9375632241562885721"
+      },
+      {
+        "file": "tasks/phase-04-assets.md",
+        "hash": "6871747551985509073"
+      },
+      {
+        "file": "tasks/phase-04-core.md",
+        "hash": "13187293773383508927"
+      },
+      {
+        "file": "tasks/phase-05-adapters.md",
+        "hash": "8199095240478700349"
+      },
+      {
+        "file": "tasks/phase-06-catalog.md",
+        "hash": "6226995545585058914"
+      },
+      {
+        "file": "tasks/phase-06-cli.md",
+        "hash": "15126419649248963802"
+      },
+      {
+        "file": "tasks/phase-07-quality.md",
+        "hash": "3349653242255874758"
+      },
+      {
+        "file": "tasks/phase-08-release.md",
+        "hash": "18150352654021965138"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "11211519464436599142"
+      }
+    ]
+  },
+  "externalNodesHash": "15682377696895089535",
+  "lockFileHash": "14370343847745603782",
+  "typescriptResolvable": true,
+  "catalogsHash": "5136264579831701344"
+}

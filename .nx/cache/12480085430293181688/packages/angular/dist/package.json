@@ -1,0 +1,25 @@
+{
+  "name": "@glassglyph/angular",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "peerDependencies": {
+    "@angular/core": "^22.2.4",
+    "@angular/common": "^22.2.4"
+  },
+  "dependencies": {
+    "tslib": "2.8.1"
+  },
+  "exports": {
+    ".": {
+      "types": "./glassglyph-angular.d.ts",
+      "default": "./esm2022/glassglyph-angular.js"
+    },
+    "./package.json": {
+      "default": "./package.json"
+    }
+  },
+  "module": "esm2022/glassglyph-angular.js",
+  "typings": "glassglyph-angular.d.ts",
+  "sideEffects": false
+}

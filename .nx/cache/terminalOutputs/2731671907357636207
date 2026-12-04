@@ -1,0 +1,19 @@
+(node:9496) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[33m❯[39m Building...
+(node:9496) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[32m✔[39m Building...
+Application bundle generation complete. [0.747 seconds] - 2026-12-04T04:08:41.209Z
+
+
+ RUN  v5.1.2 /Users/tem-earsongchhay/Documents/glass/glass-glyph
+
+(node:9513) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  11:08:41
+   Duration  808ms (environment 73%, setup 17%, transform 6%, tests 2%, import 1%, worker 1%)
+

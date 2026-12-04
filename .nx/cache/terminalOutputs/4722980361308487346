@@ -1,0 +1,23 @@
+(node:9416) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[34mBuilding Angular Package[39m
+[37m
+------------------------------------------------------------------------------[39m
+[37mBuilding entry point '@glassglyph/angular'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in partial compilation mode.
+[32m✔[39m Compiling with Angular sources in partial compilation mode.
+- Copying assets
+[32m✔[39m Copying assets
+- Writing package manifest
+[32m✔[39m Writing package manifest
+[32m✔[39m Built @glassglyph/angular
+[32m
+------------------------------------------------------------------------------[39m
+[32mBuilt Angular Package
+- from: /Users/tem-earsongchhay/Documents/glass/glass-glyph/packages/angular
+- to:   /Users/tem-earsongchhay/Documents/glass/glass-glyph/packages/angular/dist[39m
+[32m------------------------------------------------------------------------------[39m
+[37m[37m
+Build at: [1m2026-12-04T04:08:39.932Z[22m - Time: [1m419[22mms
+[39m[39m
