@@ -1,0 +1,21 @@
+{
+  "id": "glass-cutter",
+  "label": "Glass cutter",
+  "category": "tools",
+  "tags": ["cutting", "scoring", "hand-tool", "glass"],
+  "aliases": [],
+  "source": "assets/tools/glass-cutter.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "hardware",
+  "roles": ["glass", "hardware", "metal", "accent"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

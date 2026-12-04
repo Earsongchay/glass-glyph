@@ -1,0 +1,21 @@
+{
+  "id": "door-hinge",
+  "label": "Door hinge",
+  "category": "hardware",
+  "tags": ["hinge", "door", "metal", "pivot"],
+  "aliases": [],
+  "source": "assets/hardware/door-hinge.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["metal", "hardware"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}
