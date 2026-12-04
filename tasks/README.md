@@ -16,5 +16,5 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-007 | [Angular adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
 | GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | DONE |
 | GG-009 | [CLI and author workflow](phase-06-cli.md) | 003,004 | DONE |
-| GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | TODO |
+| GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | BLOCKED (GG-005 awaits V1 approvals) |
 | GG-011 | [Release and deployment dry run](phase-08-release.md) | 010 | TODO |
