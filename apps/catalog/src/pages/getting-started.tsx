@@ -1,3 +1,4 @@
+import { Alert, AlertDescription } from "@/components/ui/alert";
 import { CodeBlock, DocPage, Section, type TocItem } from "../docs";
 import { requirements, snippets } from "./getting-started-content";
 
@@ -37,10 +38,15 @@ export function GettingStarted() {
         </ul>
       </Section>
       <Section id="install" title="Install">
-        <p className="notice">
-          <b>Not yet published.</b> The packages are not available on npm. These
-          commands show the planned install and will not work yet.
-        </p>
+        <Alert
+          role="note"
+          className="border-l-4 border-l-[#b7842b] bg-[#fbf5e8]"
+        >
+          <AlertDescription className="text-wrap text-[#586b75] md:text-wrap">
+            <b>Not yet published.</b> The packages are not available on npm.
+            These commands show the planned install and will not work yet.
+          </AlertDescription>
+        </Alert>
         <CodeBlock
           code={snippets.install.code}
           label={snippets.install.label}

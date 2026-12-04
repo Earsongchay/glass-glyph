@@ -1,4 +1,6 @@
 import { useState, type ReactNode } from "react";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 
 export type TocItem = { id: string; label: string };
 
@@ -14,12 +16,17 @@ export function CodeBlock({ code, label }: { code: string; label: string }) {
     }
   };
   return (
-    <div className="code-block">
-      <div className="code-head">
+    <Card className="code-block my-3.5 gap-0 overflow-hidden py-0">
+      <div className="flex items-center justify-between bg-muted px-3 py-1.5 text-xs">
         <span>{label}</span>
-        <button onClick={copy} aria-label={`Copy ${label}`}>
+        <Button
+          variant="outline"
+          size="xs"
+          onClick={copy}
+          aria-label={`Copy ${label}`}
+        >
           Copy
-        </button>
+        </Button>
       </div>
       <pre tabIndex={0} aria-label={label}>
         <code>{code}</code>
@@ -27,7 +34,7 @@ export function CodeBlock({ code, label }: { code: string; label: string }) {
       <p className="sr-only" role="status" aria-live="polite">
         {status}
       </p>
-    </div>
+    </Card>
   );
 }
 

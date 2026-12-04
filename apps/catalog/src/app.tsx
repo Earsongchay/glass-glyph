@@ -16,6 +16,22 @@ import {
   sizes,
   snippets,
 } from "./catalog";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Checkbox } from "@/components/ui/checkbox";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { Slider } from "@/components/ui/slider";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { GettingStarted } from "./pages/getting-started";
 import "./style.css";
 
@@ -94,10 +110,14 @@ export function CatalogApp() {
   };
   return (
     <div className="site">
-      <a className="skip" href="#content" onClick={(event) => {
-        event.preventDefault();
-        document.getElementById("content")?.focus();
-      }}>
+      <a
+        className="skip"
+        href="#content"
+        onClick={(event) => {
+          event.preventDefault();
+          document.getElementById("content")?.focus();
+        }}
+      >
         Skip to content
       </a>
       <header className="header">
@@ -133,12 +153,12 @@ export function CatalogApp() {
                   your app.
                 </p>
               </div>
-              <span className="pill">{selected.id}</span>
+              <Badge variant="secondary">{selected.id}</Badge>
             </div>
             <div className="detail-layout">
               <div>
                 <div className="previews">
-                  <section className="panel">
+                  <Card className="panel gap-0 overflow-hidden py-0">
                     <div className="panel-head">
                       <h2>Default</h2>
                       <span>Original palette</span>
@@ -150,8 +170,8 @@ export function CatalogApp() {
                         title={selected.label}
                       />
                     </div>
-                  </section>
-                  <section className="panel">
+                  </Card>
+                  <Card className="panel gap-0 overflow-hidden py-0">
                     <div className="panel-head">
                       <h2>Your preview</h2>
                       <span>Customized</span>
@@ -163,89 +183,101 @@ export function CatalogApp() {
                         title={selected.label}
                       />
                     </div>
-                  </section>
+                  </Card>
                 </div>
                 <div className="actions">
-                  <div className="segment" aria-label="Preview background">
-                    <button
-                      className={background === "light" ? "active" : ""}
-                      onClick={() => setBackground("light")}
+                  <ToggleGroup
+                    className="segment"
+                    type="single"
+                    variant="outline"
+                    aria-label="Preview background"
+                    value={background}
+                    onValueChange={(value) => {
+                      if (value) setBackground(value as "light" | "dark");
+                    }}
+                  >
+                    <ToggleGroupItem
+                      className="data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
+                      value="light"
                     >
                       Light
-                    </button>
-                    <button
-                      className={background === "dark" ? "active" : ""}
-                      onClick={() => setBackground("dark")}
+                    </ToggleGroupItem>
+                    <ToggleGroupItem
+                      className="data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
+                      value="dark"
                     >
                       Dark
-                    </button>
-                  </div>
-                  <button onClick={() => download(false)}>
+                    </ToggleGroupItem>
+                  </ToggleGroup>
+                  <Button variant="outline" onClick={() => download(false)}>
                     Download default SVG
-                  </button>
-                  <button className="primary" onClick={() => download(true)}>
+                  </Button>
+                  <Button onClick={() => download(true)}>
                     Download custom SVG ↓
-                  </button>
+                  </Button>
                 </div>
-                <section className="panel snippet">
+                <Card className="panel snippet gap-0 overflow-hidden py-0 pb-4">
                   <div className="panel-head">
                     <div>
                       <p className="eyebrow">IMPLEMENTATION</p>
                       <h2>Use this glyph</h2>
                     </div>
-                    <button onClick={copy}>Copy {tab} snippet</button>
+                    <Button variant="outline" size="sm" onClick={copy}>
+                      Copy {tab} snippet
+                    </Button>
                   </div>
-                  <div
-                    className="tabs"
-                    role="tablist"
-                    aria-label="Framework snippet"
+                  <Tabs
+                    value={tab}
+                    onValueChange={(value) =>
+                      setTab(value as "react" | "angular")
+                    }
                   >
-                    <button
-                      className={tab === "react" ? "active" : ""}
-                      onClick={() => setTab("react")}
-                    >
-                      React
-                    </button>
-                    <button
-                      className={tab === "angular" ? "active" : ""}
-                      onClick={() => setTab("angular")}
-                    >
-                      Angular
-                    </button>
-                  </div>
-                  <pre>
-                    <code>{snippets(selected, options)[tab]}</code>
-                  </pre>
-                </section>
+                    <TabsList variant="line" aria-label="Framework snippet">
+                      <TabsTrigger value="react">React</TabsTrigger>
+                      <TabsTrigger value="angular">Angular</TabsTrigger>
+                    </TabsList>
+                    <TabsContent value={tab}>
+                      <pre>
+                        <code>{snippets(selected, options)[tab]}</code>
+                      </pre>
+                    </TabsContent>
+                  </Tabs>
+                </Card>
               </div>
-              <aside className="panel controls">
+              <Card className="panel controls gap-0 overflow-hidden py-0">
                 <div className="panel-head">
                   <div>
                     <p className="eyebrow">PLAYGROUND</p>
                     <h2>Customize</h2>
                   </div>
-                  <button className="text" onClick={() => setOptions(defaults)}>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => setOptions(defaults)}
+                  >
                     Reset
-                  </button>
+                  </Button>
                 </div>
                 <fieldset>
                   <legend>Size</legend>
                   <div className="sizes">
                     {sizes.map((size) => (
-                      <button
+                      <Button
                         key={size}
-                        className={options.size === size ? "active" : ""}
+                        size="sm"
+                        variant={options.size === size ? "default" : "ghost"}
+                        aria-pressed={options.size === size}
                         onClick={() =>
                           patch({ size, width: undefined, height: undefined })
                         }
                       >
                         {size}
-                      </button>
+                      </Button>
                     ))}
                   </div>
-                  <label>
+                  <Label>
                     Custom size{" "}
-                    <input
+                    <Input
                       type="number"
                       min="0"
                       max="1024"
@@ -254,11 +286,11 @@ export function CatalogApp() {
                         patch({ size: Math.max(0, Number(e.target.value)) })
                       }
                     />
-                  </label>
+                  </Label>
                   <div className="two">
-                    <label>
+                    <Label>
                       Width{" "}
-                      <input
+                      <Input
                         type="number"
                         min="0"
                         max="1024"
@@ -272,10 +304,10 @@ export function CatalogApp() {
                           })
                         }
                       />
-                    </label>
-                    <label>
+                    </Label>
+                    <Label>
                       Height{" "}
-                      <input
+                      <Input
                         type="number"
                         min="0"
                         max="1024"
@@ -289,33 +321,36 @@ export function CatalogApp() {
                           })
                         }
                       />
-                    </label>
+                    </Label>
                   </div>
                 </fieldset>
                 <fieldset>
                   <legend>Material palette</legend>
-                  <label>
-                    Preset{" "}
-                    <select
-                      value={options.theme ?? "aeris"}
-                      onChange={(e) =>
-                        patch({
-                          theme: e.target.value as GlyphOptions["theme"],
-                          colors: {},
-                        })
-                      }
-                    >
-                      <option value="aeris">Aeris</option>
-                      <option value="aeris-dark">Aeris Dark</option>
-                    </select>
-                  </label>
+                  <Label htmlFor="preset">Preset</Label>
+                  <Select
+                    value={options.theme ?? "aeris"}
+                    onValueChange={(value) =>
+                      patch({
+                        theme: value as GlyphOptions["theme"],
+                        colors: {},
+                      })
+                    }
+                  >
+                    <SelectTrigger id="preset" className="mt-2 w-full">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="aeris">Aeris</SelectItem>
+                      <SelectItem value="aeris-dark">Aeris Dark</SelectItem>
+                    </SelectContent>
+                  </Select>
                   {roles
                     .filter(
                       (role) =>
                         role !== "primary" && selected.roles.includes(role),
                     )
                     .map((role) => (
-                      <label className="color" key={role}>
+                      <Label className="color" key={role}>
                         <span>{role}</span>
                         <input
                           aria-label={`${role} color`}
@@ -330,93 +365,100 @@ export function CatalogApp() {
                           {options.colors?.[role] ??
                             presets[options.theme ?? "aeris"].palette[role]}
                         </code>
-                      </label>
+                      </Label>
                     ))}
                 </fieldset>
                 <fieldset>
                   <legend>Appearance</legend>
-                  <label>
+                  <Label htmlFor="opacity">
                     Opacity <output>{options.opacity ?? 1}</output>
-                    <input
-                      type="range"
-                      min="0"
-                      max="1"
-                      step="0.05"
-                      value={options.opacity ?? 1}
-                      onChange={(e) =>
-                        patch({ opacity: Number(e.target.value) })
-                      }
-                    />
-                  </label>
+                  </Label>
+                  <Slider
+                    id="opacity"
+                    aria-label="Opacity"
+                    className="mt-3"
+                    min={0}
+                    max={1}
+                    step={0.05}
+                    value={[options.opacity ?? 1]}
+                    onValueChange={([value]) => patch({ opacity: value })}
+                  />
                   {selected.supportsGlassOpacity && (
-                    <label>
-                      Glass opacity{" "}
-                      <output>
-                        {options.glassOpacity ??
-                          presets[options.theme ?? "aeris"].glassOpacity}
-                      </output>
-                      <input
-                        type="range"
-                        min="0"
-                        max="1"
-                        step="0.05"
-                        value={
+                    <>
+                      <Label htmlFor="glass-opacity">
+                        Glass opacity{" "}
+                        <output>
+                          {options.glassOpacity ??
+                            presets[options.theme ?? "aeris"].glassOpacity}
+                        </output>
+                      </Label>
+                      <Slider
+                        id="glass-opacity"
+                        aria-label="Glass opacity"
+                        className="mt-3"
+                        min={0}
+                        max={1}
+                        step={0.05}
+                        value={[
                           options.glassOpacity ??
-                          presets[options.theme ?? "aeris"].glassOpacity
-                        }
-                        onChange={(e) =>
-                          patch({ glassOpacity: Number(e.target.value) })
+                            presets[options.theme ?? "aeris"].glassOpacity,
+                        ]}
+                        onValueChange={([value]) =>
+                          patch({ glassOpacity: value })
                         }
                       />
-                    </label>
+                    </>
                   )}
                   {selected.supportsShadow && (
-                    <label className="check">
-                      <input
-                        type="checkbox"
+                    <Label className="check">
+                      <Checkbox
                         checked={options.shadow ?? true}
-                        onChange={(e) => patch({ shadow: e.target.checked })}
+                        onCheckedChange={(checked) =>
+                          patch({ shadow: checked === true })
+                        }
                       />{" "}
                       Ground shadow
-                    </label>
+                    </Label>
                   )}
                 </fieldset>
                 <fieldset>
                   <legend>Transform</legend>
-                  <label>
-                    Rotation{" "}
-                    <select
-                      value={options.rotate ?? 0}
-                      onChange={(e) =>
-                        patch({
-                          rotate: Number(
-                            e.target.value,
-                          ) as GlyphOptions["rotate"],
-                        })
-                      }
-                    >
-                      <option value="0">0°</option>
-                      <option value="90">90°</option>
-                      <option value="180">180°</option>
-                      <option value="270">270°</option>
-                    </select>
-                  </label>
-                  <label>
-                    Flip{" "}
-                    <select
-                      value={options.flip ?? "none"}
-                      onChange={(e) =>
-                        patch({ flip: e.target.value as GlyphOptions["flip"] })
-                      }
-                    >
-                      <option value="none">None</option>
-                      <option value="horizontal">Horizontal</option>
-                      <option value="vertical">Vertical</option>
-                      <option value="both">Both</option>
-                    </select>
-                  </label>
+                  <Label htmlFor="rotation">Rotation</Label>
+                  <Select
+                    value={String(options.rotate ?? 0)}
+                    onValueChange={(value) =>
+                      patch({ rotate: Number(value) as GlyphOptions["rotate"] })
+                    }
+                  >
+                    <SelectTrigger id="rotation" className="mt-2 w-full">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="0">0°</SelectItem>
+                      <SelectItem value="90">90°</SelectItem>
+                      <SelectItem value="180">180°</SelectItem>
+                      <SelectItem value="270">270°</SelectItem>
+                    </SelectContent>
+                  </Select>
+                  <Label htmlFor="flip">Flip</Label>
+                  <Select
+                    value={options.flip ?? "none"}
+                    onValueChange={(value) =>
+                      patch({ flip: value as GlyphOptions["flip"] })
+                    }
+                  >
+                    <SelectTrigger id="flip" className="mt-2 w-full">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="none">None</SelectItem>
+                      <SelectItem value="horizontal">Horizontal</SelectItem>
+                      <SelectItem value="vertical">Vertical</SelectItem>
+                      <SelectItem value="both">Both</SelectItem>
+                    </SelectContent>
+                  </Select>
                 </fieldset>
-              </aside>
+              </Card>
             </div>
           </>
         ) : route.path === "/" || route.path === "" ? (
@@ -433,7 +475,9 @@ export function CatalogApp() {
                   Thoughtful SVG glyphs for glass, hardware, and the spaces they
                   shape. Adjust every material. Make each one yours.
                 </p>
-                <a href="#glyphs">Explore the collection ↗</a>
+                <Button asChild className="mt-3">
+                  <a href="#glyphs">Explore the collection ↗</a>
+                </Button>
               </div>
               <div className="hero-art" aria-hidden="true">
                 <GlassGlyph name="sliding-window" size={280} />
@@ -453,7 +497,7 @@ export function CatalogApp() {
               <div className="filters">
                 <label className="search">
                   <span className="sr-only">Search glyphs</span>
-                  <input
+                  <Input
                     type="search"
                     placeholder="⌕  Search glyphs, materials, tags…"
                     value={route.query}
@@ -463,20 +507,27 @@ export function CatalogApp() {
                   />
                 </label>
                 <div className="categories" aria-label="Category filters">
-                  <button
-                    className={!route.category ? "active" : ""}
+                  <Button
+                    size="sm"
+                    variant={!route.category ? "default" : "ghost"}
+                    aria-pressed={!route.category}
                     onClick={() => updateSearch(route.query, "")}
                   >
                     All
-                  </button>
+                  </Button>
                   {categories.map((category) => (
-                    <button
+                    <Button
                       key={category}
-                      className={route.category === category ? "active" : ""}
+                      size="sm"
+                      className="capitalize"
+                      variant={
+                        route.category === category ? "default" : "ghost"
+                      }
+                      aria-pressed={route.category === category}
                       onClick={() => updateSearch(route.query, category)}
                     >
                       {category}
-                    </button>
+                    </Button>
                   ))}
                 </div>
               </div>
@@ -488,22 +539,24 @@ export function CatalogApp() {
                   {results.map((asset) =>
                     asset.experimental ? (
                       <article className="glyph-card" key={asset.id}>
-                        <div className="glyph-stage">
-                          <img
-                            src={asset.preview}
-                            alt=""
-                            width={150}
-                            height={150}
-                            loading="lazy"
-                          />
-                        </div>
-                        <div className="glyph-meta">
-                          <div>
-                            <h3>{asset.label}</h3>
-                            <span>{asset.category}</span>
+                        <Card className="gap-0 overflow-hidden py-0">
+                          <div className="glyph-stage">
+                            <img
+                              src={asset.preview}
+                              alt=""
+                              width={150}
+                              height={150}
+                              loading="lazy"
+                            />
                           </div>
-                          <span className="pill">Experimental</span>
-                        </div>
+                          <div className="glyph-meta">
+                            <div>
+                              <h3>{asset.label}</h3>
+                              <span>{asset.category}</span>
+                            </div>
+                            <Badge variant="secondary">Experimental</Badge>
+                          </div>
+                        </Card>
                       </article>
                     ) : (
                       <a
@@ -514,32 +567,40 @@ export function CatalogApp() {
                           `#/glyph/${asset.id}`,
                         )}
                       >
-                        <div className="glyph-stage">
-                          <GlassGlyph
-                            name={asset.id}
-                            size={150}
-                            loading={<span>Loading…</span>}
-                          />
-                        </div>
-                        <div className="glyph-meta">
-                          <div>
-                            <h3>{asset.label}</h3>
-                            <span>{asset.category}</span>
+                        <Card className="gap-0 overflow-hidden py-0">
+                          <div className="glyph-stage">
+                            <GlassGlyph
+                              name={asset.id}
+                              size={150}
+                              loading={<span>Loading…</span>}
+                            />
                           </div>
-                          <b>↗</b>
-                        </div>
+                          <div className="glyph-meta">
+                            <div>
+                              <h3>{asset.label}</h3>
+                              <span>{asset.category}</span>
+                            </div>
+                            <b>↗</b>
+                          </div>
+                        </Card>
                       </a>
                     ),
                   )}
                 </div>
               ) : (
-                <div className="empty">
+                <Card className="empty">
                   <h3>No glyphs found</h3>
                   <p>Try another search or category.</p>
-                  <button onClick={() => updateSearch("", "")}>
-                    Clear filters
-                  </button>
-                </div>
+                  <div>
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      onClick={() => updateSearch("", "")}
+                    >
+                      Clear filters
+                    </Button>
+                  </div>
+                </Card>
               )}
             </section>
           </>

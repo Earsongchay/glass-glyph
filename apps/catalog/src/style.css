@@ -1,42 +1,79 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Aeris palette mapped onto the shadcn theme tokens. */
 :root {
   font-family: "DM Sans", Arial, sans-serif;
-  color: #263640;
-  background: #f7f9fa;
   font-synthesis: none;
+  --background: #f7f9fa;
+  --foreground: #263640;
+  --card: #ffffff;
+  --card-foreground: #263640;
+  --popover: #ffffff;
+  --popover-foreground: #263640;
+  --primary: #4d758a;
+  --primary-foreground: #ffffff;
+  --secondary: #eaf1f4;
+  --secondary-foreground: #42677b;
+  --muted: #eef3f5;
+  --muted-foreground: #596975;
+  --accent: #eaf1f4;
+  --accent-foreground: #234d68;
+  --destructive: #b42318;
+  --border: #e4ebee;
+  --input: #dce6e9;
+  --ring: #327db3;
+  --radius: 0.625rem;
 }
-* {
-  box-sizing: border-box;
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: "DM Sans", Arial, sans-serif;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
 }
-body {
-  margin: 0;
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    margin: 0;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
 }
-button,
-input,
-select {
-  font: inherit;
-}
-button {
-  cursor: pointer;
-}
-a {
-  color: inherit;
-  text-decoration: none;
-}
-h1,
-h2,
-h3,
-p {
-  margin-top: 0;
-}
+
 h1,
 h2,
 h3 {
   font-family: Manrope, Arial, sans-serif;
+  font-weight: 700;
 }
-button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-select:focus-visible {
+:focus-visible {
   outline: 3px solid #327db3;
   outline-offset: 3px;
 }
@@ -157,16 +194,6 @@ select:focus-visible {
   line-height: 1.7;
   font-size: 14px;
 }
-.hero a {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 13px 19px;
-  border-radius: 8px;
-  background: #456f86;
-  color: white;
-  font-size: 12px;
-  font-weight: 700;
-}
 .hero-art {
   height: 100%;
   display: grid;
@@ -216,39 +243,11 @@ select:focus-visible {
   flex: 1;
   min-width: 230px;
 }
-.search input {
-  width: 100%;
-  padding: 13px 15px;
-  background: #fff;
-  border: 1px solid #dfe7ea;
-  border-radius: 9px;
-  font-size: 13px;
-  color: #263640;
-}
 .categories,
-.segment,
 .sizes {
   display: flex;
   gap: 6px;
   flex-wrap: wrap;
-}
-.categories button,
-.segment button,
-.sizes button,
-.tabs button {
-  border: 0;
-  background: transparent;
-  border-radius: 7px;
-  padding: 10px 14px;
-  color: #5b6971;
-  font-size: 12px;
-  text-transform: capitalize;
-}
-.categories button.active,
-.segment button.active,
-.sizes button.active {
-  color: #fff;
-  background: #4f7890;
 }
 .results {
   font-size: 12px;
@@ -260,14 +259,8 @@ select:focus-visible {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 18px;
 }
-.glyph-card,
-.panel {
-  background: #fff;
-  border: 1px solid #e4ebee;
-  border-radius: 13px;
-  overflow: hidden;
-}
 .glyph-card {
+  display: block;
   transition:
     transform 0.18s,
     box-shadow 0.18s;
@@ -296,7 +289,7 @@ select:focus-visible {
   font-size: 12px;
   margin: 0 0 5px;
 }
-.glyph-meta span {
+.glyph-meta span:not([data-slot]) {
   font-size: 11px;
   text-transform: capitalize;
   color: #5f6a70;
@@ -307,21 +300,8 @@ select:focus-visible {
 .empty {
   text-align: center;
   padding: 75px 20px;
-  background: white;
-  border: 1px dashed #cfdee5;
-  border-radius: 12px;
+  border-style: dashed;
   color: #586b75;
-}
-.empty button,
-.actions button,
-.snippet button,
-.controls button:not(.text) {
-  border: 1px solid #dce7eb;
-  border-radius: 7px;
-  background: #fff;
-  padding: 9px 13px;
-  color: #4f6976;
-  font-size: 12px;
 }
 .breadcrumb {
   padding: 27px clamp(24px, 5vw, 80px) 0;
@@ -350,13 +330,6 @@ select:focus-visible {
   font-size: 13px;
   margin: 0;
 }
-.pill {
-  background: #eaf1f4;
-  color: #516b79;
-  border-radius: 100px;
-  padding: 8px 13px;
-  font-size: 11px;
-}
 .detail-layout {
   padding: 0 clamp(24px, 5vw, 80px) 80px;
   display: grid;
@@ -378,7 +351,7 @@ select:focus-visible {
   font-size: 15px;
   margin: 0;
 }
-.panel-head span {
+.panel-head span:not([data-slot]) {
   color: #5e696f;
   font-size: 11px;
 }
@@ -410,43 +383,8 @@ select:focus-visible {
 }
 .actions .segment {
   margin-right: auto;
-  background: #eaf1f3;
-  padding: 3px;
-  border-radius: 8px;
 }
-.actions .segment button {
-  border: 0;
-  background: transparent;
-}
-.actions .segment button.active {
-  background: white;
-  color: #42677b;
-}
-.actions .primary {
-  background: #4d758a;
-  color: white;
-  border-color: #4d758a;
-}
-.snippet {
-  padding-bottom: 16px;
-}
-.snippet .tabs {
-  display: flex;
-  gap: 16px;
-  padding: 0 20px;
-  border-bottom: 1px solid #e7edef;
-}
-.snippet .tabs button {
-  border: 0;
-  border-radius: 0;
-  padding: 11px 2px;
-}
-.snippet .tabs button.active {
-  border-bottom: 2px solid #4f7d94;
-  color: #395f73;
-}
-.snippet pre,
-.info pre {
+.snippet pre {
   overflow: auto;
   background: #f5f8f9;
   color: #486677;
@@ -458,12 +396,6 @@ select:focus-visible {
 }
 .controls {
   align-self: start;
-}
-.controls .text {
-  border: 0;
-  background: none;
-  color: #416b81;
-  font-size: 12px;
 }
 .controls fieldset {
   border: 0;
@@ -482,17 +414,6 @@ select:focus-visible {
   font-size: 11px;
   margin-top: 14px;
 }
-.controls input[type="number"],
-.controls select {
-  display: block;
-  margin-top: 7px;
-  border: 1px solid #dce6e9;
-  background: #fff;
-  border-radius: 7px;
-  padding: 8px;
-  width: 100%;
-  color: #465f6c;
-}
 .controls .two {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -500,9 +421,6 @@ select:focus-visible {
 }
 .sizes {
   margin-top: 12px;
-}
-.sizes button {
-  padding: 8px 11px;
 }
 .controls .color {
   display: flex;
@@ -526,11 +444,6 @@ select:focus-visible {
 }
 .controls output {
   float: right;
-}
-.controls input[type="range"] {
-  width: 100%;
-  accent-color: #5c8296;
-  margin: 12px 0 0;
 }
 .controls .check {
   display: flex;
@@ -671,7 +584,7 @@ footer b {
   .panel-head {
     padding: 13px;
   }
-  .panel-head span {
+  .panel-head span:not([data-slot]) {
     display: none;
   }
   .detail-title {
@@ -680,8 +593,7 @@ footer b {
   .detail-title h1 {
     font-size: 30px;
   }
-  .pill {
-    display: inline-block;
+  .detail-title [data-slot="badge"] {
     margin-top: 14px;
   }
   .actions {
@@ -723,6 +635,14 @@ footer b {
 .doc-body h1 {
   font-size: 44px;
   letter-spacing: -0.05em;
+  margin: 0 0 16px;
+}
+.doc-body h2 {
+  font-size: 24px;
+}
+.doc-body ul {
+  padding-left: 22px;
+  list-style: disc;
 }
 .doc-body .lead,
 .doc-body p,
@@ -737,25 +657,6 @@ footer b {
 .doc-section h2:focus {
   outline: 2px solid #4f7d94;
   outline-offset: 4px;
-}
-.notice {
-  border-left: 3px solid #b7842b;
-  background: #fbf5e8;
-  padding: 10px 14px;
-}
-.code-block {
-  margin: 14px 0;
-  border: 1px solid #e0e8eb;
-  border-radius: 8px;
-  overflow: hidden;
-}
-.code-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 6px 12px;
-  font-size: 12px;
-  background: #eef3f5;
 }
 .code-block pre {
   margin: 0;
