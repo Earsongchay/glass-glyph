@@ -694,3 +694,93 @@ footer b {
     display: none;
   }
 }
+
+/* Documentation pages */
+.doc {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 760px);
+  gap: 48px;
+  justify-content: center;
+  margin: 56px auto;
+  padding: 0 24px;
+}
+.doc-toc {
+  position: sticky;
+  top: 24px;
+  align-self: start;
+  font-size: 13px;
+}
+.doc-toc ul {
+  list-style: none;
+  padding: 0;
+}
+.doc-toc li a,
+.doc-toc > a {
+  display: block;
+  padding: 5px 0;
+  color: #466c7e;
+}
+.doc-body h1 {
+  font-size: 44px;
+  letter-spacing: -0.05em;
+}
+.doc-body .lead,
+.doc-body p,
+.doc-body li {
+  color: #586b75;
+  line-height: 1.8;
+}
+.doc-section h2 {
+  margin-top: 40px;
+  scroll-margin-top: 24px;
+}
+.doc-section h2:focus {
+  outline: 2px solid #4f7d94;
+  outline-offset: 4px;
+}
+.notice {
+  border-left: 3px solid #b7842b;
+  background: #fbf5e8;
+  padding: 10px 14px;
+}
+.code-block {
+  margin: 14px 0;
+  border: 1px solid #e0e8eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.code-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 12px;
+  font-size: 12px;
+  background: #eef3f5;
+}
+.code-block pre {
+  margin: 0;
+  padding: 16px;
+  overflow: auto;
+  background: #f5f8f9;
+  color: #486677;
+  font-size: 12px;
+  line-height: 1.6;
+}
+@media (max-width: 800px) {
+  .doc {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin: 24px auto;
+  }
+  .doc-toc {
+    position: static;
+  }
+  .doc-toc ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+  }
+  .doc-body h1 {
+    font-size: 32px;
+  }
+}

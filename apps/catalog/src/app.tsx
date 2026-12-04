@@ -16,6 +16,7 @@ import {
   sizes,
   snippets,
 } from "./catalog";
+import { GettingStarted } from "./pages/getting-started";
 import "./style.css";
 
 function routeFromHash() {
@@ -542,6 +543,8 @@ export function CatalogApp() {
               )}
             </section>
           </>
+        ) : route.path === "/getting-started" ? (
+          <GettingStarted />
         ) : (
           <InfoPage path={route.path} />
         )}
@@ -559,11 +562,6 @@ export function CatalogApp() {
 }
 function InfoPage({ path }: { path: string }) {
   const pages: Record<string, [string, string, string]> = {
-    "/getting-started": [
-      "START HERE",
-      "Getting started",
-      "Install @glassglyph/react and @glassglyph/core, then import a named component. Add a title when the glyph conveys meaning.",
-    ],
     "/frameworks": [
       "DEVELOPER GUIDE",
       "React and Angular",

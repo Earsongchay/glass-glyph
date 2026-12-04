@@ -17,7 +17,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | DONE for catalog, search, detail and export; the four header pages are tracked in GG-011 to GG-014 |
 | GG-009 | [CLI and author workflow](phase-06-cli.md) | 003,004 | DONE |
 | GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | DONE (acceptance checks pass; see docs/qa/gg-010-report.md) |
-| GG-011 | [Getting started page](phase-08-docs-site.md) | 008 | TODO |
+| GG-011 | [Getting started page](phase-08-docs-site.md) | 008 | IN PROGRESS (implemented, automated checks pass; manual 390px/keyboard check pending) |
 | GG-012 | [Frameworks page](phase-08-docs-site.md) | 011 | TODO |
 | GG-013 | [Design page](phase-08-docs-site.md) | 011 | TODO |
 | GG-014 | [Contribute page](phase-08-docs-site.md) | 011 | TODO |
