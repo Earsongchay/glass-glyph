@@ -1,36 +1,306 @@
 {
-  "clear-glass": [
+  "aluminum-profile": [
     {
-      "skuPrefix": "GL-",
-      "attributes": { "glass_type": ["float"], "tint": ["clear"] }
+      "skuPrefix": "AL-"
     }
   ],
-  "tempered-glass": [
-    { "skuPrefix": "GL-", "attributes": { "glass_type": ["tempered"] } }
+  "backer-rod": [
+    {
+      "skuPrefix": "SEAL-",
+      "attributes": {
+        "seal_type": ["backer_rod"]
+      }
+    }
   ],
-  "laminated-glass": [
-    { "skuPrefix": "GL-", "attributes": { "glass_type": ["laminated"] } }
+  "blind-rivet": [
+    {
+      "skuPrefix": "CON-",
+      "attributes": {
+        "consumable_type": ["rivet"]
+      }
+    }
   ],
-  "frosted-glass": [
-    { "skuPrefix": "GL-", "attributes": { "tint": ["frosted"] } }
+  "bracket": [
+    {
+      "skuPrefix": "CON-",
+      "attributes": {
+        "consumable_type": ["bracket"]
+      }
+    },
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["shelf_bracket"]
+      }
+    }
   ],
-  "tinted-glass": [
+  "ceramic-frit-glass": [
     {
       "skuPrefix": "GL-",
       "attributes": {
-        "tint": ["grey", "bronze", "blue", "green"],
-        "glass_type": ["float"]
+        "glass_type": ["coated"],
+        "tint": ["white"]
+      }
+    }
+  ],
+  "clear-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["float"],
+        "tint": ["clear"]
+      }
+    }
+  ],
+  "corner-connector": [
+    {
+      "skuPrefix": "CON-",
+      "attributes": {
+        "consumable_type": ["corner_cleat"]
+      }
+    }
+  ],
+  "cutting-wheel": [
+    {
+      "skuPrefix": "CON-13"
+    }
+  ],
+  "door-closer": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["closer"]
+      }
+    }
+  ],
+  "door-handle": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["handle"]
+      }
+    },
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["handle"]
+      }
+    },
+    {
+      "skuPrefix": "HANDLE"
+    }
+  ],
+  "door-hinge": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["hinge", "pivot"]
+      }
+    }
+  ],
+  "door-stopper": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["stopper"]
+      }
+    }
+  ],
+  "floor-spring": [
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["floor_spring"]
+      }
+    }
+  ],
+  "flyscreen-corner-key": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["screen"]
+      }
+    }
+  ],
+  "frame-anchor": [
+    {
+      "skuPrefix": "CON-",
+      "attributes": {
+        "consumable_type": ["anchor"]
+      }
+    }
+  ],
+  "frosted-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "tint": ["frosted"]
+      }
+    }
+  ],
+  "glass-channel": [
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["channel"]
+      }
+    }
+  ],
+  "glass-clamp": [
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["railing_clamp"]
+      }
+    }
+  ],
+  "glass-cleaner": [
+    {
+      "skuPrefix": "CON-",
+      "attributes": {
+        "consumable_type": ["cleaner"]
+      }
+    }
+  ],
+  "glass-drill-bit": [
+    {
+      "skuPrefix": "CON-14"
+    }
+  ],
+  "glass-pivot": [
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["pivot"]
+      }
+    }
+  ],
+  "glass-standoff": [
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["standoff", "canopy"]
+      }
+    }
+  ],
+  "heat-strengthened-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["heat_strengthened"]
+      }
+    }
+  ],
+  "igu-spacer": [
+    {
+      "skuPrefix": "SEAL-",
+      "attributes": {
+        "seal_type": ["igu_spacer"]
+      }
+    }
+  ],
+  "insulated-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["insulated"]
+      }
+    }
+  ],
+  "laminated-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["laminated"]
+      }
+    }
+  ],
+  "lock": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["lock"]
+      }
+    },
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["lock"]
+      }
+    },
+    {
+      "skuPrefix": "LOCK-"
+    }
+  ],
+  "low-e-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["coated"],
+        "tint": ["clear"]
+      }
+    }
+  ],
+  "low-iron-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "tint": ["ultra_clear"]
+      }
+    }
+  ],
+  "magnetic-catch": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["catch"]
       }
     }
   ],
   "mirror": [
-    { "skuPrefix": "GL-", "attributes": { "glass_type": ["mirror"] } }
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["mirror"]
+      }
+    }
   ],
-  "insulated-glass": [
-    { "skuPrefix": "GL-", "attributes": { "glass_type": ["insulated"] } }
+  "patch-fitting": [
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["patch"]
+      }
+    }
   ],
-  "aluminum-profile": [{ "skuPrefix": "AL-" }],
-  "sliding-track": [{ "skuPrefix": "TRK-" }],
+  "patterned-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["patterned"]
+      }
+    }
+  ],
+  "reflective-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["coated"],
+        "tint": ["silver", "blue"]
+      }
+    }
+  ],
+  "roller": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["roller"]
+      }
+    },
+    {
+      "skuPrefix": "ROLLER-"
+    }
+  ],
   "rubber-seal": [
     {
       "skuPrefix": "SEAL-",
@@ -42,6 +312,42 @@
           "weather_seal"
         ]
       }
+    },
+    {
+      "skuPrefix": "GASKET-"
+    }
+  ],
+  "screw": [
+    {
+      "skuPrefix": "CON-",
+      "attributes": {
+        "consumable_type": ["screw"]
+      }
+    }
+  ],
+  "setting-block": [
+    {
+      "skuPrefix": "SETTING-"
+    },
+    {
+      "skuPrefix": "SEAL-",
+      "attributes": {
+        "seal_type": ["anti_walk_block"]
+      }
+    },
+    {
+      "skuPrefix": "CON-",
+      "attributes": {
+        "consumable_type": ["packer"]
+      }
+    }
+  ],
+  "shower-hinge": [
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["shower_hinge"]
+      }
     }
   ],
   "silicone": [
@@ -52,40 +358,100 @@
       }
     }
   ],
-  "door-hinge": [
+  "sliding-track": [
     {
-      "skuPrefix": "HW-",
-      "attributes": { "hardware_type": ["hinge", "pivot"] }
+      "skuPrefix": "TRK-"
+    },
+    {
+      "skuPrefix": "TRACK-"
     }
   ],
-  "door-handle": [
-    { "skuPrefix": "HW-", "attributes": { "hardware_type": ["handle"] } },
-    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["handle"] } }
+  "spandrel-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["spandrel"]
+      }
+    }
   ],
-  "roller": [
-    { "skuPrefix": "HW-", "attributes": { "hardware_type": ["roller"] } }
+  "spider-fitting": [
+    {
+      "skuPrefix": "FG-",
+      "attributes": {
+        "fitting_type": ["spider"]
+      }
+    }
   ],
-  "lock": [
-    { "skuPrefix": "HW-", "attributes": { "hardware_type": ["lock"] } },
-    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["lock"] } }
-  ],
-  "floor-spring": [
-    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["floor_spring"] } }
-  ],
-  "glass-clamp": [
-    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["railing_clamp"] } }
-  ],
-  "screw": [
-    { "skuPrefix": "CON-", "attributes": { "consumable_type": ["screw"] } }
-  ],
-  "bracket": [
-    { "skuPrefix": "CON-", "attributes": { "consumable_type": ["bracket"] } },
-    { "skuPrefix": "FG-", "attributes": { "fitting_type": ["shelf_bracket"] } }
-  ],
-  "corner-connector": [
+  "suction-lifter": [
     {
       "skuPrefix": "CON-",
-      "attributes": { "consumable_type": ["corner_cleat"] }
+      "attributes": {
+        "consumable_type": ["handling"]
+      }
+    }
+  ],
+  "tape-roll": [
+    {
+      "skuPrefix": "SEAL-",
+      "attributes": {
+        "seal_type": ["glazing_tape", "spacer_tape"]
+      }
+    },
+    {
+      "skuPrefix": "CON-",
+      "attributes": {
+        "consumable_type": ["tape"]
+      }
+    }
+  ],
+  "tempered-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["tempered"]
+      }
+    },
+    {
+      "skuPrefix": "GLASS-",
+      "attributes": {
+        "glass_type": ["tempered"]
+      }
+    }
+  ],
+  "tinted-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "tint": ["grey", "bronze", "blue", "green"],
+        "glass_type": ["float"]
+      }
+    }
+  ],
+  "window-stay": [
+    {
+      "skuPrefix": "HW-",
+      "attributes": {
+        "hardware_type": ["stay"]
+      }
+    }
+  ],
+  "wired-glass": [
+    {
+      "skuPrefix": "GL-",
+      "attributes": {
+        "glass_type": ["wired"]
+      }
+    }
+  ],
+  "wool-pile": [
+    {
+      "skuPrefix": "WOOLPILE"
+    },
+    {
+      "skuPrefix": "SEAL-",
+      "attributes": {
+        "seal_type": ["wool_pile"]
+      }
     }
   ]
 }

@@ -6,77 +6,96 @@
       "id": "aluminum-profile",
       "label": "Aluminum profile",
       "category": "materials",
-      "tags": [
-        "aluminum",
-        "extrusion",
-        "frame",
-        "profile"
-      ],
+      "tags": ["aluminum", "extrusion", "frame", "profile"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame"
-      ],
+      "roles": ["frame"],
       "supportsGlassOpacity": false,
       "svg": "svg/aluminum-profile.svg",
       "hash": "d065dc2618236f61e6a8d158d541e8c0b3ec64573152cf10c5f723349003ba54",
       "bytes": 3940,
-      "glassFlow": {
-        "matches": [
-          {
-            "skuPrefix": "AL-"
-          }
-        ]
-      }
+      "glassFlow": { "matches": [{ "skuPrefix": "AL-" }] }
     },
     {
       "id": "awning-window",
       "label": "Awning window",
       "category": "components",
-      "tags": [
-        "awning",
-        "top-hung",
-        "ventilation",
-        "window"
-      ],
+      "tags": ["awning", "top-hung", "ventilation", "window"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["frame", "glass", "hardware", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/awning-window.svg",
       "hash": "e79b321c2ddc3307521c53b227ae3c6908193e5f06d16e978db47336ef6be919",
       "bytes": 7096,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "backer-rod",
+      "label": "Backer rod",
+      "category": "materials",
+      "tags": ["backer-rod", "foam", "glassflow-extension", "joint", "sealant"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "rubber",
+      "roles": ["rubber"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/backer-rod.svg",
+      "hash": "7fc57eccb35a82d8a2f58c94eca8b49b3d27af61b9e6689794266c3792a9622e",
+      "bytes": 4940,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "SEAL-",
+            "attributes": { "seal_type": ["backer_rod"] }
+          }
+        ]
+      }
+    },
+    {
+      "id": "blind-rivet",
+      "label": "Blind rivet",
+      "category": "hardware",
+      "tags": [
+        "aluminium",
+        "blind",
+        "fastener",
+        "glassflow-extension",
+        "rivet"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/blind-rivet.svg",
+      "hash": "ef1fca37fc9c36942e1f1d33b96a8a97459a9404a56ed37e890372a02ecca40a",
+      "bytes": 7568,
+      "glassFlow": {
+        "matches": [
+          {
+            "skuPrefix": "CON-",
+            "attributes": { "consumable_type": ["rivet"] }
+          }
+        ]
       }
     },
     {
       "id": "bracket",
       "label": "Bracket",
       "category": "hardware",
-      "tags": [
-        "angle",
-        "bracket",
-        "mounting",
-        "support"
-      ],
+      "tags": ["angle", "bracket", "mounting", "support"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/bracket.svg",
       "hash": "58db05ec215bce2b0c0f215152ee955bb2dc4f5173b243be715f95ddff5daeab",
@@ -85,19 +104,11 @@
         "matches": [
           {
             "skuPrefix": "CON-",
-            "attributes": {
-              "consumable_type": [
-                "bracket"
-              ]
-            }
+            "attributes": { "consumable_type": ["bracket"] }
           },
           {
             "skuPrefix": "FG-",
-            "attributes": {
-              "fitting_type": [
-                "shelf_bracket"
-              ]
-            }
+            "attributes": { "fitting_type": ["shelf_bracket"] }
           }
         ]
       }
@@ -106,73 +117,73 @@
       "id": "caliper",
       "label": "Caliper",
       "category": "tools",
-      "tags": [
-        "caliper",
-        "measure",
-        "thickness",
-        "vernier"
-      ],
+      "tags": ["caliper", "measure", "thickness", "vernier"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/caliper.svg",
       "hash": "4c5d28d9c1cfd768318dc035468f784718d7e88d798779d5589e142eb4b70ff1",
       "bytes": 14863,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "casement-window",
       "label": "Casement window",
       "category": "components",
-      "tags": [
-        "casement",
-        "hinged",
-        "sash",
-        "window"
-      ],
+      "tags": ["casement", "hinged", "sash", "window"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["frame", "glass", "hardware", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/casement-window.svg",
       "hash": "3097cdb638211e473a858bbc43cc0858cac548fd7c1a573747b335fd4cc78d92",
       "bytes": 7102,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "ceramic-frit-glass",
+      "label": "Ceramic-frit glass",
+      "category": "materials",
+      "tags": [
+        "ceramic-frit",
+        "coated",
+        "fritted",
+        "glass",
+        "glassflow-extension"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "glass",
+      "roles": ["frame", "glass"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/ceramic-frit-glass.svg",
+      "hash": "caf42a8046be483255f329b3c0dfd74e1488b080b5b73365bab1a7b955e2f794",
+      "bytes": 8266,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "GL-",
+            "attributes": { "glass_type": ["coated"], "tint": ["white"] }
+          }
+        ]
       }
     },
     {
       "id": "clear-glass",
       "label": "Clear glass",
       "category": "materials",
-      "tags": [
-        "float",
-        "glass",
-        "pane",
-        "transparent"
-      ],
+      "tags": ["float", "glass", "pane", "transparent"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "glass"
-      ],
+      "roles": ["glass"],
       "supportsGlassOpacity": true,
       "svg": "svg/clear-glass.svg",
       "hash": "d8a8ab4e81cdf6d2ad98a57360d0cdf1b1396b5604dfac1ab36bc2587ae97994",
@@ -181,14 +192,7 @@
         "matches": [
           {
             "skuPrefix": "GL-",
-            "attributes": {
-              "glass_type": [
-                "float"
-              ],
-              "tint": [
-                "clear"
-              ]
-            }
+            "attributes": { "glass_type": ["float"], "tint": ["clear"] }
           }
         ]
       }
@@ -197,21 +201,12 @@
       "id": "corner-connector",
       "label": "Corner connector",
       "category": "hardware",
-      "tags": [
-        "connector",
-        "corner",
-        "frame",
-        "joint"
-      ],
+      "tags": ["connector", "corner", "frame", "joint"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "hardware",
-      "roles": [
-        "frame",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["frame", "hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/corner-connector.svg",
       "hash": "79f782a78fcec60bd9d727082d62a8733cbfbfbb06eb6cfe9e7d31179204c8c1",
@@ -220,11 +215,7 @@
         "matches": [
           {
             "skuPrefix": "CON-",
-            "attributes": {
-              "consumable_type": [
-                "corner_cleat"
-              ]
-            }
+            "attributes": { "consumable_type": ["corner_cleat"] }
           }
         ]
       }
@@ -233,69 +224,85 @@
       "id": "cutting-table",
       "label": "Cutting table",
       "category": "equipment",
-      "tags": [
-        "cutting",
-        "glass",
-        "table",
-        "workshop"
-      ],
+      "tags": ["cutting", "glass", "table", "workshop"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "hardware"
-      ],
+      "roles": ["frame", "glass", "hardware"],
       "supportsGlassOpacity": true,
       "svg": "svg/cutting-table.svg",
       "hash": "400f981c45f5396044e811e4b9ae005a7b61148a3671caf3705fced717b3e950",
       "bytes": 5017,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "cutting-wheel",
+      "label": "Cutting wheel",
+      "category": "tools",
+      "tags": [
+        "carbide",
+        "glass-cutter",
+        "glassflow-extension",
+        "scoring",
+        "wheel"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/cutting-wheel.svg",
+      "hash": "d636c2d4aaaaae810fd45b0643aa046b44ae4ff1dff11540fb224d16911002ea",
+      "bytes": 7076,
+      "glassFlow": { "matches": [{ "skuPrefix": "CON-13" }] }
+    },
+    {
+      "id": "door-closer",
+      "label": "Door closer",
+      "category": "hardware",
+      "tags": [
+        "closer",
+        "door",
+        "glassflow-extension",
+        "hydraulic",
+        "overhead"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "hardware",
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/door-closer.svg",
+      "hash": "08df445d5b4ddb433721ba2a8e9524e433ec703df48fb64cfb6abbfd58d16000",
+      "bytes": 4748,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          { "skuPrefix": "HW-", "attributes": { "hardware_type": ["closer"] } }
+        ]
       }
     },
     {
       "id": "door-handle",
       "label": "Door handle",
       "category": "hardware",
-      "tags": [
-        "backplate",
-        "door",
-        "handle",
-        "lever"
-      ],
+      "tags": ["backplate", "door", "handle", "lever"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/door-handle.svg",
       "hash": "2518ef3a9a11a815096f3f4be02305d752418bd97637b510700e93f85bdb3688",
       "bytes": 6186,
       "glassFlow": {
         "matches": [
-          {
-            "skuPrefix": "HW-",
-            "attributes": {
-              "hardware_type": [
-                "handle"
-              ]
-            }
-          },
-          {
-            "skuPrefix": "FG-",
-            "attributes": {
-              "fitting_type": [
-                "handle"
-              ]
-            }
-          }
+          { "skuPrefix": "HW-", "attributes": { "hardware_type": ["handle"] } },
+          { "skuPrefix": "FG-", "attributes": { "fitting_type": ["handle"] } },
+          { "skuPrefix": "HANDLE" }
         ]
       }
     },
@@ -303,20 +310,12 @@
       "id": "door-hinge",
       "label": "Door hinge",
       "category": "hardware",
-      "tags": [
-        "door",
-        "hinge",
-        "metal",
-        "pivot"
-      ],
+      "tags": ["door", "hinge", "metal", "pivot"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/door-hinge.svg",
       "hash": "91e83e73987e2ae4e309ccf59f52e270695348f42f64e2da691bbcd8fb40885e",
@@ -325,13 +324,34 @@
         "matches": [
           {
             "skuPrefix": "HW-",
-            "attributes": {
-              "hardware_type": [
-                "hinge",
-                "pivot"
-              ]
-            }
+            "attributes": { "hardware_type": ["hinge", "pivot"] }
           }
+        ]
+      }
+    },
+    {
+      "id": "door-stopper",
+      "label": "Door stopper",
+      "category": "hardware",
+      "tags": [
+        "door-stop",
+        "floor",
+        "glassflow-extension",
+        "rubber-tip",
+        "stopper"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["metal", "rubber"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/door-stopper.svg",
+      "hash": "cdd955b06b23228b8689e0e8b90a3c2eb507e49571b1c27ac4c1b303d9f78bdf",
+      "bytes": 7822,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "HW-", "attributes": { "hardware_type": ["stopper"] } }
         ]
       }
     },
@@ -339,103 +359,60 @@
       "id": "drill",
       "label": "Drill",
       "category": "tools",
-      "tags": [
-        "cordless",
-        "drill",
-        "drilling",
-        "power-tool"
-      ],
+      "tags": ["cordless", "drill", "drilling", "power-tool"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "accent",
-      "roles": [
-        "accent",
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["accent", "hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/drill.svg",
       "hash": "298e6a2fb9fc77bdf33ea770dbb395c1dfa1ac55f439f90d02352712b3bdf73d",
       "bytes": 8080,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "fish-tank",
       "label": "Fish tank",
       "category": "components",
-      "tags": [
-        "aquarium",
-        "glass",
-        "tank",
-        "water"
-      ],
+      "tags": ["aquarium", "glass", "tank", "water"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "accent",
-        "frame",
-        "glass",
-        "hardware"
-      ],
+      "roles": ["accent", "frame", "glass", "hardware"],
       "supportsGlassOpacity": true,
       "svg": "svg/fish-tank.svg",
       "hash": "4c18e643987c0ef70361cf50142de6ca762b033ea2bd32874fb69bb57c602e80",
       "bytes": 11085,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "fixed-window",
       "label": "Fixed window",
       "category": "components",
-      "tags": [
-        "fixed",
-        "frame",
-        "glazing",
-        "window"
-      ],
+      "tags": ["fixed", "frame", "glazing", "window"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "rubber"
-      ],
+      "roles": ["frame", "glass", "rubber"],
       "supportsGlassOpacity": true,
       "svg": "svg/fixed-window.svg",
       "hash": "0725bc9f1604b4f453898b2ba87d017bd29762aa19cfd38b6025d911a178a32f",
       "bytes": 5491,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "floor-spring",
       "label": "Floor spring",
       "category": "hardware",
-      "tags": [
-        "closer",
-        "door-closer",
-        "floor-spring",
-        "pivot"
-      ],
+      "tags": ["closer", "door-closer", "floor-spring", "pivot"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/floor-spring.svg",
       "hash": "1fdcf0bc992f2f7c30eda25d0c73131ca70081d4f5ff8a7d04dba9d444cf5a12",
@@ -444,12 +421,34 @@
         "matches": [
           {
             "skuPrefix": "FG-",
-            "attributes": {
-              "fitting_type": [
-                "floor_spring"
-              ]
-            }
+            "attributes": { "fitting_type": ["floor_spring"] }
           }
+        ]
+      }
+    },
+    {
+      "id": "flyscreen-corner-key",
+      "label": "Flyscreen fitting",
+      "category": "hardware",
+      "tags": [
+        "corner-key",
+        "flyscreen",
+        "glassflow-extension",
+        "pull-tab",
+        "screen"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "hardware",
+      "roles": ["hardware"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/flyscreen-corner-key.svg",
+      "hash": "9d20aa8b21bac8d100a0eb069aa08eb480d9d4a7c31107296642aad60fa94aee",
+      "bytes": 6111,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "HW-", "attributes": { "hardware_type": ["screen"] } }
         ]
       }
     },
@@ -457,61 +456,84 @@
       "id": "folding-door",
       "label": "Folding door",
       "category": "components",
-      "tags": [
-        "bifold",
-        "door",
-        "folding",
-        "track"
-      ],
+      "tags": ["bifold", "door", "folding", "track"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["frame", "glass", "hardware", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/folding-door.svg",
       "hash": "803d7434c1059e61210c8c43a2ae7f2e1fc97ae09ba8591932d4d1a9b719bc01",
       "bytes": 19777,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "frame-anchor",
+      "label": "Frame anchor",
+      "category": "hardware",
+      "tags": ["anchor", "expansion", "fixing", "glassflow-extension", "plug"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "hardware",
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/frame-anchor.svg",
+      "hash": "e4e6ff40670197eb0ba5fa84037e571bc69a0902dc5a8f7afc9a0cda6098def0",
+      "bytes": 22039,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "CON-",
+            "attributes": { "consumable_type": ["anchor"] }
+          }
+        ]
       }
     },
     {
       "id": "frosted-glass",
       "label": "Frosted glass",
       "category": "materials",
-      "tags": [
-        "frosted",
-        "glass",
-        "obscure",
-        "privacy"
-      ],
+      "tags": ["frosted", "glass", "obscure", "privacy"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "glass"
-      ],
+      "roles": ["glass"],
       "supportsGlassOpacity": true,
       "svg": "svg/frosted-glass.svg",
       "hash": "362b037988843e157e9724042f724cf6d02bd1b15810cd918ce27334f61913f8",
       "bytes": 2154,
       "glassFlow": {
         "matches": [
-          {
-            "skuPrefix": "GL-",
-            "attributes": {
-              "tint": [
-                "frosted"
-              ]
-            }
-          }
+          { "skuPrefix": "GL-", "attributes": { "tint": ["frosted"] } }
+        ]
+      }
+    },
+    {
+      "id": "glass-channel",
+      "label": "Glass channel",
+      "category": "hardware",
+      "tags": [
+        "channel",
+        "fixed-glass",
+        "glassflow-extension",
+        "glazing",
+        "u-channel"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["glass", "metal"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/glass-channel.svg",
+      "hash": "b8cd2cf05969219a084e37af170691dae2d8969e24b875b88a258e717141a36c",
+      "bytes": 2854,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "FG-", "attributes": { "fitting_type": ["channel"] } }
         ]
       }
     },
@@ -519,22 +541,12 @@
       "id": "glass-clamp",
       "label": "Glass clamp",
       "category": "hardware",
-      "tags": [
-        "clamp",
-        "fitting",
-        "glass",
-        "railing"
-      ],
+      "tags": ["clamp", "fitting", "glass", "railing"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "glass",
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["glass", "hardware", "metal", "rubber"],
       "supportsGlassOpacity": true,
       "svg": "svg/glass-clamp.svg",
       "hash": "719d0fea1ba6540c5607ef9e22960197b9055df987783eae989c9e8f942b4054",
@@ -543,11 +555,36 @@
         "matches": [
           {
             "skuPrefix": "FG-",
-            "attributes": {
-              "fitting_type": [
-                "railing_clamp"
-              ]
-            }
+            "attributes": { "fitting_type": ["railing_clamp"] }
+          }
+        ]
+      }
+    },
+    {
+      "id": "glass-cleaner",
+      "label": "Glass cleaner",
+      "category": "materials",
+      "tags": [
+        "cleaner",
+        "consumable",
+        "glassflow-extension",
+        "maintenance",
+        "spray"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "accent",
+      "roles": ["accent", "hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/glass-cleaner.svg",
+      "hash": "f5bad5cffa28f9a94656b8d6f05f350ccbf9442fa8008a03b075f1b33dab2b29",
+      "bytes": 10888,
+      "glassFlow": {
+        "matches": [
+          {
+            "skuPrefix": "CON-",
+            "attributes": { "consumable_type": ["cleaner"] }
           }
         ]
       }
@@ -556,220 +593,254 @@
       "id": "glass-cutter",
       "label": "Glass cutter",
       "category": "tools",
-      "tags": [
-        "cutting",
-        "glass",
-        "hand-tool",
-        "scoring"
-      ],
+      "tags": ["cutting", "glass", "hand-tool", "scoring"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "hardware",
-      "roles": [
-        "accent",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["accent", "hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/glass-cutter.svg",
       "hash": "8b25b5da91fceaf1e8fce4d0e7ee7c2e969fae2895f35e44ac5fc50a2008262c",
       "bytes": 10848,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
-      "id": "glass-nippers",
-      "label": "Glass nippers",
+      "id": "glass-drill-bit",
+      "label": "Glass drill bit",
       "category": "tools",
       "tags": [
-        "grozing",
-        "nippers",
-        "pliers",
-        "trimming"
+        "diamond",
+        "drill-bit",
+        "drilling",
+        "glass",
+        "glassflow-extension"
       ],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/glass-drill-bit.svg",
+      "hash": "2753ddf27f62a6bc9636be92be9c2180c85d4c67525c58a7fe6a1c4d239bf6aa",
+      "bytes": 5929,
+      "glassFlow": { "matches": [{ "skuPrefix": "CON-14" }] }
+    },
+    {
+      "id": "glass-nippers",
+      "label": "Glass nippers",
+      "category": "tools",
+      "tags": ["grozing", "nippers", "pliers", "trimming"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/glass-nippers.svg",
       "hash": "17f2367942a1cb2ef3566a7def336bc59428676e67814e98f01ea6011824f508",
       "bytes": 8441,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "glass-partition",
       "label": "Glass partition",
       "category": "components",
-      "tags": [
-        "glass",
-        "office",
-        "partition",
-        "wall"
-      ],
+      "tags": ["glass", "office", "partition", "wall"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "glass",
-        "metal"
-      ],
+      "roles": ["glass", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/glass-partition.svg",
       "hash": "f4fd108562851ae90beefe507b62ad905d1ed072dff064af7a443ff64c279663",
       "bytes": 3504,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "glass-pivot",
+      "label": "Glass pivot",
+      "category": "hardware",
+      "tags": ["door", "frameless", "glassflow-extension", "pin", "pivot"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "hardware",
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/glass-pivot.svg",
+      "hash": "20f7034234ceda9974d86b952bce53154c991cb4a752ceec4df37c5f2fed63d0",
+      "bytes": 8172,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          { "skuPrefix": "FG-", "attributes": { "fitting_type": ["pivot"] } }
+        ]
       }
     },
     {
       "id": "glass-railing",
       "label": "Glass railing",
       "category": "components",
-      "tags": [
-        "balcony",
-        "balustrade",
-        "glass",
-        "railing"
-      ],
+      "tags": ["balcony", "balustrade", "glass", "railing"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "glass",
-        "metal"
-      ],
+      "roles": ["glass", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/glass-railing.svg",
       "hash": "fa3b26efe59fc30fc932d03ef68011dd79acc1cdd471b48f0e5347dd2d138f87",
       "bytes": 4367,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "glass-running-pliers",
       "label": "Glass running pliers",
       "category": "tools",
+      "tags": ["breaking", "pliers", "running", "scored-glass"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["metal", "rubber"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/glass-running-pliers.svg",
+      "hash": "07b8938e0c324e723451c57870a62cf258a5fa349c2da698f44874d3ede476a8",
+      "bytes": 6277,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "glass-standoff",
+      "label": "Glass standoff",
+      "category": "hardware",
       "tags": [
-        "breaking",
-        "pliers",
-        "running",
-        "scored-glass"
+        "canopy",
+        "fitting",
+        "glassflow-extension",
+        "railing",
+        "standoff"
       ],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "metal",
-        "rubber"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
-      "svg": "svg/glass-running-pliers.svg",
-      "hash": "07b8938e0c324e723451c57870a62cf258a5fa349c2da698f44874d3ede476a8",
-      "bytes": 6277,
+      "svg": "svg/glass-standoff.svg",
+      "hash": "40ace5e5c55d66f0b2b5559dd146fc1a463b22957d5a4481a850e3d37895a001",
+      "bytes": 5231,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "FG-",
+            "attributes": { "fitting_type": ["standoff", "canopy"] }
+          }
+        ]
       }
     },
     {
       "id": "grinder",
       "label": "Grinder",
       "category": "tools",
-      "tags": [
-        "angle-grinder",
-        "grinder",
-        "polishing",
-        "power-tool"
-      ],
+      "tags": ["angle-grinder", "grinder", "polishing", "power-tool"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "accent",
-      "roles": [
-        "accent",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["accent", "hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/grinder.svg",
       "hash": "ba602f7cb2a78ae9cbdc1770f8efef6c5cb3c38970706ce323bb6fd89a2765f0",
       "bytes": 7869,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "heat-strengthened-glass",
+      "label": "Heat-strengthened glass",
+      "category": "materials",
+      "tags": ["annealed", "glass", "glassflow-extension", "heat-strengthened"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "glass",
+      "roles": ["accent", "glass"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/heat-strengthened-glass.svg",
+      "hash": "65394641e9bd4edd05313f819c46243f118eb5f9b8295a628c25a295579eccde",
+      "bytes": 2834,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "GL-",
+            "attributes": { "glass_type": ["heat_strengthened"] }
+          }
+        ]
       }
     },
     {
       "id": "hinged-glass-door",
       "label": "Hinged glass door",
       "category": "components",
-      "tags": [
-        "door",
-        "frameless",
-        "glass",
-        "hinged"
-      ],
+      "tags": ["door", "frameless", "glass", "hinged"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "glass",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["glass", "hardware", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/hinged-glass-door.svg",
       "hash": "f3ea80c6e4552603c560eba3410e5560da04885402e40fa50e8957ea083873f5",
       "bytes": 6143,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "igu-spacer",
+      "label": "IGU spacer bar",
+      "category": "materials",
+      "tags": [
+        "glassflow-extension",
+        "igu",
+        "insulated",
+        "spacer",
+        "warm-edge"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["accent", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/igu-spacer.svg",
+      "hash": "92d5e869aa222d4717fafd996250d9b2efc536af79078a52794156220f09dad4",
+      "bytes": 4223,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "SEAL-",
+            "attributes": { "seal_type": ["igu_spacer"] }
+          }
+        ]
       }
     },
     {
       "id": "insulated-glass",
       "label": "Insulated glass",
       "category": "materials",
-      "tags": [
-        "double-glazing",
-        "glass",
-        "igu",
-        "insulated"
-      ],
+      "tags": ["double-glazing", "glass", "igu", "insulated"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "glass",
-        "metal"
-      ],
+      "roles": ["glass", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/insulated-glass.svg",
       "hash": "35c595e8d3930aab4cf76a64944b6f1b137fa23cfc938ccabaf3d80e702b59c6",
       "bytes": 4143,
       "glassFlow": {
         "matches": [
-          {
-            "skuPrefix": "GL-",
-            "attributes": {
-              "glass_type": [
-                "insulated"
-              ]
-            }
-          }
+          { "skuPrefix": "GL-", "attributes": { "glass_type": ["insulated"] } }
         ]
       }
     },
@@ -777,34 +848,19 @@
       "id": "laminated-glass",
       "label": "Laminated glass",
       "category": "materials",
-      "tags": [
-        "glass",
-        "interlayer",
-        "laminated",
-        "safety"
-      ],
+      "tags": ["glass", "interlayer", "laminated", "safety"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "accent",
-        "glass"
-      ],
+      "roles": ["accent", "glass"],
       "supportsGlassOpacity": true,
       "svg": "svg/laminated-glass.svg",
       "hash": "3d6255d9cd4f5b008e742bf54a64e1d334367a3aab12a81e58b94b19e681153e",
       "bytes": 2351,
       "glassFlow": {
         "matches": [
-          {
-            "skuPrefix": "GL-",
-            "attributes": {
-              "glass_type": [
-                "laminated"
-              ]
-            }
-          }
+          { "skuPrefix": "GL-", "attributes": { "glass_type": ["laminated"] } }
         ]
       }
     },
@@ -812,42 +868,84 @@
       "id": "lock",
       "label": "Lock",
       "category": "hardware",
-      "tags": [
-        "keyhole",
-        "latch",
-        "lock",
-        "security"
-      ],
+      "tags": ["keyhole", "latch", "lock", "security"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/lock.svg",
       "hash": "5df3fa67cb0d709126869b68e38ecc5342634391b3b47d29dcb25aa93be8141b",
       "bytes": 3563,
       "glassFlow": {
         "matches": [
+          { "skuPrefix": "HW-", "attributes": { "hardware_type": ["lock"] } },
+          { "skuPrefix": "FG-", "attributes": { "fitting_type": ["lock"] } },
+          { "skuPrefix": "LOCK-" }
+        ]
+      }
+    },
+    {
+      "id": "low-e-glass",
+      "label": "Low-E glass",
+      "category": "materials",
+      "tags": ["coated", "glass", "glassflow-extension", "insulating", "low-e"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "glass",
+      "roles": ["accent", "glass", "metal"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/low-e-glass.svg",
+      "hash": "60ca204ac72c843e2920f679727fec79f9c3d4f2674a2b8dd1273001f3aaba5e",
+      "bytes": 2389,
+      "glassFlow": {
+        "matches": [
           {
-            "skuPrefix": "HW-",
-            "attributes": {
-              "hardware_type": [
-                "lock"
-              ]
-            }
-          },
-          {
-            "skuPrefix": "FG-",
-            "attributes": {
-              "fitting_type": [
-                "lock"
-              ]
-            }
+            "skuPrefix": "GL-",
+            "attributes": { "glass_type": ["coated"], "tint": ["clear"] }
           }
+        ]
+      }
+    },
+    {
+      "id": "low-iron-glass",
+      "label": "Low-iron glass",
+      "category": "materials",
+      "tags": ["glass", "glassflow-extension", "low-iron", "ultra-clear"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "glass",
+      "roles": ["accent", "glass"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/low-iron-glass.svg",
+      "hash": "b5eb7f3b13b0b8804ce461643a319530f7ba98a218da3fead57b4f5d07da58ba",
+      "bytes": 1547,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "GL-", "attributes": { "tint": ["ultra_clear"] } }
+        ]
+      }
+    },
+    {
+      "id": "magnetic-catch",
+      "label": "Magnetic catch",
+      "category": "hardware",
+      "tags": ["catch", "door", "glassflow-extension", "latch", "magnet"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "hardware",
+      "roles": ["hardware", "metal", "rubber"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/magnetic-catch.svg",
+      "hash": "fe7da716d19d9f48bc4bee244037dea36d392334a62e5f2f288cc4c60c2daf02",
+      "bytes": 2424,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "HW-", "attributes": { "hardware_type": ["catch"] } }
         ]
       }
     },
@@ -855,60 +953,87 @@
       "id": "measuring-tape",
       "label": "Measuring tape",
       "category": "tools",
-      "tags": [
-        "length",
-        "marking",
-        "measure",
-        "tape"
-      ],
+      "tags": ["length", "marking", "measure", "tape"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "accent",
-      "roles": [
-        "accent",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["accent", "hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/measuring-tape.svg",
       "hash": "7ffa1394bfd1187c1789f8fa5f84c1a9240ce77ffc83e106ecce53a956d97561",
       "bytes": 11365,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "mirror",
       "label": "Mirror",
       "category": "materials",
-      "tags": [
-        "glass",
-        "mirror",
-        "reflective",
-        "silvered"
-      ],
+      "tags": ["glass", "mirror", "reflective", "silvered"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "metal"
-      ],
+      "roles": ["metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/mirror.svg",
       "hash": "cecde1e6a799d7f6da967d4a9b153430d962dcbeac97f064ac28f41432e8caa4",
       "bytes": 1213,
       "glassFlow": {
         "matches": [
-          {
-            "skuPrefix": "GL-",
-            "attributes": {
-              "glass_type": [
-                "mirror"
-              ]
-            }
-          }
+          { "skuPrefix": "GL-", "attributes": { "glass_type": ["mirror"] } }
+        ]
+      }
+    },
+    {
+      "id": "patch-fitting",
+      "label": "Patch fitting",
+      "category": "hardware",
+      "tags": [
+        "fitting",
+        "frameless",
+        "glass-door",
+        "glassflow-extension",
+        "patch"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["glass", "hardware", "metal"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/patch-fitting.svg",
+      "hash": "5b6e9e37c75322654f8aae343246929afbe63e3ecab57298e408271e6a6ba09b",
+      "bytes": 3136,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "FG-", "attributes": { "fitting_type": ["patch"] } }
+        ]
+      }
+    },
+    {
+      "id": "patterned-glass",
+      "label": "Patterned glass",
+      "category": "materials",
+      "tags": [
+        "fluted",
+        "glass",
+        "glassflow-extension",
+        "patterned",
+        "privacy"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "glass",
+      "roles": ["glass"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/patterned-glass.svg",
+      "hash": "c54fe159b4124ba6e73121ee8920b0a8f06f525326ff871b605977bb14ac0883",
+      "bytes": 7510,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "GL-", "attributes": { "glass_type": ["patterned"] } }
         ]
       }
     },
@@ -916,64 +1041,62 @@
       "id": "polishing-machine",
       "label": "Polishing machine",
       "category": "equipment",
-      "tags": [
-        "edge",
-        "machine",
-        "polisher",
-        "polishing"
-      ],
+      "tags": ["edge", "machine", "polisher", "polishing"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "accent",
-        "frame",
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["accent", "frame", "hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/polishing-machine.svg",
       "hash": "22488416ee8367fffa5d85aa0d7834c9028bcccc3222a99366003691a606e78b",
       "bytes": 11546,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "reflective-glass",
+      "label": "Reflective glass",
+      "category": "materials",
+      "tags": ["coated", "glass", "glassflow-extension", "reflective", "solar"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "glass",
+      "roles": ["glass", "metal"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/reflective-glass.svg",
+      "hash": "9a14a74eb0a0bfc9ea7f598e68de7cf3358ee42ced8a3e93bb556fdb4508e5af",
+      "bytes": 1896,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "GL-",
+            "attributes": {
+              "glass_type": ["coated"],
+              "tint": ["silver", "blue"]
+            }
+          }
+        ]
       }
     },
     {
       "id": "roller",
       "label": "Roller",
       "category": "hardware",
-      "tags": [
-        "carriage",
-        "roller",
-        "sliding",
-        "wheel"
-      ],
+      "tags": ["carriage", "roller", "sliding", "wheel"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "hardware",
-      "roles": [
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/roller.svg",
       "hash": "18d2653c5bce5155178c35396eb5eab4d829cfd19a97aa103e2fa4d8ae744bb0",
       "bytes": 3455,
       "glassFlow": {
         "matches": [
-          {
-            "skuPrefix": "HW-",
-            "attributes": {
-              "hardware_type": [
-                "roller"
-              ]
-            }
-          }
+          { "skuPrefix": "HW-", "attributes": { "hardware_type": ["roller"] } },
+          { "skuPrefix": "ROLLER-" }
         ]
       }
     },
@@ -981,19 +1104,12 @@
       "id": "rubber-seal",
       "label": "Rubber seal",
       "category": "materials",
-      "tags": [
-        "gasket",
-        "rubber",
-        "seal",
-        "weatherstrip"
-      ],
+      "tags": ["gasket", "rubber", "seal", "weatherstrip"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "rubber",
-      "roles": [
-        "rubber"
-      ],
+      "roles": ["rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/rubber-seal.svg",
       "hash": "30aa96c9394b1f788b136bc2ddc417cd3badd2f2eaa9fc16789e3a241f559339",
@@ -1010,7 +1126,8 @@
                 "weather_seal"
               ]
             }
-          }
+          },
+          { "skuPrefix": "GASKET-" }
         ]
       }
     },
@@ -1018,47 +1135,28 @@
       "id": "safety-gloves",
       "label": "Safety gloves",
       "category": "tools",
-      "tags": [
-        "gloves",
-        "hands",
-        "ppe",
-        "protection"
-      ],
+      "tags": ["gloves", "hands", "ppe", "protection"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "accent",
-      "roles": [
-        "accent",
-        "hardware",
-        "rubber"
-      ],
+      "roles": ["accent", "hardware", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/safety-gloves.svg",
       "hash": "585148a94f60ce91dcc5c62c683f432a4f2ecd6c1f10fe2f3f68674e1158e1e9",
       "bytes": 9060,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "screw",
       "label": "Screw",
       "category": "hardware",
-      "tags": [
-        "fastener",
-        "mounting",
-        "screw",
-        "thread"
-      ],
+      "tags": ["fastener", "mounting", "screw", "thread"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/screw.svg",
       "hash": "b89bb74290de433a15fb8f6ef04a0bdeaf1e28737f3ee36ec68485c3350986ae",
@@ -1067,11 +1165,41 @@
         "matches": [
           {
             "skuPrefix": "CON-",
-            "attributes": {
-              "consumable_type": [
-                "screw"
-              ]
-            }
+            "attributes": { "consumable_type": ["screw"] }
+          }
+        ]
+      }
+    },
+    {
+      "id": "setting-block",
+      "label": "Setting block",
+      "category": "materials",
+      "tags": [
+        "glassflow-extension",
+        "glazing-block",
+        "neoprene",
+        "packer",
+        "setting-block"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "rubber",
+      "roles": ["hardware", "rubber"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/setting-block.svg",
+      "hash": "4dfded994519d9b2abbbd259bf8480ed955e4b27d4dc031294066278542b3cf1",
+      "bytes": 2153,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "SETTING-" },
+          {
+            "skuPrefix": "SEAL-",
+            "attributes": { "seal_type": ["anti_walk_block"] }
+          },
+          {
+            "skuPrefix": "CON-",
+            "attributes": { "consumable_type": ["packer"] }
           }
         ]
       }
@@ -1080,49 +1208,57 @@
       "id": "shower-enclosure",
       "label": "Shower enclosure",
       "category": "components",
+      "tags": ["bathroom", "enclosure", "glass", "shower"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "glass",
+      "roles": ["glass", "hardware", "metal", "primary"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/shower-enclosure.svg",
+      "hash": "01abc3df662850606130cdf3c8aa980b6ef524e76931fabf1afa2ac4ce0223d7",
+      "bytes": 6601,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "shower-hinge",
+      "label": "Shower hinge",
+      "category": "hardware",
       "tags": [
-        "bathroom",
-        "enclosure",
-        "glass",
+        "glass-to-glass",
+        "glass-to-wall",
+        "glassflow-extension",
+        "hinge",
         "shower"
       ],
       "aliases": [],
       "status": "review",
       "approved": false,
-      "primaryRole": "glass",
-      "roles": [
-        "glass",
-        "hardware",
-        "metal",
-        "primary"
-      ],
-      "supportsGlassOpacity": true,
-      "svg": "svg/shower-enclosure.svg",
-      "hash": "01abc3df662850606130cdf3c8aa980b6ef524e76931fabf1afa2ac4ce0223d7",
-      "bytes": 6601,
+      "primaryRole": "metal",
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/shower-hinge.svg",
+      "hash": "18ac4930ce91d079560dd9d889ed91d2f2cea84f576df5e699baa064659cf525",
+      "bytes": 4656,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "FG-",
+            "attributes": { "fitting_type": ["shower_hinge"] }
+          }
+        ]
       }
     },
     {
       "id": "silicone",
       "label": "Silicone",
       "category": "materials",
-      "tags": [
-        "bead",
-        "caulk",
-        "sealant",
-        "silicone"
-      ],
+      "tags": ["bead", "caulk", "sealant", "silicone"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "accent",
-      "roles": [
-        "accent",
-        "glass",
-        "metal"
-      ],
+      "roles": ["accent", "glass", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/silicone.svg",
       "hash": "dcee638db61af649504d6f017ee0d3f48d87f74b81d11ca8d3dae6114e2e7f09",
@@ -1132,11 +1268,7 @@
           {
             "skuPrefix": "SEAL-",
             "attributes": {
-              "seal_type": [
-                "silicone",
-                "structural_silicone",
-                "igu_sealant"
-              ]
+              "seal_type": ["silicone", "structural_silicone", "igu_sealant"]
             }
           }
         ]
@@ -1146,286 +1278,251 @@
       "id": "silicone-gun",
       "label": "Silicone gun",
       "category": "tools",
-      "tags": [
-        "applicator",
-        "caulking",
-        "gun",
-        "silicone"
-      ],
+      "tags": ["applicator", "caulking", "gun", "silicone"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "accent",
-      "roles": [
-        "accent",
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["accent", "hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/silicone-gun.svg",
       "hash": "252d602756fd579c5221b8ef37c339613e1875bffb48226e08969341cf563bcf",
       "bytes": 10361,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "skylight",
       "label": "Skylight",
       "category": "components",
-      "tags": [
-        "glazing",
-        "roof",
-        "rooflight",
-        "skylight"
-      ],
+      "tags": ["glazing", "roof", "rooflight", "skylight"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "hardware"
-      ],
+      "roles": ["frame", "glass", "hardware"],
       "supportsGlassOpacity": true,
       "svg": "svg/skylight.svg",
       "hash": "4d0b6197dc93e66bed2bc8343f47d96b3c8cbd0f30455db69c7d26844a2145c5",
       "bytes": 3965,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "sliding-door",
       "label": "Sliding door",
       "category": "components",
-      "tags": [
-        "door",
-        "glazing",
-        "patio",
-        "sliding"
-      ],
+      "tags": ["door", "glazing", "patio", "sliding"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["frame", "glass", "hardware", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/sliding-door.svg",
       "hash": "d0cd34789bf2d21d2a40a5afdc5e65f7af35144d40f466983fdc84f81176810a",
       "bytes": 5008,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "sliding-track",
       "label": "Sliding track",
       "category": "hardware",
-      "tags": [
-        "guide",
-        "rail",
-        "sliding",
-        "track"
-      ],
+      "tags": ["guide", "rail", "sliding", "track"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal"
-      ],
+      "roles": ["hardware", "metal"],
       "supportsGlassOpacity": false,
       "svg": "svg/sliding-track.svg",
       "hash": "11f222e51b7b54ccccbf07296f2db0d69cd0b7846fb6133083df83dbe043f0d6",
       "bytes": 3405,
       "glassFlow": {
-        "matches": [
-          {
-            "skuPrefix": "TRK-"
-          }
-        ]
+        "matches": [{ "skuPrefix": "TRK-" }, { "skuPrefix": "TRACK-" }]
       }
     },
     {
       "id": "sliding-window",
       "label": "Sliding window",
       "category": "components",
-      "tags": [
-        "aluminum",
-        "glazing",
-        "sliding",
-        "window"
-      ],
+      "tags": ["aluminum", "glazing", "sliding", "window"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["frame", "glass", "hardware", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/sliding-window.svg",
       "hash": "7546902f5b86f278451365b99009683a4345375ba0484cbc264debe9f1626819",
       "bytes": 4470,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "spandrel-glass",
+      "label": "Spandrel glass",
+      "category": "materials",
+      "tags": ["facade", "glass", "glassflow-extension", "opaque", "spandrel"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "hardware",
+      "roles": ["glass", "hardware"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/spandrel-glass.svg",
+      "hash": "2e83c0d62a47dbbc4508e8c240b3399d1ff85a10b2e12e5214ef93fa0585708d",
+      "bytes": 1713,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          { "skuPrefix": "GL-", "attributes": { "glass_type": ["spandrel"] } }
+        ]
+      }
+    },
+    {
+      "id": "spider-fitting",
+      "label": "Spider fitting",
+      "category": "hardware",
+      "tags": [
+        "facade",
+        "fitting",
+        "glassflow-extension",
+        "point-fixing",
+        "spider"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/spider-fitting.svg",
+      "hash": "eda72d2f28c97d3a85ea6d40bf1515d97cedd02c9bd94bf606bcdb93ea076ddc",
+      "bytes": 4816,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "FG-", "attributes": { "fitting_type": ["spider"] } }
+        ]
       }
     },
     {
       "id": "spirit-level",
       "label": "Spirit level",
       "category": "tools",
-      "tags": [
-        "alignment",
-        "bubble",
-        "level",
-        "spirit"
-      ],
+      "tags": ["alignment", "bubble", "level", "spirit"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "accent",
-        "frame",
-        "glass",
-        "hardware",
-        "rubber"
-      ],
+      "roles": ["accent", "frame", "glass", "hardware", "rubber"],
       "supportsGlassOpacity": true,
       "svg": "svg/spirit-level.svg",
       "hash": "a49152b42b4ecfe7621d1230d9e9ee8949ec56006f76e7256b607a06cc3ced23",
       "bytes": 3706,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "storage-rack",
       "label": "Storage rack",
       "category": "equipment",
-      "tags": [
-        "a-frame",
-        "rack",
-        "sheets",
-        "storage"
-      ],
+      "tags": ["a-frame", "rack", "sheets", "storage"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "glass",
-        "rubber"
-      ],
+      "roles": ["frame", "glass", "rubber"],
       "supportsGlassOpacity": true,
       "svg": "svg/storage-rack.svg",
       "hash": "d54ea15cfae18ad1859ead7d9ae63f6c893477fc358619d570001a331dc91f3d",
       "bytes": 5375,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "straight-edge",
       "label": "Straight edge",
       "category": "tools",
-      "tags": [
-        "cutting",
-        "guide",
-        "ruler",
-        "straight-edge"
-      ],
+      "tags": ["cutting", "guide", "ruler", "straight-edge"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "metal",
-      "roles": [
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/straight-edge.svg",
       "hash": "d4d4bfff434d678081eec16d1f1085b91c1682724125d4f3bc1e563eb00adf4b",
       "bytes": 14867,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "suction-lifter",
       "label": "Suction lifter",
       "category": "tools",
-      "tags": [
-        "cup",
-        "handling",
-        "lifter",
-        "suction"
-      ],
+      "tags": ["cup", "handling", "lifter", "suction"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "rubber",
-      "roles": [
-        "accent",
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["accent", "hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/suction-lifter.svg",
       "hash": "c52319961e39376559c8372ab25667135cae024bbea8008b0ec4b0f2bfa86b0b",
       "bytes": 13667,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          {
+            "skuPrefix": "CON-",
+            "attributes": { "consumable_type": ["handling"] }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tape-roll",
+      "label": "Tape roll",
+      "category": "materials",
+      "tags": [
+        "adhesive",
+        "glassflow-extension",
+        "glazing-tape",
+        "masking-tape",
+        "tape"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "accent",
+      "roles": ["accent", "hardware"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/tape-roll.svg",
+      "hash": "29191eb526dabab7a73841464f3b8ea9c5bb9e389d6a4962cc4d2f66c0d746bc",
+      "bytes": 3900,
+      "glassFlow": {
+        "matches": [
+          {
+            "skuPrefix": "SEAL-",
+            "attributes": { "seal_type": ["glazing_tape", "spacer_tape"] }
+          },
+          { "skuPrefix": "CON-", "attributes": { "consumable_type": ["tape"] } }
+        ]
       }
     },
     {
       "id": "tempered-glass",
       "label": "Tempered glass",
       "category": "materials",
-      "tags": [
-        "glass",
-        "safety",
-        "tempered",
-        "toughened"
-      ],
+      "tags": ["glass", "safety", "tempered", "toughened"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "accent",
-        "glass",
-        "metal"
-      ],
+      "roles": ["accent", "glass", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/tempered-glass.svg",
       "hash": "afecad47c7033f05825e42d28b5d1b36f2979bc8b65e39884dd6585600f292b7",
       "bytes": 1814,
       "glassFlow": {
         "matches": [
+          { "skuPrefix": "GL-", "attributes": { "glass_type": ["tempered"] } },
           {
-            "skuPrefix": "GL-",
-            "attributes": {
-              "glass_type": [
-                "tempered"
-              ]
-            }
+            "skuPrefix": "GLASS-",
+            "attributes": { "glass_type": ["tempered"] }
           }
         ]
       }
@@ -1434,19 +1531,12 @@
       "id": "tinted-glass",
       "label": "Tinted glass",
       "category": "materials",
-      "tags": [
-        "glass",
-        "shading",
-        "solar",
-        "tinted"
-      ],
+      "tags": ["glass", "shading", "solar", "tinted"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "glass",
-      "roles": [
-        "glass"
-      ],
+      "roles": ["glass"],
       "supportsGlassOpacity": true,
       "svg": "svg/tinted-glass.svg",
       "hash": "88e39fe3bad042f4bd3aab2ebd9191621fbf0aa4344a188f29c3c1ec94658b47",
@@ -1456,15 +1546,8 @@
           {
             "skuPrefix": "GL-",
             "attributes": {
-              "tint": [
-                "grey",
-                "bronze",
-                "blue",
-                "green"
-              ],
-              "glass_type": [
-                "float"
-              ]
+              "tint": ["grey", "bronze", "blue", "green"],
+              "glass_type": ["float"]
             }
           }
         ]
@@ -1474,86 +1557,115 @@
       "id": "transport-trolley",
       "label": "Transport trolley",
       "category": "equipment",
-      "tags": [
-        "cart",
-        "handling",
-        "transport",
-        "trolley"
-      ],
+      "tags": ["cart", "handling", "transport", "trolley"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "frame",
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["frame", "hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/transport-trolley.svg",
       "hash": "e7ced9ba346d96f22199bc0aad2d824524247a9c2e6829430e69c7ac2de679e6",
       "bytes": 5835,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "vacuum-lifter",
       "label": "Vacuum lifter",
       "category": "equipment",
-      "tags": [
-        "crane",
-        "lifter",
-        "suction",
-        "vacuum"
-      ],
+      "tags": ["crane", "lifter", "suction", "vacuum"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "rubber",
-      "roles": [
-        "accent",
-        "frame",
-        "hardware",
-        "metal",
-        "rubber"
-      ],
+      "roles": ["accent", "frame", "hardware", "metal", "rubber"],
       "supportsGlassOpacity": false,
       "svg": "svg/vacuum-lifter.svg",
       "hash": "3915ef8653b3a4bf56051bddb49e97dae1ddaeb8e0e24849f1586a278da84a84",
       "bytes": 31446,
-      "glassFlow": {
-        "matches": []
-      }
+      "glassFlow": { "matches": [] }
     },
     {
       "id": "washing-machine",
       "label": "Washing machine",
       "category": "equipment",
-      "tags": [
-        "conveyor",
-        "machine",
-        "washer",
-        "washing"
-      ],
+      "tags": ["conveyor", "machine", "washer", "washing"],
       "aliases": [],
       "status": "review",
       "approved": false,
       "primaryRole": "frame",
-      "roles": [
-        "accent",
-        "frame",
-        "glass",
-        "hardware",
-        "metal"
-      ],
+      "roles": ["accent", "frame", "glass", "hardware", "metal"],
       "supportsGlassOpacity": true,
       "svg": "svg/washing-machine.svg",
       "hash": "86cb2d01e8e21c72f8de330c4ca6fed873a440a3a08dc49ad8b8bb450c4e75f2",
       "bytes": 13963,
+      "glassFlow": { "matches": [] }
+    },
+    {
+      "id": "window-stay",
+      "label": "Window stay",
+      "category": "hardware",
+      "tags": [
+        "friction-stay",
+        "glassflow-extension",
+        "restrictor",
+        "stay",
+        "window"
+      ],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "metal",
+      "roles": ["hardware", "metal"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/window-stay.svg",
+      "hash": "4a76231a342efa8542435907f29a7a9360a8b41c80c259404edf6baf3a9bd449",
+      "bytes": 2755,
       "glassFlow": {
-        "matches": []
+        "matches": [
+          { "skuPrefix": "HW-", "attributes": { "hardware_type": ["stay"] } }
+        ]
+      }
+    },
+    {
+      "id": "wired-glass",
+      "label": "Wired glass",
+      "category": "materials",
+      "tags": ["fire-rated", "glass", "glassflow-extension", "safety", "wired"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "glass",
+      "roles": ["glass", "metal"],
+      "supportsGlassOpacity": true,
+      "svg": "svg/wired-glass.svg",
+      "hash": "4dc25e83eed2ccab62059b09403674d7bd1661b7fc60c9382617722c1f173299",
+      "bytes": 7222,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "GL-", "attributes": { "glass_type": ["wired"] } }
+        ]
+      }
+    },
+    {
+      "id": "wool-pile",
+      "label": "Wool pile weatherstrip",
+      "category": "materials",
+      "tags": ["brush", "glassflow-extension", "pile", "seal", "weatherstrip"],
+      "aliases": [],
+      "status": "review",
+      "approved": false,
+      "primaryRole": "rubber",
+      "roles": ["hardware", "metal", "rubber"],
+      "supportsGlassOpacity": false,
+      "svg": "svg/wool-pile.svg",
+      "hash": "047411719e3ea3e879d3f18f8533e52259797f20eb69501e4e1e403274d5c5ac",
+      "bytes": 45124,
+      "glassFlow": {
+        "matches": [
+          { "skuPrefix": "WOOLPILE" },
+          { "skuPrefix": "SEAL-", "attributes": { "seal_type": ["wool_pile"] } }
+        ]
       }
     }
   ]

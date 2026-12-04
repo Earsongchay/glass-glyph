@@ -1,0 +1,27 @@
+{
+  "id": "cutting-wheel",
+  "label": "Cutting wheel",
+  "category": "tools",
+  "tags": [
+    "glassflow-extension",
+    "wheel",
+    "scoring",
+    "carbide",
+    "glass-cutter"
+  ],
+  "aliases": [],
+  "source": "assets/tools/cutting-wheel.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

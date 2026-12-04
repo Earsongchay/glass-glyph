@@ -1,0 +1,21 @@
+{
+  "id": "reflective-glass",
+  "label": "Reflective glass",
+  "category": "materials",
+  "tags": ["glassflow-extension", "glass", "reflective", "coated", "solar"],
+  "aliases": [],
+  "source": "assets/materials/reflective-glass.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["glass", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

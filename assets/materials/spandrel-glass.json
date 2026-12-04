@@ -1,0 +1,21 @@
+{
+  "id": "spandrel-glass",
+  "label": "Spandrel glass",
+  "category": "materials",
+  "tags": ["glassflow-extension", "glass", "spandrel", "opaque", "facade"],
+  "aliases": [],
+  "source": "assets/materials/spandrel-glass.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "hardware",
+  "roles": ["glass", "hardware"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

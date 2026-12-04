@@ -1,0 +1,27 @@
+{
+  "id": "shower-hinge",
+  "label": "Shower hinge",
+  "category": "hardware",
+  "tags": [
+    "glassflow-extension",
+    "shower",
+    "hinge",
+    "glass-to-wall",
+    "glass-to-glass"
+  ],
+  "aliases": [],
+  "source": "assets/hardware/shower-hinge.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

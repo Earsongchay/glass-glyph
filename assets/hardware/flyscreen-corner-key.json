@@ -1,0 +1,27 @@
+{
+  "id": "flyscreen-corner-key",
+  "label": "Flyscreen fitting",
+  "category": "hardware",
+  "tags": [
+    "glassflow-extension",
+    "flyscreen",
+    "corner-key",
+    "screen",
+    "pull-tab"
+  ],
+  "aliases": [],
+  "source": "assets/hardware/flyscreen-corner-key.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "hardware",
+  "roles": ["hardware"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "window-stay",
+  "label": "Window stay",
+  "category": "hardware",
+  "tags": [
+    "glassflow-extension",
+    "stay",
+    "friction-stay",
+    "restrictor",
+    "window"
+  ],
+  "aliases": [],
+  "source": "assets/hardware/window-stay.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

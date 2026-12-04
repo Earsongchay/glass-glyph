@@ -1,0 +1,21 @@
+{
+  "id": "frame-anchor",
+  "label": "Frame anchor",
+  "category": "hardware",
+  "tags": ["glassflow-extension", "anchor", "plug", "expansion", "fixing"],
+  "aliases": [],
+  "source": "assets/hardware/frame-anchor.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "hardware",
+  "roles": ["hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "patch-fitting",
+  "label": "Patch fitting",
+  "category": "hardware",
+  "tags": [
+    "glassflow-extension",
+    "patch",
+    "frameless",
+    "glass-door",
+    "fitting"
+  ],
+  "aliases": [],
+  "source": "assets/hardware/patch-fitting.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["glass", "hardware", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

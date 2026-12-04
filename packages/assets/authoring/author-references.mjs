@@ -1,8 +1,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { referenceAssets, renderReference } from "./reference-assets.ts";
 import { catalogAssets } from "./catalog-assets.ts";
+import { glassflowAssets } from "./glassflow-assets.ts";
 
-const all = [...referenceAssets, ...catalogAssets];
+const all = [...referenceAssets, ...catalogAssets, ...glassflowAssets];
 for (const asset of all) {
   const { svg, metadata } = renderReference(asset);
   const dir = new URL(`../../../assets/${asset.category}/`, import.meta.url);

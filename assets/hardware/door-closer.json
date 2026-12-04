@@ -1,0 +1,21 @@
+{
+  "id": "door-closer",
+  "label": "Door closer",
+  "category": "hardware",
+  "tags": ["glassflow-extension", "closer", "hydraulic", "door", "overhead"],
+  "aliases": [],
+  "source": "assets/hardware/door-closer.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "hardware",
+  "roles": ["hardware", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

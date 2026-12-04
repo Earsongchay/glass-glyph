@@ -14,7 +14,7 @@ import {
 } from "./primitives.ts";
 import type { ReferenceAsset } from "./reference-assets.ts";
 
-type Entry = [
+export type Entry = [
   id: string,
   label: string,
   category: string,
@@ -23,7 +23,7 @@ type Entry = [
   geometry: Geometry,
 ];
 
-const asset = ([
+export const asset = ([
   id,
   label,
   category,
@@ -40,7 +40,8 @@ const asset = ([
   fit: true,
 });
 
-const range = (count: number) => Array.from({ length: count }, (_, i) => i);
+export const range = (count: number) =>
+  Array.from({ length: count }, (_, i) => i);
 
 // Components. Inserted parts stay inside the frame depth so they never poke over neighbours.
 const components: Entry[] = [
@@ -233,7 +234,7 @@ const components: Entry[] = [
 ];
 
 // Materials: standing panes and sections, told apart by structure rather than colour.
-const pane = (z = 0): Position => [10, 20, z];
+export const pane = (z = 0): Position => [10, 20, z];
 const materials: Entry[] = [
   [
     "tempered-glass",

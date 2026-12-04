@@ -1,0 +1,27 @@
+{
+  "id": "glass-channel",
+  "label": "Glass channel",
+  "category": "hardware",
+  "tags": [
+    "glassflow-extension",
+    "u-channel",
+    "channel",
+    "fixed-glass",
+    "glazing"
+  ],
+  "aliases": [],
+  "source": "assets/hardware/glass-channel.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["glass", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

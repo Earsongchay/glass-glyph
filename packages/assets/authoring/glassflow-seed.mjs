@@ -1,4 +1,5 @@
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { format } from "prettier";
 
 // Builds the GlassFlow seed export: one entry per glyph (every status) with the
 // optimized standalone SVG and the stable attribute rules GlassFlow uses to attach
@@ -53,7 +54,7 @@ export async function writeGlassflowSeed(records) {
   await mkdir(new URL("svg/", out), { recursive: true });
   await writeFile(
     new URL("seed.json", out),
-    JSON.stringify(seed, null, 2) + "\n",
+    await format(JSON.stringify(seed), { parser: "json" }),
   );
   for (const [path, svg] of Object.entries(files))
     await writeFile(new URL(path, out), svg);

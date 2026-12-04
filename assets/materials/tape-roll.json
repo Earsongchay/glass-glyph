@@ -1,0 +1,27 @@
+{
+  "id": "tape-roll",
+  "label": "Tape roll",
+  "category": "materials",
+  "tags": [
+    "glassflow-extension",
+    "tape",
+    "glazing-tape",
+    "masking-tape",
+    "adhesive"
+  ],
+  "aliases": [],
+  "source": "assets/materials/tape-roll.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "accent",
+  "roles": ["accent", "hardware"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

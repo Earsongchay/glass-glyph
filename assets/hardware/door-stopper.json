@@ -1,0 +1,27 @@
+{
+  "id": "door-stopper",
+  "label": "Door stopper",
+  "category": "hardware",
+  "tags": [
+    "glassflow-extension",
+    "stopper",
+    "door-stop",
+    "floor",
+    "rubber-tip"
+  ],
+  "aliases": [],
+  "source": "assets/hardware/door-stopper.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["metal", "rubber"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

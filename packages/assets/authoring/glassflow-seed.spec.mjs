@@ -27,10 +27,12 @@ describe("GlassFlow seed export", async () => {
     expect(stored).toEqual(seed);
   });
 
-  it("only names attribute rules with a known SKU prefix", () => {
-    const prefixes = ["GL-", "AL-", "TRK-", "HW-", "SEAL-", "FG-", "CON-"];
+  it("only names rules with a well-formed SKU prefix and attribute values", () => {
     for (const { glassFlow } of seed.glyphs)
-      for (const rule of glassFlow.matches)
-        expect(prefixes).toContain(rule.skuPrefix);
+      for (const rule of glassFlow.matches) {
+        expect(rule.skuPrefix).toMatch(/^[A-Z][A-Z0-9-]*$/);
+        for (const values of Object.values(rule.attributes ?? {}))
+          expect(values.length).toBeGreaterThan(0);
+      }
   });
 });

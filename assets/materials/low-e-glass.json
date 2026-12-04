@@ -1,0 +1,21 @@
+{
+  "id": "low-e-glass",
+  "label": "Low-E glass",
+  "category": "materials",
+  "tags": ["glassflow-extension", "glass", "low-e", "coated", "insulating"],
+  "aliases": [],
+  "source": "assets/materials/low-e-glass.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["accent", "glass", "metal"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

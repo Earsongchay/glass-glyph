@@ -1,0 +1,21 @@
+{
+  "id": "igu-spacer",
+  "label": "IGU spacer bar",
+  "category": "materials",
+  "tags": ["glassflow-extension", "spacer", "igu", "warm-edge", "insulated"],
+  "aliases": [],
+  "source": "assets/materials/igu-spacer.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "metal",
+  "roles": ["accent", "metal"],
+  "supportsGlassOpacity": false,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}

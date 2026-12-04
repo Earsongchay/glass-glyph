@@ -1,0 +1,21 @@
+{
+  "id": "heat-strengthened-glass",
+  "label": "Heat-strengthened glass",
+  "category": "materials",
+  "tags": ["glassflow-extension", "glass", "heat-strengthened", "annealed"],
+  "aliases": [],
+  "source": "assets/materials/heat-strengthened-glass.svg",
+  "viewBox": [0, 0, 256, 256],
+  "styleVersion": 1,
+  "primaryRole": "glass",
+  "roles": ["accent", "glass"],
+  "supportsGlassOpacity": true,
+  "supportsShadow": true,
+  "status": "review",
+  "provenance": {
+    "method": "original-vector",
+    "source": "packages/assets/authoring/reference-assets.ts",
+    "license": "owner-pending",
+    "review": "required"
+  }
+}
