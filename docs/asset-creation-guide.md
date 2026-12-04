@@ -23,3 +23,10 @@ An add request is a complete authoring instruction, not a request to redesign th
 5. Provide preview path or rendered preview if available, asset ID, category, customization roles, proposed React/Angular usage (label pending until approved), actual test results and review checklist. Commit only related changes locally and report SHA, unless user requests otherwise. Do not push, publish, or claim human approval.
 6. On explicit owner approval with required review and successful checks, promote draft to approved, regenerate public manifest/exports and catalog, validate both framework consumers, and commit. Changes to approved visuals follow the same review gate; preserve previously approved artifacts until promotion. Reuse existing slug and compatibility contract on revisions.
 Batch requests follow the same steps per asset, report outcomes individually, and skip duplicates. No long repeated prompts, paid APIs or unnecessary full-catalog reads.
+
+## Authoring lessons (apply before every commit)
+- Research first: look up the real object's anatomy (parts, proportions, counts such as screw holes) before modelling; cite sources in the task handoff.
+- Painter's order: draw back to front. A part that sits between two others (divider between sill and head, handle on a door) must be drawn after what it stands on and before what overlaps it, so split composite primitives such as `frameProfile` into rails and jambs when needed. Keep inserted parts inside the opening and frame depth.
+- Look at every changed asset's rendered preview (`qlmanage -t -s 384 -o <scratch> <svg>`) before reporting; check that no part pokes over, under or through a neighbour and that the object is recognisable alone, without context props.
+- Declare every role used in the SVG in the metadata `roles`; `pnpm validate` rejects undeclared ones.
+- Adding a fixture or primitive changes the count in `fixtures.spec.mjs`; run the full `pnpm nx run-many -t test` and read the exit code and failures before committing. Chain commit after checks (`&& git commit`), never commit on an unread result.

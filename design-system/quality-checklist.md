@@ -8,3 +8,5 @@
 - [ ] Optimized size <= budget or documented exception; generated outputs deterministic.
 - [ ] Metadata tags, roles, primary role, provenance, review, and manifest valid.
 - [ ] Approved only after visual review; no fabricated approval or copied third-party art without license.
+- [ ] Occlusion/draw order checked in a rendered preview: no part overlaps the wrong neighbour (e.g. divider vs sill/head); object reads alone without props.
+- [ ] Real-object anatomy researched (part list and counts) and noted in the handoff.
