@@ -14,7 +14,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-005 | [Reference and initial collection](phase-04-assets.md) | 002,003,004 | IN PROGRESS (5 reference glyphs approved; 74 drafts listed as Experimental in the catalog, awaiting review) |
 | GG-006 | [React adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
 | GG-007 | [Angular adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
-| GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | IN PROGRESS (implementation and automated checks done; browser visual checks pending) |
+| GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | DONE |
 | GG-009 | [CLI and author workflow](phase-06-cli.md) | 003,004 | DONE |
 | GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | TODO |
 | GG-011 | [Release and deployment dry run](phase-08-release.md) | 010 | TODO |

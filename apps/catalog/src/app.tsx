@@ -93,7 +93,10 @@ export function CatalogApp() {
   };
   return (
     <div className="site">
-      <a className="skip" href="#content">
+      <a className="skip" href="#content" onClick={(event) => {
+        event.preventDefault();
+        document.getElementById("content")?.focus();
+      }}>
         Skip to content
       </a>
       <header className="header">
@@ -112,7 +115,7 @@ export function CatalogApp() {
         </nav>
         <small>AERIS 3D · V1</small>
       </header>
-      <main id="content">
+      <main id="content" tabIndex={-1}>
         {selected ? (
           <>
             <div className="breadcrumb">
