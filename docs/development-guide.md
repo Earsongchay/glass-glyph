@@ -1,2 +1,19 @@
 # Developer guide
-Prerequisites: git, supported Node LTS and pnpm pinned in GG-001, compatible versions recorded in README. Clone repository and run pnpm install --frozen-lockfile after bootstrap. Proposed root scripts: pnpm generate, pnpm validate, pnpm optimize, pnpm test, pnpm build, pnpm lint, pnpm format:check. Nx project names core, assets, react, angular, cli, catalog, react-playground, angular-playground. pnpm nx graph; pnpm nx run-many -t lint test build; pnpm nx affected -t lint test build --base=<base> --head=HEAD; pnpm nx serve catalog (targets established at bootstrap; verify actual project names). Avoid adding global tools or secrets; use .env.example only if tooling later requires it. Work on task branch gg/<id>-slug, review scope, run relevant tests, stage only changes, commit feat/fix/docs with ID, update task status and handoff. Generated output not edited manually. Update source and rerun generation. Do not run release commands during normal development. Commands are planned, not runnable until workspace exists.
+
+Use Git and the exact Node and pnpm versions listed in the README. Install with
+`pnpm install --frozen-lockfile` from the repository root. Direct dependency pins
+live in the workspace manifests and resolved versions live in `pnpm-lock.yaml`.
+
+Run `pnpm lint`, `pnpm test`, `pnpm build`, and `pnpm format:check` locally.
+The Nx projects are `core`, `assets`, `react`, `angular`, `cli`, `catalog`,
+`react-playground`, and `angular-playground`. Each app supports
+`pnpm nx serve <project>`. Use `pnpm nx graph` for the interactive graph or
+`pnpm nx graph --file=dist/project-graph.html` for a file.
+
+The next task, GG-002, starts from the existing design system tokens and
+primitive specifications. The generate, validate, and optimize scripts belong
+to the SVG pipeline work. Change source and regenerate derived output once
+that pipeline exists.
+
+Work on `gg/<id>-slug`, review the diff, update the task status and handoff, and
+commit the task changes with its ID. Publication requires owner approval.

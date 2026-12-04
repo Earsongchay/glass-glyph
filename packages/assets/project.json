@@ -1,0 +1,24 @@
+{
+  "name": "assets",
+  "sourceRoot": "packages/assets/src",
+  "projectType": "library",
+  "tags": ["scope:assets"],
+  "targets": {
+    "lint": {
+      "command": "eslint packages/assets"
+    },
+    "test": {
+      "command": "vitest run",
+      "options": {
+        "cwd": "packages/assets"
+      }
+    },
+    "build": {
+      "command": "tsc -p tsconfig.json",
+      "options": {
+        "cwd": "packages/assets"
+      },
+      "outputs": ["{projectRoot}/dist"]
+    }
+  }
+}

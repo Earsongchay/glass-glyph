@@ -1,0 +1,26 @@
+{
+  "name": "angular",
+  "sourceRoot": "packages/angular/src",
+  "projectType": "library",
+  "tags": ["scope:angular"],
+  "targets": {
+    "lint": {
+      "command": "eslint packages/angular"
+    },
+    "test": {
+      "executor": "@nx/angular:unit-test",
+      "options": {
+        "tsConfig": "packages/angular/tsconfig.spec.json",
+        "watch": false
+      }
+    },
+    "build": {
+      "executor": "@nx/angular:ng-packagr-lite",
+      "options": {
+        "project": "packages/angular/ng-package.json",
+        "tsConfig": "packages/angular/tsconfig.json"
+      },
+      "outputs": ["{projectRoot}/dist"]
+    }
+  }
+}

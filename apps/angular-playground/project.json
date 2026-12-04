@@ -1,0 +1,40 @@
+{
+  "name": "angular-playground",
+  "sourceRoot": "apps/angular-playground/src",
+  "projectType": "application",
+  "tags": ["scope:angular-playground"],
+  "targets": {
+    "lint": {
+      "command": "eslint apps/angular-playground"
+    },
+    "test": {
+      "executor": "@angular/build:unit-test",
+      "options": {
+        "tsConfig": "apps/angular-playground/tsconfig.spec.json",
+        "watch": false
+      }
+    },
+    "build": {
+      "executor": "@angular/build:application",
+      "options": {
+        "browser": "apps/angular-playground/src/main.ts",
+        "index": "apps/angular-playground/src/index.html",
+        "tsConfig": "apps/angular-playground/tsconfig.json",
+        "outputPath": "apps/angular-playground/dist"
+      },
+      "outputs": ["{projectRoot}/dist"],
+      "configurations": {
+        "development": {
+          "optimization": false
+        }
+      }
+    },
+    "serve": {
+      "executor": "@angular/build:dev-server",
+      "options": {
+        "buildTarget": "angular-playground:build:development"
+      },
+      "dependsOn": ["^build"]
+    }
+  }
+}

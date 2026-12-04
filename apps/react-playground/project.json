@@ -1,0 +1,31 @@
+{
+  "name": "react-playground",
+  "sourceRoot": "apps/react-playground/src",
+  "projectType": "application",
+  "tags": ["scope:react-playground"],
+  "targets": {
+    "lint": {
+      "command": "eslint apps/react-playground"
+    },
+    "test": {
+      "command": "vitest run",
+      "options": {
+        "cwd": "apps/react-playground"
+      }
+    },
+    "build": {
+      "command": "tsc --noEmit && vite build",
+      "options": {
+        "cwd": "apps/react-playground"
+      },
+      "outputs": ["{projectRoot}/dist"]
+    },
+    "serve": {
+      "command": "vite",
+      "options": {
+        "cwd": "apps/react-playground"
+      },
+      "dependsOn": ["^build"]
+    }
+  }
+}

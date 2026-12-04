@@ -3,11 +3,11 @@
 ## Quick commands
 From a Codex or Claude Code session opened at the repository root, type `implement task GG-001` or `implement next task`. The shared [AGENTS.md](../AGENTS.md) protocol handles task discovery, dependencies, context, implementation, tests, status and local commit. Each command executes only one task. `review task GG-001` is review-only. Start a new session for the next task when useful.
 
-All tasks TODO; documentation phase complete when committed. Start GG-001. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
+GG-001 is complete. GG-002 is ready. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
 
 | ID | Task | Dependencies | Status |
 |---|---|---|---|
-| GG-001 | [Bootstrap Nx workspace](phase-01-bootstrap.md) | none | TODO |
+| GG-001 | [Bootstrap Nx workspace](phase-01-bootstrap.md) | none | DONE |
 | GG-002 | [Design tokens and primitives](phase-02-design.md) | 001 | TODO |
 | GG-003 | [Secure SVG pipeline](phase-03-pipeline.md) | 001,002 | TODO |
 | GG-004 | [Registry and resolver](phase-04-core.md) | 003 | TODO |

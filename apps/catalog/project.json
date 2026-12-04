@@ -1,0 +1,31 @@
+{
+  "name": "catalog",
+  "sourceRoot": "apps/catalog/src",
+  "projectType": "application",
+  "tags": ["scope:catalog"],
+  "targets": {
+    "lint": {
+      "command": "eslint apps/catalog"
+    },
+    "test": {
+      "command": "vitest run",
+      "options": {
+        "cwd": "apps/catalog"
+      }
+    },
+    "build": {
+      "command": "tsc --noEmit && vite build",
+      "options": {
+        "cwd": "apps/catalog"
+      },
+      "outputs": ["{projectRoot}/dist"]
+    },
+    "serve": {
+      "command": "vite",
+      "options": {
+        "cwd": "apps/catalog"
+      },
+      "dependsOn": ["^build"]
+    }
+  }
+}

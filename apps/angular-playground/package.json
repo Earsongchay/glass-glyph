@@ -1,0 +1,13 @@
+{
+  "name": "angular-playground",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@glassglyph/angular": "workspace:*",
+    "@angular/core": "22.2.4",
+    "@angular/platform-browser": "22.2.4",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1"
+  }
+}
