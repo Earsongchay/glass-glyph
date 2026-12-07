@@ -3,7 +3,7 @@
 ## Quick commands
 From a Codex or Claude Code session opened at the repository root, type `implement task GG-001` or `implement next task`. The shared [AGENTS.md](../AGENTS.md) protocol handles task discovery, dependencies, context, implementation, tests, status and local commit. Each command executes only one task. `review task GG-001` is review-only. Start a new session for the next task when useful.
 
-GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 is complete (50 V1 glyphs approved). GG-006 to GG-010 are complete, but the catalog header pages (Getting started, Frameworks, Design, Contribute) are stubs and are tracked in GG-011 to GG-014; the app is not release-ready. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
+GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 is complete (50 V1 glyphs approved). GG-006 to GG-010 are complete, but Getting started is complete and the remaining header pages (Frameworks, Design, Contribute) are tracked in GG-012 to GG-014; the app is not release-ready. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
 
 | ID | Task | Dependencies | Status |
 |---|---|---|---|
@@ -17,7 +17,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | DONE for catalog, search, detail and export; the four header pages are tracked in GG-011 to GG-014 |
 | GG-009 | [CLI and author workflow](phase-06-cli.md) | 003,004 | DONE |
 | GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | DONE (acceptance checks pass; see docs/qa/gg-010-report.md) |
-| GG-011 | [Getting started page](phase-08-docs-site.md) | 008 | IN PROGRESS (implemented, automated checks pass; manual 390px/keyboard check pending) |
+| GG-011 | [Getting started page](phase-08-docs-site.md) | 008 | DONE (built snippet exports, keyboard navigation and 390px layout verified) |
 | GG-012 | [Frameworks page](phase-08-docs-site.md) | 011 | TODO |
 | GG-013 | [Design page](phase-08-docs-site.md) | 011 | TODO |
 | GG-014 | [Contribute page](phase-08-docs-site.md) | 011 | TODO |

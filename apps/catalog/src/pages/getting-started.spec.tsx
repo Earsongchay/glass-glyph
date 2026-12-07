@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
-import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import ts from "typescript";
+import { readFileSync } from "node:fs";
 import { afterEach, expect, test } from "vitest";
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
@@ -22,16 +23,27 @@ afterEach(() => {
   location.hash = "";
 });
 
-const angularSource = ["index.ts", "generated/index.ts"]
-  .map((file) =>
+test("every snippet import exists in the real packages", () => {
+  const angularPackage = JSON.parse(
     readFileSync(
-      resolve(process.cwd(), "../../packages/angular/src", file),
+      resolve(process.cwd(), "../../packages/angular/package.json"),
       "utf8",
     ),
-  )
-  .join("\n");
-
-test("every snippet import exists in the real packages", () => {
+  );
+  const angularEntry = resolve(
+    process.cwd(),
+    "../../packages/angular",
+    angularPackage.exports["."].types,
+  );
+  const program = ts.createProgram([angularEntry], { skipLibCheck: true });
+  const checker = program.getTypeChecker();
+  const entry = program.getSourceFile(angularEntry);
+  if (!entry) throw new Error("Missing built Angular declarations");
+  const module = checker.getSymbolAtLocation(entry);
+  if (!module) throw new Error("Missing built Angular entry point");
+  const angularExports = checker
+    .getExportsOfModule(module)
+    .map((item) => item.name);
   for (const snippet of Object.values(snippets)) {
     const imports = importedNames(snippet.code);
     for (const name of imports["@glassglyph/react"] ?? [])
@@ -39,9 +51,7 @@ test("every snippet import exists in the real packages", () => {
     for (const name of imports["@glassglyph/core"] ?? [])
       expect(core, `${snippet.id}: ${name}`).toHaveProperty(name);
     for (const name of imports["@glassglyph/angular"] ?? [])
-      expect(angularSource, `${snippet.id}: ${name}`).toMatch(
-        new RegExp(`\\b${name}\\b`),
-      );
+      expect(angularExports, snippet.id).toContain(name);
   }
   expect(importedNames(snippets.reactFirst.code)["@glassglyph/react"]).toEqual([
     "SlidingWindow",
