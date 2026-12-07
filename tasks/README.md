@@ -23,7 +23,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-014 | [Contribute page](phase-08-docs-site.md) | 011 | DONE |
 | GG-015 | [Open-source license and repository files](phase-09-public-readiness.md) | 010 | TODO (licenses selected; owner funding decision pending) |
 | GG-016 | [Sponsor and donate surfaces in the catalog](phase-09-public-readiness.md) | 014,015 | TODO |
-| GG-017 | [Glyph review polish and catalog audit](phase-09-public-readiness.md) | 010 | TODO |
+| GG-017 | [Glyph review polish and catalog audit](phase-09-public-readiness.md) | 010 | IN PROGRESS (audit and five review drafts complete; owner extension decision and glyph approval pending) |
 | GG-018 | [Visual snapshots, manual accessibility and housekeeping](phase-09-public-readiness.md) | 010,011-014 | TODO |
 | GG-019 | [Release and deployment dry run](phase-final.md) | 011-018 | TODO (final phase) |
 | GG-020 | [Adopt shadcn/ui in the catalog](phase-08-docs-site.md) | 008,011 | IN PROGRESS (implemented, automated checks pass; manual keyboard pass pending) |
