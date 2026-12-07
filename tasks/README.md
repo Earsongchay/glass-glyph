@@ -3,7 +3,7 @@
 ## Quick commands
 From a Codex or Claude Code session opened at the repository root, type `implement task GG-001` or `implement next task`. The shared [AGENTS.md](../AGENTS.md) protocol handles task discovery, dependencies, context, implementation, tests, status and local commit. Each command executes only one task. `review task GG-001` is review-only. Start a new session for the next task when useful.
 
-GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 is complete (50 V1 glyphs approved). GG-006 to GG-010 are complete. Getting started and Frameworks are complete, and the remaining header pages (Design and Contribute) are tracked in GG-013 and GG-014; the app is not release-ready. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
+GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 is complete (50 V1 glyphs approved). GG-006 to GG-010 are complete. Getting started, Frameworks and Design are complete, and the remaining header page (Contribute) is tracked in GG-014; the app is not release-ready. Use one session per ready task and no overlapping writes. GG-005 reference subset can unblock adapters while remaining catalog grows; final completion needs all 50 reviews. Tasks may split into smaller commits by category, no false completion. Pending decisions: license, scope availability, exact framework versions, public visibility, visual reference approval. Proposed colors/dimensions subject to reference review.
 
 | ID | Task | Dependencies | Status |
 |---|---|---|---|
@@ -19,7 +19,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-010 | [Integration and visual QA](phase-07-quality.md) | 005,006,007,008,009 | DONE (acceptance checks pass; see docs/qa/gg-010-report.md) |
 | GG-011 | [Getting started page](phase-08-docs-site.md) | 008 | DONE (built snippet exports, keyboard navigation and 390px layout verified) |
 | GG-012 | [Frameworks page](phase-08-docs-site.md) | 011 | DONE |
-| GG-013 | [Design page](phase-08-docs-site.md) | 011 | TODO |
+| GG-013 | [Design page](phase-08-docs-site.md) | 011 | DONE |
 | GG-014 | [Contribute page](phase-08-docs-site.md) | 011 | TODO |
 | GG-015 | [Open-source license and repository files](phase-09-public-readiness.md) | 010 | TODO (owner license and funding decisions required) |
 | GG-016 | [Sponsor and donate surfaces in the catalog](phase-09-public-readiness.md) | 014,015 | TODO |

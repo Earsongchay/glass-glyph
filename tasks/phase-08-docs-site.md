@@ -25,13 +25,15 @@ Handoff: record changed files, actual test results, blockers and commit SHA. Do 
 Handoff (GG-012): Routed Frameworks in apps/catalog/src/app.tsx, implemented pages/frameworks.tsx, extended pages/getting-started.spec.tsx and rebuilt the catalog. Both examples are checked against package exports, the option table is exhaustive over GlyphOptions at build time, and the bundle figures are checked against the GG-010 report. Catalog test (12 passed), lint and build passed. Headless Chrome loaded and reloaded the route at 390px with no horizontal page overflow. Enter on the Angular contents link focused its heading, and Tab reached its copy button and code block. No blockers.
 
 ## GG-013 — Design page
-Status: TODO
+Status: DONE
 Dependencies: 011
 Context: AGENTS.md; specs/svg-spec.md; design-system/README.md; design-system/tokens.json; design-system/primitives.md
 Implementation: Route #/design. Aeris 3D principles, isometric geometry, material roles with live swatches rendered from the real approved glyphs, palette tokens from tokens.json, size and safe-margin rules, shadow and glass-opacity behavior, light and dark guidance, accessibility rules, what is out of style. Replace the `InfoPage` stub for this route in apps/catalog/src/app.tsx with a real page (split into a component per page if app.tsx grows). Hash route must work on direct load and reload, with a sidebar or in-page table of contents on desktop, headings, copyable code blocks reusing the existing copy control, and mobile layout at 390px. Snippets must be generated from or checked against real exports so they cannot drift. No raw HTML injection. Install commands may be shown only with a clear 'not yet published' note until GG-019 and owner gates pass; never claim @glassglyph is available.
 Acceptance commands: pnpm nx test catalog; pnpm nx lint catalog; pnpm nx build catalog
 Acceptance: Tokens shown come from tokens.json at build time, not copied by hand; swatch demos use real components; contrast and keyboard checks pass.
 Handoff: record changed files, actual test results, blockers and commit SHA. Do not mark complete without implementation.
+
+Handoff (GG-013): Routed Design in apps/catalog/src/app.tsx, added pages/design.tsx and rebuilt the tracked catalog. The palette reads design-system/tokens.json at build time and previews both presets on the approved sliding window and glass cutter. The page reuses the export-checked recoloring snippet. Uncached catalog test (12 passed), lint and build passed. Chrome verified direct load and reload at 390px without horizontal overflow. Enter focused the material heading, Space switched the palette, and Tab reached Copy and the code block. Visible documentation text measured at least 5.26:1 contrast. No blockers.
 
 ## GG-014 — Contribute page
 Status: TODO

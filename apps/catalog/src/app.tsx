@@ -32,6 +32,7 @@ import {
 import { Slider } from "@/components/ui/slider";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import { Design } from "./pages/design";
 import { Frameworks } from "./pages/frameworks";
 import { GettingStarted } from "./pages/getting-started";
 import "./style.css";
@@ -609,6 +610,8 @@ export function CatalogApp() {
           <GettingStarted />
         ) : route.path === "/frameworks" ? (
           <Frameworks />
+        ) : route.path === "/design" ? (
+          <Design />
         ) : (
           <InfoPage path={route.path} />
         )}
@@ -626,11 +629,6 @@ export function CatalogApp() {
 }
 function InfoPage({ path }: { path: string }) {
   const pages: Record<string, [string, string, string]> = {
-    "/design": [
-      "THE AERIS APPROACH",
-      "A single visual language",
-      "Soft, minimal 3D forms use consistent isometric geometry, cool muted materials, gentle highlights and restrained shadows. Material roles allow color changes without changing shape.",
-    ],
     "/contribute": [
       "AUTHORING",
       "Contribute a glyph",
