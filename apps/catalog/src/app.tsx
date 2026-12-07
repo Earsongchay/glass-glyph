@@ -34,6 +34,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { Design } from "./pages/design";
 import { Frameworks } from "./pages/frameworks";
+import { Contribute } from "./pages/contribute";
 import { GettingStarted } from "./pages/getting-started";
 import "./style.css";
 
@@ -612,8 +613,10 @@ export function CatalogApp() {
           <Frameworks />
         ) : route.path === "/design" ? (
           <Design />
+        ) : route.path === "/contribute" ? (
+          <Contribute />
         ) : (
-          <InfoPage path={route.path} />
+          <MissingPage />
         )}
         <p className="sr-only" role="status" aria-live="polite">
           {notice}
@@ -627,25 +630,13 @@ export function CatalogApp() {
     </div>
   );
 }
-function InfoPage({ path }: { path: string }) {
-  const pages: Record<string, [string, string, string]> = {
-    "/contribute": [
-      "AUTHORING",
-      "Contribute a glyph",
-      "Source artwork is pure SVG. New art follows the Aeris 3D design system and passes validation and owner review before it becomes available in the framework packages.",
-    ],
-  };
-  const [kicker, title, body] = pages[path] ?? [
-    "PAGE NOT FOUND",
-    "This page is unavailable",
-    "Return to the catalog to browse the collection.",
-  ];
+function MissingPage() {
   return (
     <section className="info">
       <a href="#/">← Back to catalog</a>
-      <p className="eyebrow">{kicker}</p>
-      <h1>{title}</h1>
-      <p>{body}</p>
+      <p className="eyebrow">PAGE NOT FOUND</p>
+      <h1>This page is unavailable</h1>
+      <p>Return to the catalog to browse the collection.</p>
     </section>
   );
 }

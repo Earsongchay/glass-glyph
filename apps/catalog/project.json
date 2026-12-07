@@ -8,7 +8,7 @@
       "command": "eslint apps/catalog"
     },
     "test": {
-      "dependsOn": ["^build", "angular:build"],
+      "dependsOn": ["^build", "angular:build", "cli:build"],
       "command": "vitest run",
       "options": {
         "cwd": "apps/catalog"

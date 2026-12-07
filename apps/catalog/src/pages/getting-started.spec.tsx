@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { execFileSync } from "node:child_process";
 import { resolve } from "node:path";
 import ts from "typescript";
 import { readFileSync } from "node:fs";
@@ -112,4 +113,42 @@ test("Frameworks route shows both examples and the recorded bundle measurements"
       host.querySelector("#bundles")?.parentElement?.textContent,
     ).toContain(row?.split("|")[2].trim());
   }
+});
+
+test("Contribute opens directly and exposes the CLI examples, review gates and repository links", () => {
+  location.hash = "#/contribute";
+  host = document.createElement("div");
+  document.body.append(host);
+  root = createRoot(host);
+  act(() => root?.render(<CatalogApp />));
+  expect(host.querySelector("h1")?.textContent).toBe("Contribute a glyph");
+  expect(host.textContent).toContain("CC BY 4.0");
+  expect(host.textContent).toContain("owner signoff");
+  expect(host.querySelectorAll(".code-block button")).toHaveLength(3);
+  const reference = host.querySelector("details code")?.textContent ?? "";
+  const help = execFileSync(
+    process.execPath,
+    ["../../packages/cli/dist/main.js", "--help"],
+    { encoding: "utf8" },
+  );
+  expect(reference).toBe(help.trim());
+  const examples = Array.from(
+    host.querySelectorAll("section > .code-block code"),
+  )
+    .flatMap((block) => block.textContent.split("\n"))
+    .filter((line) => line.startsWith("node "));
+  expect(examples).toHaveLength(6);
+  for (const line of examples) {
+    const [, , command, ...args] = line.split(" ");
+    const help = reference
+      .split("\n")
+      .find((row) => row.trim().startsWith(`${command} `));
+    expect(help, line).toBeDefined();
+    for (const flag of args.filter((arg) => arg.startsWith("--")))
+      expect(help).toContain(flag);
+  }
+  expect(host.querySelector('a[href$="/issues"]')).toBeTruthy();
+  expect(
+    host.querySelector('a[href$="/blob/main/CONTRIBUTING.md"]'),
+  ).toBeTruthy();
 });

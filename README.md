@@ -36,4 +36,4 @@ pnpm nx serve catalog
 - [Codex](docs/codex-guide.md) / [Claude](docs/claude-guide.md)
 - [Contributing](CONTRIBUTING.md)
 
-Status: The workspace contains package and app scaffolds. Glyph assets and the public API are planned. License and package scope availability are undecided; keep private and do not publicly publish until approved. API examples describe planned behavior, not existing exports.
+Status: The workspace contains package and app scaffolds. Glyph assets and the public API are planned. The owner selected MIT for code and CC BY 4.0 for SVG artwork. Package scope availability and release approval are pending. API examples describe planned behavior, not existing exports.

@@ -1,0 +1,12 @@
+glassglyph <command>
+  search <query> [--category <name>] [--limit 1..50] [--json]
+  list [--category <name>] [--limit 1..50] [--json]
+  info <id> [--json]
+  exists <id> [--json]
+  request <id> --category <name> --description <text> --workspace <path> [--json]
+  validate [--id <id>] --workspace <path> [--json]
+  optimize [--id <id>] --workspace <path> [--force] [--json]
+  generate-components --workspace <path> [--json]
+  audit --workspace <path> [--json]
+  export <id> --out <relative-path> --workspace <path> [--theme aeris|aeris-dark] [--color role=#hex] [--force] [--json]
+Exit codes: 0 success, 1 not found/validation failure, 2 bad arguments.
