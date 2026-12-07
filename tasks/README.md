@@ -20,7 +20,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-011 | [Getting started page](phase-08-docs-site.md) | 008 | DONE (built snippet exports, keyboard navigation and 390px layout verified) |
 | GG-012 | [Frameworks page](phase-08-docs-site.md) | 011 | DONE |
 | GG-013 | [Design page](phase-08-docs-site.md) | 011 | DONE |
-| GG-014 | [Contribute page](phase-08-docs-site.md) | 011 | TODO |
+| GG-014 | [Contribute page](phase-08-docs-site.md) | 011 | BLOCKED (awaiting GG-015 license decisions) |
 | GG-015 | [Open-source license and repository files](phase-09-public-readiness.md) | 010 | TODO (owner license and funding decisions required) |
 | GG-016 | [Sponsor and donate surfaces in the catalog](phase-09-public-readiness.md) | 014,015 | TODO |
 | GG-017 | [Glyph review polish and catalog audit](phase-09-public-readiness.md) | 010 | TODO |

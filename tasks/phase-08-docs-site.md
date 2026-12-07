@@ -36,13 +36,15 @@ Handoff: record changed files, actual test results, blockers and commit SHA. Do 
 Handoff (GG-013): Routed Design in apps/catalog/src/app.tsx, added pages/design.tsx and rebuilt the tracked catalog. The palette reads design-system/tokens.json at build time and previews both presets on the approved sliding window and glass cutter. The page reuses the export-checked recoloring snippet. Uncached catalog test (12 passed), lint and build passed. Chrome verified direct load and reload at 390px without horizontal overflow. Enter focused the material heading, Space switched the palette, and Tab reached Copy and the code block. Visible documentation text measured at least 5.26:1 contrast. No blockers.
 
 ## GG-014 — Contribute page
-Status: TODO
+Status: BLOCKED pending the written GG-015 code and artwork license decisions
 Dependencies: 011
 Context: AGENTS.md; docs/asset-creation-guide.md; specs/cli-spec.md; design-system/quality-checklist.md; CONTRIBUTING.md
 Implementation: Route #/contribute. Add-one-asset workflow, the CLI commands and what they validate, the quality checklist, provenance and review gates, how to request a glyph, duplicate and recolor-variant rule, how to report issues, links to GitHub issues and CONTRIBUTING. Must reflect the final license from GG-015. Replace the `InfoPage` stub for this route in apps/catalog/src/app.tsx with a real page (split into a component per page if app.tsx grows). Hash route must work on direct load and reload, with a sidebar or in-page table of contents on desktop, headings, copyable code blocks reusing the existing copy control, and mobile layout at 390px. Snippets must be generated from or checked against real exports so they cannot drift. No raw HTML injection. Install commands may be shown only with a clear 'not yet published' note until GG-019 and owner gates pass; never claim @glassglyph is available.
 Acceptance commands: pnpm nx test catalog; pnpm nx lint catalog; pnpm nx build catalog
 Acceptance: Commands match specs/cli-spec.md and real CLI help output; links resolve; reflects the license decision.
 Handoff: record changed files, actual test results, blockers and commit SHA. Do not mark complete without implementation.
+
+Handoff (GG-014): Verified the GG-011 page and route exist. CONTRIBUTING.md still records the license as undecided. Awaiting owner decisions on code and artwork licensing before implementation. Catalog acceptance commands were not run.
 
 ## GG-020 — Adopt shadcn/ui in the catalog
 Status: IN PROGRESS (implemented, automated checks pass; manual keyboard pass pending)
