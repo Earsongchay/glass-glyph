@@ -32,6 +32,7 @@ import {
 import { Slider } from "@/components/ui/slider";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import { Frameworks } from "./pages/frameworks";
 import { GettingStarted } from "./pages/getting-started";
 import "./style.css";
 
@@ -606,6 +607,8 @@ export function CatalogApp() {
           </>
         ) : route.path === "/getting-started" ? (
           <GettingStarted />
+        ) : route.path === "/frameworks" ? (
+          <Frameworks />
         ) : (
           <InfoPage path={route.path} />
         )}
@@ -623,11 +626,6 @@ export function CatalogApp() {
 }
 function InfoPage({ path }: { path: string }) {
   const pages: Record<string, [string, string, string]> = {
-    "/frameworks": [
-      "DEVELOPER GUIDE",
-      "React and Angular",
-      "React components use SVG props. Angular standalone components use gg-* selectors and typed inputs. Choose a glyph to copy a ready-to-use snippet for either framework.",
-    ],
     "/design": [
       "THE AERIS APPROACH",
       "A single visual language",

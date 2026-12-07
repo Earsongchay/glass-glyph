@@ -7,6 +7,7 @@ import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import * as core from "@glassglyph/core";
 import * as react from "@glassglyph/react";
+import { frameworkSnippets } from "./frameworks";
 import { CatalogApp } from "../app";
 import {
   importedNames,
@@ -44,7 +45,7 @@ test("every snippet import exists in the real packages", () => {
   const angularExports = checker
     .getExportsOfModule(module)
     .map((item) => item.name);
-  for (const snippet of Object.values(snippets)) {
+  for (const snippet of [...Object.values(snippets), ...frameworkSnippets]) {
     const imports = importedNames(snippet.code);
     for (const name of imports["@glassglyph/react"] ?? [])
       expect(react, `${snippet.id}: ${name}`).toHaveProperty(name);
@@ -81,4 +82,34 @@ test("page renders on direct load with versions, notice and TOC", () => {
   expect(host.querySelectorAll(".code-block button").length).toBe(
     Object.keys(snippets).length,
   );
+});
+
+test("Frameworks route shows both examples and the recorded bundle measurements", () => {
+  location.hash = "#/frameworks";
+  host = document.createElement("div");
+  document.body.append(host);
+  root = createRoot(host);
+  act(() => root?.render(<CatalogApp />));
+  expect(host.querySelector("h1")?.textContent).toBe("Frameworks");
+  for (const snippet of frameworkSnippets) {
+    expect(
+      host.querySelector(`button[aria-label="Copy ${snippet.label}"]`),
+    ).toBeTruthy();
+    expect(
+      importedNames(snippet.code)[`@glassglyph/${snippet.id}`]?.length,
+    ).toBeGreaterThan(0);
+  }
+  const report = readFileSync(
+    resolve(process.cwd(), "../../docs/qa/gg-010-report.md"),
+    "utf8",
+  );
+  for (const label of ["React", "Angular (after Angular linker)"]) {
+    const row = report
+      .split("\n")
+      .find((line) => line.startsWith(`| ${label} |`));
+    expect(row).toBeDefined();
+    expect(
+      host.querySelector("#bundles")?.parentElement?.textContent,
+    ).toContain(row?.split("|")[2].trim());
+  }
 });
