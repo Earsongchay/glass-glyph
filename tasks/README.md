@@ -26,4 +26,4 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-017 | [Glyph review polish and catalog audit](phase-09-public-readiness.md) | 010 | DONE (79 glyphs approved and generated; acceptance checks pass; see docs/qa/gg-017-audit.md) |
 | GG-018 | [Visual snapshots, manual accessibility and housekeeping](phase-09-public-readiness.md) | 010,011-014 | TODO |
 | GG-019 | [Release and deployment dry run](phase-final.md) | 011-018 | TODO (final phase) |
-| GG-020 | [Adopt shadcn/ui in the catalog](phase-08-docs-site.md) | 008,011 | IN PROGRESS (implemented, automated checks pass; manual keyboard pass pending) |
+| GG-020 | [Adopt shadcn/ui in the catalog](phase-08-docs-site.md) | 008,011 | DONE (closed by owner request; manual keyboard pass deferred to GG-018) |
