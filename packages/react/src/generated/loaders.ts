@@ -7,54 +7,91 @@ export const loaders: Record<string, () => Promise<ComponentType<GlyphProps>>> =
       import("./aluminum-profile").then((m) => m.AluminumProfile),
     "awning-window": () =>
       import("./awning-window").then((m) => m.AwningWindow),
+    "backer-rod": () => import("./backer-rod").then((m) => m.BackerRod),
+    "blind-rivet": () => import("./blind-rivet").then((m) => m.BlindRivet),
     bracket: () => import("./bracket").then((m) => m.Bracket),
     caliper: () => import("./caliper").then((m) => m.Caliper),
     "casement-window": () =>
       import("./casement-window").then((m) => m.CasementWindow),
+    "ceramic-frit-glass": () =>
+      import("./ceramic-frit-glass").then((m) => m.CeramicFritGlass),
     "clear-glass": () => import("./clear-glass").then((m) => m.ClearGlass),
     "corner-connector": () =>
       import("./corner-connector").then((m) => m.CornerConnector),
     "cutting-table": () =>
       import("./cutting-table").then((m) => m.CuttingTable),
+    "cutting-wheel": () =>
+      import("./cutting-wheel").then((m) => m.CuttingWheel),
+    "door-closer": () => import("./door-closer").then((m) => m.DoorCloser),
     "door-handle": () => import("./door-handle").then((m) => m.DoorHandle),
     "door-hinge": () => import("./door-hinge").then((m) => m.DoorHinge),
+    "door-stopper": () => import("./door-stopper").then((m) => m.DoorStopper),
     drill: () => import("./drill").then((m) => m.Drill),
     "fish-tank": () => import("./fish-tank").then((m) => m.FishTank),
     "fixed-window": () => import("./fixed-window").then((m) => m.FixedWindow),
     "floor-spring": () => import("./floor-spring").then((m) => m.FloorSpring),
+    "flyscreen-corner-key": () =>
+      import("./flyscreen-corner-key").then((m) => m.FlyscreenCornerKey),
     "folding-door": () => import("./folding-door").then((m) => m.FoldingDoor),
+    "frame-anchor": () => import("./frame-anchor").then((m) => m.FrameAnchor),
     "frosted-glass": () =>
       import("./frosted-glass").then((m) => m.FrostedGlass),
+    "glass-channel": () =>
+      import("./glass-channel").then((m) => m.GlassChannel),
     "glass-clamp": () => import("./glass-clamp").then((m) => m.GlassClamp),
+    "glass-cleaner": () =>
+      import("./glass-cleaner").then((m) => m.GlassCleaner),
     "glass-cutter": () => import("./glass-cutter").then((m) => m.GlassCutter),
+    "glass-drill-bit": () =>
+      import("./glass-drill-bit").then((m) => m.GlassDrillBit),
     "glass-nippers": () =>
       import("./glass-nippers").then((m) => m.GlassNippers),
     "glass-partition": () =>
       import("./glass-partition").then((m) => m.GlassPartition),
+    "glass-pivot": () => import("./glass-pivot").then((m) => m.GlassPivot),
     "glass-railing": () =>
       import("./glass-railing").then((m) => m.GlassRailing),
     "glass-running-pliers": () =>
       import("./glass-running-pliers").then((m) => m.GlassRunningPliers),
+    "glass-standoff": () =>
+      import("./glass-standoff").then((m) => m.GlassStandoff),
     grinder: () => import("./grinder").then((m) => m.Grinder),
+    "heat-strengthened-glass": () =>
+      import("./heat-strengthened-glass").then((m) => m.HeatStrengthenedGlass),
     "hinged-glass-door": () =>
       import("./hinged-glass-door").then((m) => m.HingedGlassDoor),
+    "igu-spacer": () => import("./igu-spacer").then((m) => m.IguSpacer),
     "insulated-glass": () =>
       import("./insulated-glass").then((m) => m.InsulatedGlass),
     "laminated-glass": () =>
       import("./laminated-glass").then((m) => m.LaminatedGlass),
     lock: () => import("./lock").then((m) => m.Lock),
+    "low-e-glass": () => import("./low-e-glass").then((m) => m.LowEGlass),
+    "low-iron-glass": () =>
+      import("./low-iron-glass").then((m) => m.LowIronGlass),
+    "magnetic-catch": () =>
+      import("./magnetic-catch").then((m) => m.MagneticCatch),
     "measuring-tape": () =>
       import("./measuring-tape").then((m) => m.MeasuringTape),
     mirror: () => import("./mirror").then((m) => m.Mirror),
+    "patch-fitting": () =>
+      import("./patch-fitting").then((m) => m.PatchFitting),
+    "patterned-glass": () =>
+      import("./patterned-glass").then((m) => m.PatternedGlass),
     "polishing-machine": () =>
       import("./polishing-machine").then((m) => m.PolishingMachine),
+    "reflective-glass": () =>
+      import("./reflective-glass").then((m) => m.ReflectiveGlass),
     roller: () => import("./roller").then((m) => m.Roller),
     "rubber-seal": () => import("./rubber-seal").then((m) => m.RubberSeal),
     "safety-gloves": () =>
       import("./safety-gloves").then((m) => m.SafetyGloves),
     screw: () => import("./screw").then((m) => m.Screw),
+    "setting-block": () =>
+      import("./setting-block").then((m) => m.SettingBlock),
     "shower-enclosure": () =>
       import("./shower-enclosure").then((m) => m.ShowerEnclosure),
+    "shower-hinge": () => import("./shower-hinge").then((m) => m.ShowerHinge),
     silicone: () => import("./silicone").then((m) => m.Silicone),
     "silicone-gun": () => import("./silicone-gun").then((m) => m.SiliconeGun),
     skylight: () => import("./skylight").then((m) => m.Skylight),
@@ -63,12 +100,17 @@ export const loaders: Record<string, () => Promise<ComponentType<GlyphProps>>> =
       import("./sliding-track").then((m) => m.SlidingTrack),
     "sliding-window": () =>
       import("./sliding-window").then((m) => m.SlidingWindow),
+    "spandrel-glass": () =>
+      import("./spandrel-glass").then((m) => m.SpandrelGlass),
+    "spider-fitting": () =>
+      import("./spider-fitting").then((m) => m.SpiderFitting),
     "spirit-level": () => import("./spirit-level").then((m) => m.SpiritLevel),
     "storage-rack": () => import("./storage-rack").then((m) => m.StorageRack),
     "straight-edge": () =>
       import("./straight-edge").then((m) => m.StraightEdge),
     "suction-lifter": () =>
       import("./suction-lifter").then((m) => m.SuctionLifter),
+    "tape-roll": () => import("./tape-roll").then((m) => m.TapeRoll),
     "tempered-glass": () =>
       import("./tempered-glass").then((m) => m.TemperedGlass),
     "tinted-glass": () => import("./tinted-glass").then((m) => m.TintedGlass),
@@ -78,5 +120,8 @@ export const loaders: Record<string, () => Promise<ComponentType<GlyphProps>>> =
       import("./vacuum-lifter").then((m) => m.VacuumLifter),
     "washing-machine": () =>
       import("./washing-machine").then((m) => m.WashingMachine),
+    "window-stay": () => import("./window-stay").then((m) => m.WindowStay),
+    "wired-glass": () => import("./wired-glass").then((m) => m.WiredGlass),
+    "wool-pile": () => import("./wool-pile").then((m) => m.WoolPile),
   };
 export const aliases: Readonly<Record<string, string>> = {};

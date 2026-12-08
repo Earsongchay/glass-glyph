@@ -8,7 +8,7 @@
   "viewBox": [0, 0, 256, 256],
   "styleVersion": 1,
   "primaryRole": "glass",
-  "roles": ["accent", "glass", "metal"],
+  "roles": ["glass", "metal"],
   "supportsGlassOpacity": true,
   "supportsShadow": true,
   "status": "approved",
@@ -18,7 +18,7 @@
     "license": "private and proprietary",
     "review": "approved",
     "reviewer": "owner",
-    "date": "2026-12-04",
-    "note": "Owner approved the V1 collection, including the revised skylight."
+    "date": "2026-12-07",
+    "note": "Owner approved all five GG-017 revision drafts in session after before/after render review."
   }
 }

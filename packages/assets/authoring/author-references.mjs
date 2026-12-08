@@ -1,4 +1,5 @@
 import { mkdir, writeFile } from "node:fs/promises";
+import { format } from "prettier";
 import { referenceAssets, renderReference } from "./reference-assets.ts";
 import { catalogAssets } from "./catalog-assets.ts";
 import { glassflowAssets } from "./glassflow-assets.ts";
@@ -11,7 +12,7 @@ for (const asset of all) {
   await writeFile(new URL(`${asset.id}.svg`, dir), svg);
   await writeFile(
     new URL(`${asset.id}.json`, dir),
-    JSON.stringify(metadata, null, 2) + "\n",
+    await format(JSON.stringify(metadata), { parser: "json" }),
   );
 }
 console.log(`Authored ${all.length} assets`);

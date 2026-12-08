@@ -50,7 +50,7 @@ test("dynamic loader resolves only known local glyphs", async () => {
 });
 
 test("every V1 glyph supports independent roles and instance descriptions", async () => {
-  expect(registry.assets).toHaveLength(50);
+  expect(registry.assets).toHaveLength(79);
   for (const asset of registry.assets) {
     const component = await loadGlassGlyph(asset.id);
     expect(component).toBeDefined();

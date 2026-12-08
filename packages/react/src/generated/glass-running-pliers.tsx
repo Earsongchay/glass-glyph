@@ -6,7 +6,7 @@ const art: readonly GlyphNode[] = [
     name: "polygon",
     attributes: {
       points:
-        "227.960,195.460 218.062,198.957 204.702,200.102 188.395,198.851 169.767,195.251 149.534,189.441 128.473,181.645 107.394,172.162 87.107,161.357 68.392,149.643 51.967,137.473 38.464,125.314 28.402,113.632 22.167,102.876 20.000,93.461 21.983,85.748 28.040,80.033 37.938,76.536 51.298,75.391 67.605,76.642 86.233,80.242 106.466,86.051 127.527,93.847 148.606,103.331 168.893,114.136 187.608,125.849 204.033,138.020 217.536,150.179 227.598,161.861 233.833,172.616 236.000,182.032 234.017,189.745",
+        "197.231,180.496 188.158,184.096 176.597,185.918 162.990,185.894 147.861,184.024 131.792,180.380 115.400,175.102 99.314,168.393 84.154,160.510 70.501,151.757 58.880,142.470 49.739,133.005 43.427,123.728 40.188,114.993 40.147,107.137 43.304,100.461 49.538,95.223 58.611,91.624 70.173,89.801 83.779,89.825 98.908,91.695 114.977,95.339 131.369,100.617 147.455,107.326 162.615,115.209 176.268,123.962 187.889,133.249 197.031,142.714 203.342,151.992 206.581,160.727 206.623,168.583 203.465,175.258",
       fill: "#334155",
       "data-gg-layer": "shadow",
       opacity: "0.14",
@@ -16,7 +16,7 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "209.785,149.289 209.785,155.585 167.984,179.720 167.984,173.424",
+      points: "87.385,72.306 151.077,135.728 151.077,125.069 87.385,61.647",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -26,17 +26,7 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "209.785,149.289 209.785,155.585 167.984,179.720 167.984,173.424",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "128.000,150.338 167.984,173.424 167.984,179.720 128.000,156.634",
+      points: "151.077,135.728 155.692,144.788 155.692,134.129 151.077,125.069",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -46,7 +36,7 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "169.801,126.204 209.785,149.289 167.984,173.424 128.000,150.338",
+      points: "155.692,144.788 140.000,142.123 140.000,131.464 155.692,134.129",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -56,17 +46,7 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "169.801,126.204 209.785,149.289 167.984,173.424 128.000,150.338",
-      fill: "#ffffff",
-      "data-gg-layer": "highlight",
-      opacity: "0.42",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "173.436,126.204 173.436,134.598 166.167,138.796 166.167,130.401",
+      points: "140.000,142.123 69.846,82.432 69.846,71.773 140.000,131.464",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -76,267 +56,7 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "173.436,126.204 173.436,134.598 166.167,138.796 166.167,130.401",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "93.468,88.427 166.167,130.401 166.167,138.796 93.468,96.822",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "100.738,84.230 173.436,126.204 166.167,130.401 93.468,88.427",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "100.738,84.230 173.436,126.204 166.167,130.401 93.468,88.427",
-      fill: "#ffffff",
-      "data-gg-layer": "highlight",
-      opacity: "0.42",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "146.175,141.944 146.175,150.338 138.905,154.536 138.905,146.141",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "146.175,141.944 146.175,150.338 138.905,154.536 138.905,146.141",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "66.207,104.168 138.905,146.141 138.905,154.536 66.207,112.562",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "73.476,99.970 146.175,141.944 138.905,146.141 66.207,104.168",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "73.476,99.970 146.175,141.944 138.905,146.141 66.207,104.168",
-      fill: "#ffffff",
-      "data-gg-layer": "highlight",
-      opacity: "0.42",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "151.003,138.796 150.653,140.332 150.653,125.641 151.003,124.105",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "151.003,138.796 150.653,140.332 150.653,125.641 151.003,124.105",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "150.653,140.332 149.626,141.764 149.626,127.073 150.653,125.641",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "150.653,140.332 149.626,141.764 149.626,127.073 150.653,125.641",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "149.626,141.764 147.992,142.993 147.992,128.302 149.626,127.073",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "149.626,141.764 147.992,142.993 147.992,128.302 149.626,127.073",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "147.992,142.993 145.863,143.936 145.863,129.246 147.992,128.302",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "147.992,142.993 145.863,143.936 145.863,129.246 147.992,128.302",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "145.863,143.936 143.383,144.529 143.383,129.839 145.863,129.246",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "145.863,143.936 143.383,144.529 143.383,129.839 145.863,129.246",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "143.383,144.529 140.722,144.732 140.722,130.041 143.383,129.839",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "143.383,144.529 140.722,144.732 140.722,130.041 143.383,129.839",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "140.722,144.732 138.061,144.529 138.061,129.839 140.722,130.041",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "138.061,144.529 135.582,143.936 135.582,129.246 138.061,129.839",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "135.582,143.936 133.452,142.993 133.452,128.302 135.582,129.246",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "133.452,142.993 131.819,141.764 131.819,127.073 133.452,128.302",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "131.819,141.764 130.791,140.332 130.791,125.641 131.819,127.073",
-      fill: "#b6c5d1",
-      "data-gg-layer": "body",
-      "data-gg-role": "metal",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "130.791,140.332 130.441,138.796 130.441,124.105 130.791,125.641",
+      points: "69.846,82.432 87.385,72.306 87.385,61.647 69.846,71.773",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -347,7 +67,57 @@ const art: readonly GlyphNode[] = [
     name: "polygon",
     attributes: {
       points:
-        "147.992,128.302 145.863,129.246 143.383,129.839 140.722,130.041 138.061,129.839 135.582,129.246 133.452,128.302 131.819,127.073 130.791,125.641 130.441,124.105 130.791,122.569 131.819,121.137 133.452,119.908 135.582,118.964 138.061,118.371 140.722,118.169 143.383,118.371 145.863,118.964 147.992,119.908 149.626,121.137 150.653,122.569 151.003,124.105 150.653,125.641 149.626,127.073",
+        "87.385,61.647 151.077,125.069 155.692,134.129 140.000,131.464 69.846,71.773",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "20.000,111.212 131.692,146.920 131.692,136.261 20.000,100.553",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "131.692,146.920 149.231,148.519 149.231,137.860 131.692,136.261",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "149.231,148.519 144.615,139.459 144.615,128.799 149.231,137.860",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "144.615,139.459 37.538,101.086 37.538,90.427 144.615,128.799",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "37.538,101.086 20.000,111.212 20.000,100.553 37.538,90.427",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -358,17 +128,7 @@ const art: readonly GlyphNode[] = [
     name: "polygon",
     attributes: {
       points:
-        "147.992,128.302 145.863,129.246 143.383,129.839 140.722,130.041 138.061,129.839 135.582,129.246 133.452,128.302 131.819,127.073 130.791,125.641 130.441,124.105 130.791,122.569 131.819,121.137 133.452,119.908 135.582,118.964 138.061,118.371 140.722,118.169 143.383,118.371 145.863,118.964 147.992,119.908 149.626,121.137 150.653,122.569 151.003,124.105 150.653,125.641 149.626,127.073",
-      fill: "#ffffff",
-      "data-gg-layer": "highlight",
-      opacity: "0.42",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "209.785,134.598 209.785,140.894 167.984,165.029 167.984,158.733",
+        "20.000,100.553 131.692,136.261 149.231,137.860 144.615,128.799 37.538,90.427",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -378,17 +138,107 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "209.785,134.598 209.785,140.894 167.984,165.029 167.984,158.733",
-      fill: "#17283b",
-      "data-gg-layer": "shade",
-      opacity: "0.22",
+      points: "87.385,72.306 124.308,109.613 124.308,96.822 87.385,59.515",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
     },
     children: [],
   },
   {
     name: "polygon",
     attributes: {
-      points: "128.000,135.648 167.984,158.733 167.984,165.029 128.000,141.944",
+      points: "124.308,109.613 110.462,117.607 110.462,104.816 124.308,96.822",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "110.462,117.607 69.846,82.432 69.846,69.641 110.462,104.816",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "69.846,82.432 87.385,72.306 87.385,59.515 69.846,69.641",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "87.385,59.515 124.308,96.822 110.462,104.816 69.846,69.641",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "20.000,111.212 84.615,132.530 84.615,119.739 20.000,98.421",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "84.615,132.530 98.462,124.536 98.462,111.745 84.615,119.739",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "98.462,124.536 37.538,101.086 37.538,88.295 98.462,111.745",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "37.538,101.086 20.000,111.212 20.000,98.421 37.538,88.295",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "20.000,98.421 84.615,119.739 98.462,111.745 37.538,88.295",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "155.692,139.459 223.077,168.771 223.077,158.112 155.692,128.799",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -398,7 +248,7 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "169.801,111.513 209.785,134.598 167.984,158.733 128.000,135.648",
+      points: "223.077,168.771 213.846,174.101 213.846,163.441 223.077,158.112",
       fill: "#b6c5d1",
       "data-gg-layer": "body",
       "data-gg-role": "metal",
@@ -408,17 +258,87 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "169.801,111.513 209.785,134.598 167.984,158.733 128.000,135.648",
-      fill: "#ffffff",
-      "data-gg-layer": "highlight",
-      opacity: "0.42",
+      points: "213.846,174.101 147.385,144.255 147.385,133.596 213.846,163.441",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
     },
     children: [],
   },
   {
     name: "polygon",
     attributes: {
-      points: "100.738,82.131 100.738,92.625 93.468,96.822 93.468,86.329",
+      points: "147.385,144.255 155.692,139.459 155.692,128.799 147.385,133.596",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "155.692,128.799 223.077,158.112 213.846,163.441 147.385,133.596",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "144.615,145.854 197.231,183.694 197.231,173.035 144.615,135.195",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "197.231,183.694 188.000,189.023 188.000,178.364 197.231,173.035",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "188.000,189.023 136.308,150.651 136.308,139.991 188.000,178.364",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "136.308,150.651 144.615,145.854 144.615,135.195 136.308,139.991",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "144.615,135.195 197.231,173.035 188.000,178.364 136.308,139.991",
+      fill: "#b6c5d1",
+      "data-gg-layer": "body",
+      "data-gg-role": "metal",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "205.538,152.249 236.000,169.837 236.000,155.980 205.538,138.393",
       fill: "#475569",
       "data-gg-layer": "body",
       "data-gg-role": "rubber",
@@ -428,7 +348,107 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "100.738,82.131 100.738,92.625 93.468,96.822 93.468,86.329",
+      points: "236.000,169.837 219.385,179.430 219.385,165.573 236.000,155.980",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "219.385,179.430 188.923,161.843 188.923,147.986 219.385,165.573",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "188.923,161.843 205.538,152.249 205.538,138.393 188.923,147.986",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "205.538,138.393 236.000,155.980 219.385,165.573 188.923,147.986",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "176.000,169.304 206.462,186.891 206.462,173.035 176.000,155.447",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "206.462,186.891 189.846,196.485 189.846,182.628 206.462,173.035",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "189.846,196.485 159.385,178.897 159.385,165.040 189.846,182.628",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "159.385,178.897 176.000,169.304 176.000,155.447 159.385,165.040",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "176.000,155.447 206.462,173.035 189.846,182.628 159.385,165.040",
+      fill: "#475569",
+      "data-gg-layer": "body",
+      "data-gg-role": "rubber",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "160.057,146.920 159.656,148.676 159.656,133.753 160.057,131.997",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "160.057,146.920 159.656,148.676 159.656,133.753 160.057,131.997",
       fill: "#17283b",
       "data-gg-layer": "shade",
       opacity: "0.22",
@@ -438,47 +458,17 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "48.032,60.095 93.468,86.329 93.468,96.822 48.032,70.589",
-      fill: "#475569",
+      points: "159.656,148.676 158.482,150.312 158.482,135.389 159.656,133.753",
+      fill: "#64748b",
       "data-gg-layer": "body",
-      "data-gg-role": "rubber",
+      "data-gg-role": "hardware",
     },
     children: [],
   },
   {
     name: "polygon",
     attributes: {
-      points: "55.302,55.898 100.738,82.131 93.468,86.329 48.032,60.095",
-      fill: "#475569",
-      "data-gg-layer": "body",
-      "data-gg-role": "rubber",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "55.302,55.898 100.738,82.131 93.468,86.329 48.032,60.095",
-      fill: "#ffffff",
-      "data-gg-layer": "highlight",
-      opacity: "0.42",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "73.476,97.872 73.476,108.365 66.207,112.562 66.207,102.069",
-      fill: "#475569",
-      "data-gg-layer": "body",
-      "data-gg-role": "rubber",
-    },
-    children: [],
-  },
-  {
-    name: "polygon",
-    attributes: {
-      points: "73.476,97.872 73.476,108.365 66.207,112.562 66.207,102.069",
+      points: "159.656,148.676 158.482,150.312 158.482,135.389 159.656,133.753",
       fill: "#17283b",
       "data-gg-layer": "shade",
       opacity: "0.22",
@@ -488,27 +478,159 @@ const art: readonly GlyphNode[] = [
   {
     name: "polygon",
     attributes: {
-      points: "20.770,75.835 66.207,102.069 66.207,112.562 20.770,86.329",
-      fill: "#475569",
+      points: "158.482,150.312 156.615,151.716 156.615,136.794 158.482,135.389",
+      fill: "#64748b",
       "data-gg-layer": "body",
-      "data-gg-role": "rubber",
+      "data-gg-role": "hardware",
     },
     children: [],
   },
   {
     name: "polygon",
     attributes: {
-      points: "28.040,71.638 73.476,97.872 66.207,102.069 20.770,75.835",
-      fill: "#475569",
-      "data-gg-layer": "body",
-      "data-gg-role": "rubber",
+      points: "158.482,150.312 156.615,151.716 156.615,136.794 158.482,135.389",
+      fill: "#17283b",
+      "data-gg-layer": "shade",
+      opacity: "0.22",
     },
     children: [],
   },
   {
     name: "polygon",
     attributes: {
-      points: "28.040,71.638 73.476,97.872 66.207,102.069 20.770,75.835",
+      points: "156.615,151.716 154.182,152.794 154.182,137.872 156.615,136.794",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "156.615,151.716 154.182,152.794 154.182,137.872 156.615,136.794",
+      fill: "#17283b",
+      "data-gg-layer": "shade",
+      opacity: "0.22",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "154.182,152.794 151.349,153.472 151.349,138.549 154.182,137.872",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "154.182,152.794 151.349,153.472 151.349,138.549 154.182,137.872",
+      fill: "#17283b",
+      "data-gg-layer": "shade",
+      opacity: "0.22",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "151.349,153.472 148.308,153.703 148.308,138.781 151.349,138.549",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "151.349,153.472 148.308,153.703 148.308,138.781 151.349,138.549",
+      fill: "#17283b",
+      "data-gg-layer": "shade",
+      opacity: "0.22",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "148.308,153.703 145.267,153.472 145.267,138.549 148.308,138.781",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "145.267,153.472 142.433,152.794 142.433,137.872 145.267,138.549",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "142.433,152.794 140.000,151.716 140.000,136.794 142.433,137.872",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "140.000,151.716 138.133,150.312 138.133,135.389 140.000,136.794",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "138.133,150.312 136.959,148.676 136.959,133.753 138.133,135.389",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points: "136.959,148.676 136.559,146.920 136.559,131.997 136.959,133.753",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points:
+        "156.615,136.794 154.182,137.872 151.349,138.549 148.308,138.781 145.267,138.549 142.433,137.872 140.000,136.794 138.133,135.389 136.959,133.753 136.559,131.997 136.959,130.241 138.133,128.605 140.000,127.201 142.433,126.123 145.267,125.445 148.308,125.214 151.349,125.445 154.182,126.123 156.615,127.201 158.482,128.605 159.656,130.241 160.057,131.997 159.656,133.753 158.482,135.389",
+      fill: "#64748b",
+      "data-gg-layer": "body",
+      "data-gg-role": "hardware",
+    },
+    children: [],
+  },
+  {
+    name: "polygon",
+    attributes: {
+      points:
+        "156.615,136.794 154.182,137.872 151.349,138.549 148.308,138.781 145.267,138.549 142.433,137.872 140.000,136.794 138.133,135.389 136.959,133.753 136.559,131.997 136.959,130.241 138.133,128.605 140.000,127.201 142.433,126.123 145.267,125.445 148.308,125.214 151.349,125.445 154.182,126.123 156.615,127.201 158.482,128.605 159.656,130.241 160.057,131.997 159.656,133.753 158.482,135.389",
       fill: "#ffffff",
       "data-gg-layer": "highlight",
       opacity: "0.42",
@@ -528,11 +650,11 @@ const asset: AssetRecord = {
   viewBox: [0, 0, 256, 256],
   styleVersion: 1,
   primaryRole: "metal",
-  roles: ["metal", "rubber"],
+  roles: ["hardware", "metal", "rubber"],
   supportsGlassOpacity: false,
   supportsShadow: true,
-  hash: "07b8938e0c324e723451c57870a62cf258a5fa349c2da698f44874d3ede476a8",
-  bytes: 6277,
+  hash: "b8311d2a5146d58b498136d25755c2834c501688d4cedf27857678a84c3f0a22",
+  bytes: 6787,
 };
 export const GlassRunningPliers = (props: GlyphProps) => (
   <GlyphRenderer asset={asset} art={art} {...props} />

@@ -452,4 +452,12 @@ export const glassflowAssets: ReferenceAsset[] = [
   ...materials,
   ...hardware,
   ...tools,
-].map(asset);
+].map((entry) => ({
+  ...asset(entry),
+  license: "private and proprietary",
+  approval: {
+    reviewer: "owner",
+    date: "2026-12-07",
+    note: "Owner explicitly approved all 29 GlassFlow extension glyphs for V1 in session.",
+  },
+}));

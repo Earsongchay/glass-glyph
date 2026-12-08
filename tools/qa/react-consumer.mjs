@@ -8,7 +8,7 @@ assert.deepEqual(
   assetKeys,
   registry.assets.map((asset) => asset.id),
 );
-assert.equal(assetKeys.length, 50);
+assert.equal(assetKeys.length, 79);
 for (const asset of registry.assets) {
   const Glyph = reactGlyphs[asset.component];
   assert.equal(await reactGlyphs.loadGlassGlyph(asset.id), Glyph);

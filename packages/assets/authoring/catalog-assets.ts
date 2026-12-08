@@ -14,6 +14,7 @@ import {
   type Position,
 } from "./primitives.ts";
 import type { ReferenceAsset } from "./reference-assets.ts";
+import { revisedGeometry } from "./gg-017-geometry.ts";
 
 export type Entry = [
   id: string,
@@ -251,12 +252,7 @@ const materials: Entry[] = [
     "materials",
     ["glass", "tempered", "toughened", "safety"],
     "glass",
-    [
-      ...S(190, 70, [90, 24, -4]),
-      ...G(150, 120, 8, "glass", pane()),
-      ...D(15, [34, 28.2, 24], "xz", "metal"),
-      ...D(10, [34, 28.3, 24], "xz", "accent"),
-    ],
+    revisedGeometry["tempered-glass"],
   ],
   [
     "laminated-glass",
@@ -347,11 +343,7 @@ const materials: Entry[] = [
     "materials",
     ["rubber", "gasket", "seal", "weatherstrip"],
     "rubber",
-    [
-      ...S(190, 60, [80, 20, -2]),
-      ...rubberGasket(160, 120, 10, 9, [10, 20, 0]),
-      ...frameProfile(142, 102, 16, 4, "rubber", [19, 20, 9]),
-    ],
+    revisedGeometry["rubber-seal"],
   ],
   [
     "silicone",
@@ -460,13 +452,7 @@ const tools: Entry[] = [
     "tools",
     ["grinder", "angle-grinder", "polishing", "power-tool"],
     "accent",
-    [
-      ...S(200, 100, [60, 20, -2]),
-      ...C(52, 5, [60, 20, 0], "metal"),
-      ...B(40, 40, 36, "accent", [40, 0, 8]),
-      ...R("x", 18, 100, "hardware", [-60, 20, 52]),
-      ...R("y", 4, 50, "hardware", [60, 20, 52]),
-    ],
+    revisedGeometry.grinder,
   ],
   [
     "spirit-level",
@@ -491,16 +477,7 @@ const tools: Entry[] = [
     "tools",
     ["pliers", "running", "breaking", "scored-glass"],
     "metal",
-    [
-      ...S(220, 90, [90, 20, -2]),
-      ...B(44, 46, 6, "metal", [110, -6, 0]),
-      ...B(80, 8, 8, "metal", [40, 0, 6]),
-      ...B(80, 8, 8, "metal", [40, 30, 6]),
-      ...C(8, 14, [100, 16, 0], "metal"),
-      ...B(44, 46, 6, "metal", [110, -6, 14]),
-      ...B(50, 8, 10, "rubber", [-10, 0, 6]),
-      ...B(50, 8, 10, "rubber", [-10, 30, 6]),
-    ],
+    revisedGeometry["glass-running-pliers"],
   ],
   [
     "glass-nippers",
@@ -508,17 +485,7 @@ const tools: Entry[] = [
     "tools",
     ["nippers", "grozing", "trimming", "pliers"],
     "metal",
-    [
-      ...S(200, 80, [80, 20, -2]),
-      ...B(30, 8, 8, "metal", [105, 4, 6]),
-      ...B(30, 8, 8, "metal", [105, 18, 6]),
-      ...B(75, 8, 8, "metal", [30, 0, 6]),
-      ...B(75, 8, 8, "metal", [30, 22, 6]),
-      ...C(6, 12, [80, 15, 0], "hardware"),
-      ...C(3, 20, [56, 15, 6], "metal"),
-      ...B(50, 8, 10, "rubber", [-20, 0, 6]),
-      ...B(50, 8, 10, "rubber", [-20, 22, 6]),
-    ],
+    revisedGeometry["glass-nippers"],
   ],
   [
     "straight-edge",
@@ -803,6 +770,8 @@ const equipment: Entry[] = [
   ],
 ];
 
+const gg017Approved = new Set(Object.keys(revisedGeometry));
+
 export const catalogAssets: ReferenceAsset[] = [
   ...components,
   ...materials,
@@ -812,9 +781,15 @@ export const catalogAssets: ReferenceAsset[] = [
 ].map((entry) => ({
   ...asset(entry),
   license: "private and proprietary",
-  approval: {
-    reviewer: "owner",
-    date: "2026-12-04",
-    note: "Owner approved the V1 collection, including the revised skylight.",
-  },
+  approval: gg017Approved.has(entry[0])
+    ? {
+        reviewer: "owner",
+        date: "2026-12-07",
+        note: "Owner approved all five GG-017 revision drafts in session after before/after render review.",
+      }
+    : {
+        reviewer: "owner",
+        date: "2026-12-04",
+        note: "Owner approved the V1 collection, including the revised skylight.",
+      },
 }));

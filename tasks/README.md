@@ -11,7 +11,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-002 | [Design tokens and primitives](phase-02-design.md) | 001 | DONE |
 | GG-003 | [Secure SVG pipeline](phase-03-pipeline.md) | 001,002 | DONE |
 | GG-004 | [Registry and resolver](phase-04-core.md) | 003 | DONE |
-| GG-005 | [Reference and initial collection](phase-04-assets.md) | 002,003,004 | DONE (50 V1 glyphs approved; 29 extension drafts stay in review) |
+| GG-005 | [Reference and initial collection](phase-04-assets.md) | 002,003,004 | DONE (50 initial glyphs approved; 29 extensions promoted in GG-017) |
 | GG-006 | [React adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
 | GG-007 | [Angular adapter](phase-05-adapters.md) | 004, reference subset of 005 | DONE |
 | GG-008 | [Catalog site](phase-06-catalog.md) | 006,004 | DONE for catalog, search, detail and export; the four header pages are tracked in GG-011 to GG-014 |
@@ -23,7 +23,7 @@ GG-001 and GG-002 are complete. GG-003 is complete. GG-004 is complete. GG-005 i
 | GG-014 | [Contribute page](phase-08-docs-site.md) | 011 | DONE |
 | GG-015 | [Open-source license and repository files](phase-09-public-readiness.md) | 010 | TODO (licenses selected; owner funding decision pending) |
 | GG-016 | [Sponsor and donate surfaces in the catalog](phase-09-public-readiness.md) | 014,015 | TODO |
-| GG-017 | [Glyph review polish and catalog audit](phase-09-public-readiness.md) | 010 | IN PROGRESS (audit and five review drafts complete; owner extension decision and glyph approval pending) |
+| GG-017 | [Glyph review polish and catalog audit](phase-09-public-readiness.md) | 010 | DONE (79 glyphs approved and generated; acceptance checks pass; see docs/qa/gg-017-audit.md) |
 | GG-018 | [Visual snapshots, manual accessibility and housekeeping](phase-09-public-readiness.md) | 010,011-014 | TODO |
 | GG-019 | [Release and deployment dry run](phase-final.md) | 011-018 | TODO (final phase) |
 | GG-020 | [Adopt shadcn/ui in the catalog](phase-08-docs-site.md) | 008,011 | IN PROGRESS (implemented, automated checks pass; manual keyboard pass pending) |

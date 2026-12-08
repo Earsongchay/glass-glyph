@@ -1,5 +1,5 @@
 # Product specification — V1
-GlassGlyph is a pure-vector illustration library for glass construction, independent of GlassFlow. Target users: frontend engineers, glazing software teams, designers and AI coding agents. No runtime AI or mandatory network. React and Angular first, Aeris-inspired 3D only, 50 approved assets. Other visual styles, 3D meshes, animation, photorealism, engineering/CAD drawings, Vue and MCP are out of scope for V1. Illustrations represent concepts, not dimensionally accurate construction plans or material certifications.
+GlassGlyph is a pure-vector illustration library for glass construction, independent of GlassFlow. Target users: frontend engineers, glazing software teams, designers and AI coding agents. No runtime AI or mandatory network. React and Angular first, Aeris-inspired 3D only, 79 approved V1 assets (50 initial catalog glyphs plus 29 GlassFlow extension glyphs). Other visual styles, 3D meshes, animation, photorealism, engineering/CAD drawings, Vue and MCP are out of scope for V1. Illustrations represent concepts, not dimensionally accurate construction plans or material certifications.
 
 ## User stories and acceptance
 - Developer imports one named component or resolves a typed key; both frameworks produce the same drawing and defaults, offline.
@@ -16,3 +16,7 @@ Tools (12): glass-cutter, suction-lifter, measuring-tape, caliper, silicone-gun,
 Hardware (10): door-hinge, door-handle, roller, glass-clamp, bracket, lock, screw, floor-spring, sliding-track, corner-connector.
 Equipment (6): cutting-table, storage-rack, transport-trolley, washing-machine, polishing-machine, vacuum-lifter.
 Prioritize sliding-window, clear-glass, glass-cutter, door-hinge, cutting-table as reference assets. Domain review distinguishes tools from equipment and material depictions. No invented physical specs.
+
+## GlassFlow extension scope
+
+Owner decision on 2026-12-07: include and approve all 29 `glassflow-extension` glyphs in V1. The 50 listed above remain the initial catalog; the extension adds 14 materials, 2 tools and 13 hardware glyphs. All 79 are in the generated public registry. Repository publication remains gated by licensing, funding and hosting decisions in GG-015 and GG-019.

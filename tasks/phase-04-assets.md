@@ -1,7 +1,7 @@
 # Phase 04-assets
 
 ## GG-005 — Reference and initial collection
-Status: DONE (50 V1 glyphs approved by owner; 29 GlassFlow extension drafts remain `review` outside V1)
+Status: DONE (50 initial glyphs approved by owner; 29 GlassFlow extension glyphs later approved in GG-017)
 Dependencies: 002,003,004
 Context: AGENTS.md; specs/product-spec.md; docs/asset-creation-guide.md; design-system/quality-checklist.md
 Implementation: Create five reference glyphs, obtain review, then batches of remaining 45; track each review and provenance separately.

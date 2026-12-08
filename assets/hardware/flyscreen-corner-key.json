@@ -17,11 +17,14 @@
   "roles": ["hardware"],
   "supportsGlassOpacity": false,
   "supportsShadow": true,
-  "status": "review",
+  "status": "approved",
   "provenance": {
     "method": "original-vector",
     "source": "packages/assets/authoring/reference-assets.ts",
-    "license": "owner-pending",
-    "review": "required"
+    "license": "private and proprietary",
+    "review": "approved",
+    "reviewer": "owner",
+    "date": "2026-12-07",
+    "note": "Owner explicitly approved all 29 GlassFlow extension glyphs for V1 in session."
   }
 }

@@ -2,11 +2,11 @@
 
 ## Catalog inventory
 
-The approved asset IDs in `assets/{components,materials,tools,hardware,equipment}/*.json` match `specs/product-spec.md` exactly: components 12/12, materials 10/10, tools 12/12, hardware 10/10, equipment 6/6. There are no missing, extra, or miscategorized approved IDs. Another 29 records tagged `glassflow-extension` have `status: review`; they are not in the 50-glyph public registry.
+The 50 initial asset IDs in `assets/{components,materials,tools,hardware,equipment}/*.json` match `specs/product-spec.md` exactly: components 12/12, materials 10/10, tools 12/12, hardware 10/10, equipment 6/6. There are no missing, extra, or miscategorized initial IDs. The owner subsequently approved all 29 records tagged `glassflow-extension`. The V1 public registry now contains 79 approved glyphs: components 12, materials 24, tools 14, hardware 23, equipment 6.
 
 ## Render review and revision brief
 
-The six named source SVGs were rendered at 384 px with Quick Look and inspected together. Baseline renders are in `docs/qa/gg-017/before/`. Five proposed revisions were authored with shared primitives in `packages/assets/authoring/gg-017-drafts.mjs`; review SVGs and 384 px renders are in `docs/qa/gg-017/after/`. `clear-glass` remains the comparison reference. The approved source and public exports remain intact until new artwork receives owner signoff.
+The six named source SVGs were rendered at 384 px with Quick Look and inspected together. Baseline renders are in `docs/qa/gg-017/before/`. Five revisions were authored with shared primitives in `packages/assets/authoring/gg-017-geometry.ts`; final SVGs and 384 px renders are in `docs/qa/gg-017/after/`. `clear-glass` remains the comparison reference. The owner approved all five revisions in this session on 2026-12-07, and the canonical source, metadata, and generated outputs were updated after that approval.
 
 | ID | Current render | Revision brief |
 | --- | --- | --- |
@@ -17,9 +17,9 @@ The six named source SVGs were rendered at 384 px with Quick Look and inspected 
 | `tempered-glass` | The clear-glass pane has a large blue ring near the lower corner; the ring has no clear meaning. | Keep the pane related to `clear-glass`, but use a restrained corner safety mark. Do not imply that a drawn mark certifies a particular standard. |
 | `clear-glass` | The pane is legible. | Keep as the reference pane; assess any paired changes only for consistency with tempered glass. |
 
-The after renders now show distinct wide padded running jaws and narrower toothed nipping jaws; the grinder has a connected body, side handle and exposed wheel; the seal shows an open U-shaped profile; the tempered pane has a small corner mark. These are review drafts, so their shapes and domain reading still need owner assessment. The tempered mark is deliberately schematic and must not be presented as certification.
+The after renders now show distinct wide padded running jaws and narrower toothed nipping jaws; the grinder has a connected body, side handle and exposed wheel; the seal shows an open U-shaped profile; the tempered pane has a small corner mark. The tempered mark is deliberately schematic and must not be presented as certification. At 48 px the pane silhouette remains clear and the small corner mark is subtle.
 
-The source art must remain original vector geometry. Any revised glyph returns to `review`; the before and after renders, 48/96/128/256 checks on light and dark backgrounds, role recolor, validator, generator, and fresh owner approval are required before replacing approved exports.
+The source art remains original vector geometry. The five revised glyphs passed through review as separate drafts, received fresh owner approval, and were promoted into the canonical asset source. The owner also explicitly approved all 29 extension glyphs for V1; their source status and generated exports were updated.
 
 ## Domain review
 
@@ -35,10 +35,10 @@ Manufacturer descriptions distinguish running pliers with broad plastic or curve
 
 The external references establish object anatomy; no third-party drawing is copied.
 
-## Pending owner decisions
+## Owner decisions
 
-- Decide whether the 29 GlassFlow extension drafts ship in V1 or separately.
-- Review the five revised SVGs and renders before any promotion to `approved`. If accepted, copy the approved geometry into canonical authoring source, move each revised glyph through `review`, regenerate public packages, and record a fresh approval date.
+- The owner directed the 29 GlassFlow extension glyphs to ship in V1 and explicitly approved all of them on 2026-12-07. Their metadata now records approval, and `specs/product-spec.md` records the 79-glyph release scope.
+- The owner approved all five GG-017 revision drafts on 2026-12-07. Their metadata now records that fresh approval.
 
 ## Checks
 

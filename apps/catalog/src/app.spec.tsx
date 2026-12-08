@@ -89,13 +89,14 @@ test("palette changes reach the snippet and copy action", async () => {
   expect(writeText).toHaveBeenCalledWith(expect.stringContaining("#123456"));
 });
 
-test("experimental glyphs have searchable preview cards without package links", () => {
+test("with every glyph approved, all cards link to a package glyph and none are experimental", () => {
   const view = mount();
+  expect(assets.some((asset) => asset.experimental)).toBe(false);
   input(view.querySelector('input[type="search"]')!, "window stay");
-  const card = view.querySelector("article.glyph-card");
-  expect(card?.textContent).toContain("Experimental");
-  expect(card?.querySelector("img")?.getAttribute("src")).toBeTruthy();
-  expect(card?.querySelector("a")).toBeNull();
+  const card = view.querySelector(".glyph-card");
+  expect(card?.tagName).toBe("A");
+  expect(card?.getAttribute("href")).toContain("#/glyph/window-stay");
+  expect(card?.textContent).not.toContain("Experimental");
 });
 
 test("size presets, shadow and opacity controls are shadcn controls with names", () => {

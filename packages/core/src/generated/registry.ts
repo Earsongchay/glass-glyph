@@ -4,54 +4,83 @@ import type { AssetRecord } from "../types";
 export type GlyphName =
   | "aluminum-profile"
   | "awning-window"
+  | "backer-rod"
+  | "blind-rivet"
   | "bracket"
   | "caliper"
   | "casement-window"
+  | "ceramic-frit-glass"
   | "clear-glass"
   | "corner-connector"
   | "cutting-table"
+  | "cutting-wheel"
+  | "door-closer"
   | "door-handle"
   | "door-hinge"
+  | "door-stopper"
   | "drill"
   | "fish-tank"
   | "fixed-window"
   | "floor-spring"
+  | "flyscreen-corner-key"
   | "folding-door"
+  | "frame-anchor"
   | "frosted-glass"
+  | "glass-channel"
   | "glass-clamp"
+  | "glass-cleaner"
   | "glass-cutter"
+  | "glass-drill-bit"
   | "glass-nippers"
   | "glass-partition"
+  | "glass-pivot"
   | "glass-railing"
   | "glass-running-pliers"
+  | "glass-standoff"
   | "grinder"
+  | "heat-strengthened-glass"
   | "hinged-glass-door"
+  | "igu-spacer"
   | "insulated-glass"
   | "laminated-glass"
   | "lock"
+  | "low-e-glass"
+  | "low-iron-glass"
+  | "magnetic-catch"
   | "measuring-tape"
   | "mirror"
+  | "patch-fitting"
+  | "patterned-glass"
   | "polishing-machine"
+  | "reflective-glass"
   | "roller"
   | "rubber-seal"
   | "safety-gloves"
   | "screw"
+  | "setting-block"
   | "shower-enclosure"
+  | "shower-hinge"
   | "silicone"
   | "silicone-gun"
   | "skylight"
   | "sliding-door"
   | "sliding-track"
   | "sliding-window"
+  | "spandrel-glass"
+  | "spider-fitting"
   | "spirit-level"
   | "storage-rack"
   | "straight-edge"
   | "suction-lifter"
+  | "tape-roll"
   | "tempered-glass"
   | "tinted-glass"
   | "transport-trolley"
   | "vacuum-lifter"
-  | "washing-machine";
+  | "washing-machine"
+  | "window-stay"
+  | "wired-glass"
+  | "wool-pile";
 export type GlyphCategory =
   "components" | "equipment" | "hardware" | "materials" | "tools";
 export const manifest: readonly AssetRecord[] = [
@@ -90,6 +119,42 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "e79b321c2ddc3307521c53b227ae3c6908193e5f06d16e978db47336ef6be919",
     bytes: 7096,
+  },
+  {
+    id: "backer-rod",
+    label: "Backer rod",
+    category: "materials",
+    tags: ["backer-rod", "foam", "glassflow-extension", "joint", "sealant"],
+    aliases: [],
+    component: "BackerRod",
+    selector: "gg-backer-rod",
+    source: "assets/materials/backer-rod.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "rubber",
+    roles: ["rubber"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "7fc57eccb35a82d8a2f58c94eca8b49b3d27af61b9e6689794266c3792a9622e",
+    bytes: 4940,
+  },
+  {
+    id: "blind-rivet",
+    label: "Blind rivet",
+    category: "hardware",
+    tags: ["aluminium", "blind", "fastener", "glassflow-extension", "rivet"],
+    aliases: [],
+    component: "BlindRivet",
+    selector: "gg-blind-rivet",
+    source: "assets/hardware/blind-rivet.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "ef1fca37fc9c36942e1f1d33b96a8a97459a9404a56ed37e890372a02ecca40a",
+    bytes: 7568,
   },
   {
     id: "bracket",
@@ -146,6 +211,24 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 7102,
   },
   {
+    id: "ceramic-frit-glass",
+    label: "Ceramic-frit glass",
+    category: "materials",
+    tags: ["ceramic-frit", "coated", "fritted", "glass", "glassflow-extension"],
+    aliases: [],
+    component: "CeramicFritGlass",
+    selector: "gg-ceramic-frit-glass",
+    source: "assets/materials/ceramic-frit-glass.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "glass",
+    roles: ["frame", "glass"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "caf42a8046be483255f329b3c0dfd74e1488b080b5b73365bab1a7b955e2f794",
+    bytes: 8266,
+  },
+  {
     id: "clear-glass",
     label: "Clear glass",
     category: "materials",
@@ -200,6 +283,48 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 5017,
   },
   {
+    id: "cutting-wheel",
+    label: "Cutting wheel",
+    category: "tools",
+    tags: [
+      "carbide",
+      "glass-cutter",
+      "glassflow-extension",
+      "scoring",
+      "wheel",
+    ],
+    aliases: [],
+    component: "CuttingWheel",
+    selector: "gg-cutting-wheel",
+    source: "assets/tools/cutting-wheel.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "d636c2d4aaaaae810fd45b0643aa046b44ae4ff1dff11540fb224d16911002ea",
+    bytes: 7076,
+  },
+  {
+    id: "door-closer",
+    label: "Door closer",
+    category: "hardware",
+    tags: ["closer", "door", "glassflow-extension", "hydraulic", "overhead"],
+    aliases: [],
+    component: "DoorCloser",
+    selector: "gg-door-closer",
+    source: "assets/hardware/door-closer.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "hardware",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "08df445d5b4ddb433721ba2a8e9524e433ec703df48fb64cfb6abbfd58d16000",
+    bytes: 4748,
+  },
+  {
     id: "door-handle",
     label: "Door handle",
     category: "hardware",
@@ -234,6 +359,30 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "91e83e73987e2ae4e309ccf59f52e270695348f42f64e2da691bbcd8fb40885e",
     bytes: 5170,
+  },
+  {
+    id: "door-stopper",
+    label: "Door stopper",
+    category: "hardware",
+    tags: [
+      "door-stop",
+      "floor",
+      "glassflow-extension",
+      "rubber-tip",
+      "stopper",
+    ],
+    aliases: [],
+    component: "DoorStopper",
+    selector: "gg-door-stopper",
+    source: "assets/hardware/door-stopper.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["metal", "rubber"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "cdd955b06b23228b8689e0e8b90a3c2eb507e49571b1c27ac4c1b303d9f78bdf",
+    bytes: 7822,
   },
   {
     id: "drill",
@@ -308,6 +457,30 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 4861,
   },
   {
+    id: "flyscreen-corner-key",
+    label: "Flyscreen fitting",
+    category: "hardware",
+    tags: [
+      "corner-key",
+      "flyscreen",
+      "glassflow-extension",
+      "pull-tab",
+      "screen",
+    ],
+    aliases: [],
+    component: "FlyscreenCornerKey",
+    selector: "gg-flyscreen-corner-key",
+    source: "assets/hardware/flyscreen-corner-key.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "hardware",
+    roles: ["hardware"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "9d20aa8b21bac8d100a0eb069aa08eb480d9d4a7c31107296642aad60fa94aee",
+    bytes: 6111,
+  },
+  {
     id: "folding-door",
     label: "Folding door",
     category: "components",
@@ -324,6 +497,24 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "803d7434c1059e61210c8c43a2ae7f2e1fc97ae09ba8591932d4d1a9b719bc01",
     bytes: 19777,
+  },
+  {
+    id: "frame-anchor",
+    label: "Frame anchor",
+    category: "hardware",
+    tags: ["anchor", "expansion", "fixing", "glassflow-extension", "plug"],
+    aliases: [],
+    component: "FrameAnchor",
+    selector: "gg-frame-anchor",
+    source: "assets/hardware/frame-anchor.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "hardware",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "e4e6ff40670197eb0ba5fa84037e571bc69a0902dc5a8f7afc9a0cda6098def0",
+    bytes: 22039,
   },
   {
     id: "frosted-glass",
@@ -344,6 +535,30 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 2154,
   },
   {
+    id: "glass-channel",
+    label: "Glass channel",
+    category: "hardware",
+    tags: [
+      "channel",
+      "fixed-glass",
+      "glassflow-extension",
+      "glazing",
+      "u-channel",
+    ],
+    aliases: [],
+    component: "GlassChannel",
+    selector: "gg-glass-channel",
+    source: "assets/hardware/glass-channel.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["glass", "metal"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "b8cd2cf05969219a084e37af170691dae2d8969e24b875b88a258e717141a36c",
+    bytes: 2854,
+  },
+  {
     id: "glass-clamp",
     label: "Glass clamp",
     category: "hardware",
@@ -360,6 +575,30 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "719d0fea1ba6540c5607ef9e22960197b9055df987783eae989c9e8f942b4054",
     bytes: 6258,
+  },
+  {
+    id: "glass-cleaner",
+    label: "Glass cleaner",
+    category: "materials",
+    tags: [
+      "cleaner",
+      "consumable",
+      "glassflow-extension",
+      "maintenance",
+      "spray",
+    ],
+    aliases: [],
+    component: "GlassCleaner",
+    selector: "gg-glass-cleaner",
+    source: "assets/materials/glass-cleaner.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "accent",
+    roles: ["accent", "hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "f5bad5cffa28f9a94656b8d6f05f350ccbf9442fa8008a03b075f1b33dab2b29",
+    bytes: 10888,
   },
   {
     id: "glass-cutter",
@@ -380,6 +619,24 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 10848,
   },
   {
+    id: "glass-drill-bit",
+    label: "Glass drill bit",
+    category: "tools",
+    tags: ["diamond", "drill-bit", "drilling", "glass", "glassflow-extension"],
+    aliases: [],
+    component: "GlassDrillBit",
+    selector: "gg-glass-drill-bit",
+    source: "assets/tools/glass-drill-bit.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "2753ddf27f62a6bc9636be92be9c2180c85d4c67525c58a7fe6a1c4d239bf6aa",
+    bytes: 5929,
+  },
+  {
     id: "glass-nippers",
     label: "Glass nippers",
     category: "tools",
@@ -394,8 +651,8 @@ export const manifest: readonly AssetRecord[] = [
     roles: ["hardware", "metal", "rubber"],
     supportsGlassOpacity: false,
     supportsShadow: true,
-    hash: "17f2367942a1cb2ef3566a7def336bc59428676e67814e98f01ea6011824f508",
-    bytes: 8441,
+    hash: "a64259d61fa6e649c769e2485bbbb3745b934bde7346f09649af0a1c9c5fd7fd",
+    bytes: 8002,
   },
   {
     id: "glass-partition",
@@ -414,6 +671,24 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "f4fd108562851ae90beefe507b62ad905d1ed072dff064af7a443ff64c279663",
     bytes: 3504,
+  },
+  {
+    id: "glass-pivot",
+    label: "Glass pivot",
+    category: "hardware",
+    tags: ["door", "frameless", "glassflow-extension", "pin", "pivot"],
+    aliases: [],
+    component: "GlassPivot",
+    selector: "gg-glass-pivot",
+    source: "assets/hardware/glass-pivot.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "hardware",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "20f7034234ceda9974d86b952bce53154c991cb4a752ceec4df37c5f2fed63d0",
+    bytes: 8172,
   },
   {
     id: "glass-railing",
@@ -445,11 +720,29 @@ export const manifest: readonly AssetRecord[] = [
     viewBox: [0, 0, 256, 256],
     styleVersion: 1,
     primaryRole: "metal",
-    roles: ["metal", "rubber"],
+    roles: ["hardware", "metal", "rubber"],
     supportsGlassOpacity: false,
     supportsShadow: true,
-    hash: "07b8938e0c324e723451c57870a62cf258a5fa349c2da698f44874d3ede476a8",
-    bytes: 6277,
+    hash: "b8311d2a5146d58b498136d25755c2834c501688d4cedf27857678a84c3f0a22",
+    bytes: 6787,
+  },
+  {
+    id: "glass-standoff",
+    label: "Glass standoff",
+    category: "hardware",
+    tags: ["canopy", "fitting", "glassflow-extension", "railing", "standoff"],
+    aliases: [],
+    component: "GlassStandoff",
+    selector: "gg-glass-standoff",
+    source: "assets/hardware/glass-standoff.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "40ace5e5c55d66f0b2b5559dd146fc1a463b22957d5a4481a850e3d37895a001",
+    bytes: 5231,
   },
   {
     id: "grinder",
@@ -463,11 +756,29 @@ export const manifest: readonly AssetRecord[] = [
     viewBox: [0, 0, 256, 256],
     styleVersion: 1,
     primaryRole: "accent",
-    roles: ["accent", "hardware", "metal"],
+    roles: ["accent", "hardware", "metal", "rubber"],
     supportsGlassOpacity: false,
     supportsShadow: true,
-    hash: "ba602f7cb2a78ae9cbdc1770f8efef6c5cb3c38970706ce323bb6fd89a2765f0",
-    bytes: 7869,
+    hash: "7e705c2d8d4f97a6a2a6cf3d8909a90d70274c89183cfd89d93fffdf372e43db",
+    bytes: 12380,
+  },
+  {
+    id: "heat-strengthened-glass",
+    label: "Heat-strengthened glass",
+    category: "materials",
+    tags: ["annealed", "glass", "glassflow-extension", "heat-strengthened"],
+    aliases: [],
+    component: "HeatStrengthenedGlass",
+    selector: "gg-heat-strengthened-glass",
+    source: "assets/materials/heat-strengthened-glass.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "glass",
+    roles: ["accent", "glass"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "65394641e9bd4edd05313f819c46243f118eb5f9b8295a628c25a295579eccde",
+    bytes: 2834,
   },
   {
     id: "hinged-glass-door",
@@ -486,6 +797,24 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "f3ea80c6e4552603c560eba3410e5560da04885402e40fa50e8957ea083873f5",
     bytes: 6143,
+  },
+  {
+    id: "igu-spacer",
+    label: "IGU spacer bar",
+    category: "materials",
+    tags: ["glassflow-extension", "igu", "insulated", "spacer", "warm-edge"],
+    aliases: [],
+    component: "IguSpacer",
+    selector: "gg-igu-spacer",
+    source: "assets/materials/igu-spacer.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["accent", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "92d5e869aa222d4717fafd996250d9b2efc536af79078a52794156220f09dad4",
+    bytes: 4223,
   },
   {
     id: "insulated-glass",
@@ -542,6 +871,60 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 3563,
   },
   {
+    id: "low-e-glass",
+    label: "Low-E glass",
+    category: "materials",
+    tags: ["coated", "glass", "glassflow-extension", "insulating", "low-e"],
+    aliases: [],
+    component: "LowEGlass",
+    selector: "gg-low-e-glass",
+    source: "assets/materials/low-e-glass.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "glass",
+    roles: ["accent", "glass", "metal"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "60ca204ac72c843e2920f679727fec79f9c3d4f2674a2b8dd1273001f3aaba5e",
+    bytes: 2389,
+  },
+  {
+    id: "low-iron-glass",
+    label: "Low-iron glass",
+    category: "materials",
+    tags: ["glass", "glassflow-extension", "low-iron", "ultra-clear"],
+    aliases: [],
+    component: "LowIronGlass",
+    selector: "gg-low-iron-glass",
+    source: "assets/materials/low-iron-glass.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "glass",
+    roles: ["accent", "glass"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "b5eb7f3b13b0b8804ce461643a319530f7ba98a218da3fead57b4f5d07da58ba",
+    bytes: 1547,
+  },
+  {
+    id: "magnetic-catch",
+    label: "Magnetic catch",
+    category: "hardware",
+    tags: ["catch", "door", "glassflow-extension", "latch", "magnet"],
+    aliases: [],
+    component: "MagneticCatch",
+    selector: "gg-magnetic-catch",
+    source: "assets/hardware/magnetic-catch.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "hardware",
+    roles: ["hardware", "metal", "rubber"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "fe7da716d19d9f48bc4bee244037dea36d392334a62e5f2f288cc4c60c2daf02",
+    bytes: 2424,
+  },
+  {
     id: "measuring-tape",
     label: "Measuring tape",
     category: "tools",
@@ -578,6 +961,48 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 1213,
   },
   {
+    id: "patch-fitting",
+    label: "Patch fitting",
+    category: "hardware",
+    tags: [
+      "fitting",
+      "frameless",
+      "glass-door",
+      "glassflow-extension",
+      "patch",
+    ],
+    aliases: [],
+    component: "PatchFitting",
+    selector: "gg-patch-fitting",
+    source: "assets/hardware/patch-fitting.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["glass", "hardware", "metal"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "5b6e9e37c75322654f8aae343246929afbe63e3ecab57298e408271e6a6ba09b",
+    bytes: 3136,
+  },
+  {
+    id: "patterned-glass",
+    label: "Patterned glass",
+    category: "materials",
+    tags: ["fluted", "glass", "glassflow-extension", "patterned", "privacy"],
+    aliases: [],
+    component: "PatternedGlass",
+    selector: "gg-patterned-glass",
+    source: "assets/materials/patterned-glass.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "glass",
+    roles: ["glass"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "c54fe159b4124ba6e73121ee8920b0a8f06f525326ff871b605977bb14ac0883",
+    bytes: 7510,
+  },
+  {
     id: "polishing-machine",
     label: "Polishing machine",
     category: "equipment",
@@ -594,6 +1019,24 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "22488416ee8367fffa5d85aa0d7834c9028bcccc3222a99366003691a606e78b",
     bytes: 11546,
+  },
+  {
+    id: "reflective-glass",
+    label: "Reflective glass",
+    category: "materials",
+    tags: ["coated", "glass", "glassflow-extension", "reflective", "solar"],
+    aliases: [],
+    component: "ReflectiveGlass",
+    selector: "gg-reflective-glass",
+    source: "assets/materials/reflective-glass.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "glass",
+    roles: ["glass", "metal"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "9a14a74eb0a0bfc9ea7f598e68de7cf3358ee42ced8a3e93bb556fdb4508e5af",
+    bytes: 1896,
   },
   {
     id: "roller",
@@ -628,8 +1071,8 @@ export const manifest: readonly AssetRecord[] = [
     roles: ["rubber"],
     supportsGlassOpacity: false,
     supportsShadow: true,
-    hash: "30aa96c9394b1f788b136bc2ddc417cd3badd2f2eaa9fc16789e3a241f559339",
-    bytes: 5113,
+    hash: "977a630fc7a6cbc053df00131562e3cc36e22eecd8d83d5f8890c81d8d1dd541",
+    bytes: 2869,
   },
   {
     id: "safety-gloves",
@@ -668,6 +1111,30 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 24572,
   },
   {
+    id: "setting-block",
+    label: "Setting block",
+    category: "materials",
+    tags: [
+      "glassflow-extension",
+      "glazing-block",
+      "neoprene",
+      "packer",
+      "setting-block",
+    ],
+    aliases: [],
+    component: "SettingBlock",
+    selector: "gg-setting-block",
+    source: "assets/materials/setting-block.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "rubber",
+    roles: ["hardware", "rubber"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "4dfded994519d9b2abbbd259bf8480ed955e4b27d4dc031294066278542b3cf1",
+    bytes: 2153,
+  },
+  {
     id: "shower-enclosure",
     label: "Shower enclosure",
     category: "components",
@@ -684,6 +1151,30 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "01abc3df662850606130cdf3c8aa980b6ef524e76931fabf1afa2ac4ce0223d7",
     bytes: 6601,
+  },
+  {
+    id: "shower-hinge",
+    label: "Shower hinge",
+    category: "hardware",
+    tags: [
+      "glass-to-glass",
+      "glass-to-wall",
+      "glassflow-extension",
+      "hinge",
+      "shower",
+    ],
+    aliases: [],
+    component: "ShowerHinge",
+    selector: "gg-shower-hinge",
+    source: "assets/hardware/shower-hinge.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "18ac4930ce91d079560dd9d889ed91d2f2cea84f576df5e699baa064659cf525",
+    bytes: 4656,
   },
   {
     id: "silicone",
@@ -794,6 +1285,48 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 4470,
   },
   {
+    id: "spandrel-glass",
+    label: "Spandrel glass",
+    category: "materials",
+    tags: ["facade", "glass", "glassflow-extension", "opaque", "spandrel"],
+    aliases: [],
+    component: "SpandrelGlass",
+    selector: "gg-spandrel-glass",
+    source: "assets/materials/spandrel-glass.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "hardware",
+    roles: ["glass", "hardware"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "2e83c0d62a47dbbc4508e8c240b3399d1ff85a10b2e12e5214ef93fa0585708d",
+    bytes: 1713,
+  },
+  {
+    id: "spider-fitting",
+    label: "Spider fitting",
+    category: "hardware",
+    tags: [
+      "facade",
+      "fitting",
+      "glassflow-extension",
+      "point-fixing",
+      "spider",
+    ],
+    aliases: [],
+    component: "SpiderFitting",
+    selector: "gg-spider-fitting",
+    source: "assets/hardware/spider-fitting.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "eda72d2f28c97d3a85ea6d40bf1515d97cedd02c9bd94bf606bcdb93ea076ddc",
+    bytes: 4816,
+  },
+  {
     id: "spirit-level",
     label: "Spirit level",
     category: "tools",
@@ -866,6 +1399,30 @@ export const manifest: readonly AssetRecord[] = [
     bytes: 13667,
   },
   {
+    id: "tape-roll",
+    label: "Tape roll",
+    category: "materials",
+    tags: [
+      "adhesive",
+      "glassflow-extension",
+      "glazing-tape",
+      "masking-tape",
+      "tape",
+    ],
+    aliases: [],
+    component: "TapeRoll",
+    selector: "gg-tape-roll",
+    source: "assets/materials/tape-roll.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "accent",
+    roles: ["accent", "hardware"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "29191eb526dabab7a73841464f3b8ea9c5bb9e389d6a4962cc4d2f66c0d746bc",
+    bytes: 3900,
+  },
+  {
     id: "tempered-glass",
     label: "Tempered glass",
     category: "materials",
@@ -877,11 +1434,11 @@ export const manifest: readonly AssetRecord[] = [
     viewBox: [0, 0, 256, 256],
     styleVersion: 1,
     primaryRole: "glass",
-    roles: ["accent", "glass", "metal"],
+    roles: ["glass", "metal"],
     supportsGlassOpacity: true,
     supportsShadow: true,
-    hash: "afecad47c7033f05825e42d28b5d1b36f2979bc8b65e39884dd6585600f292b7",
-    bytes: 1814,
+    hash: "eec8a21d1517e9d2a91abb6ba3f5a32559ddd476cb7862dd42007d62245f5dde",
+    bytes: 1466,
   },
   {
     id: "tinted-glass",
@@ -954,6 +1511,66 @@ export const manifest: readonly AssetRecord[] = [
     supportsShadow: true,
     hash: "86cb2d01e8e21c72f8de330c4ca6fed873a440a3a08dc49ad8b8bb450c4e75f2",
     bytes: 13963,
+  },
+  {
+    id: "window-stay",
+    label: "Window stay",
+    category: "hardware",
+    tags: [
+      "friction-stay",
+      "glassflow-extension",
+      "restrictor",
+      "stay",
+      "window",
+    ],
+    aliases: [],
+    component: "WindowStay",
+    selector: "gg-window-stay",
+    source: "assets/hardware/window-stay.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "metal",
+    roles: ["hardware", "metal"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "4a76231a342efa8542435907f29a7a9360a8b41c80c259404edf6baf3a9bd449",
+    bytes: 2755,
+  },
+  {
+    id: "wired-glass",
+    label: "Wired glass",
+    category: "materials",
+    tags: ["fire-rated", "glass", "glassflow-extension", "safety", "wired"],
+    aliases: [],
+    component: "WiredGlass",
+    selector: "gg-wired-glass",
+    source: "assets/materials/wired-glass.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "glass",
+    roles: ["glass", "metal"],
+    supportsGlassOpacity: true,
+    supportsShadow: true,
+    hash: "4dc25e83eed2ccab62059b09403674d7bd1661b7fc60c9382617722c1f173299",
+    bytes: 7222,
+  },
+  {
+    id: "wool-pile",
+    label: "Wool pile weatherstrip",
+    category: "materials",
+    tags: ["brush", "glassflow-extension", "pile", "seal", "weatherstrip"],
+    aliases: [],
+    component: "WoolPile",
+    selector: "gg-wool-pile",
+    source: "assets/materials/wool-pile.svg",
+    viewBox: [0, 0, 256, 256],
+    styleVersion: 1,
+    primaryRole: "rubber",
+    roles: ["hardware", "metal", "rubber"],
+    supportsGlassOpacity: false,
+    supportsShadow: true,
+    hash: "047411719e3ea3e879d3f18f8533e52259797f20eb69501e4e1e403274d5c5ac",
+    bytes: 45124,
   },
 ];
 export const aliases: Readonly<Record<string, string>> = {};

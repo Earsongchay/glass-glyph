@@ -6,65 +6,115 @@ export const loaders: Record<string, () => Promise<Type<GlyphBase>>> = {
     import("./aluminum-profile").then((m) => m.GgAluminumProfileComponent),
   "awning-window": () =>
     import("./awning-window").then((m) => m.GgAwningWindowComponent),
+  "backer-rod": () =>
+    import("./backer-rod").then((m) => m.GgBackerRodComponent),
+  "blind-rivet": () =>
+    import("./blind-rivet").then((m) => m.GgBlindRivetComponent),
   bracket: () => import("./bracket").then((m) => m.GgBracketComponent),
   caliper: () => import("./caliper").then((m) => m.GgCaliperComponent),
   "casement-window": () =>
     import("./casement-window").then((m) => m.GgCasementWindowComponent),
+  "ceramic-frit-glass": () =>
+    import("./ceramic-frit-glass").then((m) => m.GgCeramicFritGlassComponent),
   "clear-glass": () =>
     import("./clear-glass").then((m) => m.GgClearGlassComponent),
   "corner-connector": () =>
     import("./corner-connector").then((m) => m.GgCornerConnectorComponent),
   "cutting-table": () =>
     import("./cutting-table").then((m) => m.GgCuttingTableComponent),
+  "cutting-wheel": () =>
+    import("./cutting-wheel").then((m) => m.GgCuttingWheelComponent),
+  "door-closer": () =>
+    import("./door-closer").then((m) => m.GgDoorCloserComponent),
   "door-handle": () =>
     import("./door-handle").then((m) => m.GgDoorHandleComponent),
   "door-hinge": () =>
     import("./door-hinge").then((m) => m.GgDoorHingeComponent),
+  "door-stopper": () =>
+    import("./door-stopper").then((m) => m.GgDoorStopperComponent),
   drill: () => import("./drill").then((m) => m.GgDrillComponent),
   "fish-tank": () => import("./fish-tank").then((m) => m.GgFishTankComponent),
   "fixed-window": () =>
     import("./fixed-window").then((m) => m.GgFixedWindowComponent),
   "floor-spring": () =>
     import("./floor-spring").then((m) => m.GgFloorSpringComponent),
+  "flyscreen-corner-key": () =>
+    import("./flyscreen-corner-key").then(
+      (m) => m.GgFlyscreenCornerKeyComponent,
+    ),
   "folding-door": () =>
     import("./folding-door").then((m) => m.GgFoldingDoorComponent),
+  "frame-anchor": () =>
+    import("./frame-anchor").then((m) => m.GgFrameAnchorComponent),
   "frosted-glass": () =>
     import("./frosted-glass").then((m) => m.GgFrostedGlassComponent),
+  "glass-channel": () =>
+    import("./glass-channel").then((m) => m.GgGlassChannelComponent),
   "glass-clamp": () =>
     import("./glass-clamp").then((m) => m.GgGlassClampComponent),
+  "glass-cleaner": () =>
+    import("./glass-cleaner").then((m) => m.GgGlassCleanerComponent),
   "glass-cutter": () =>
     import("./glass-cutter").then((m) => m.GgGlassCutterComponent),
+  "glass-drill-bit": () =>
+    import("./glass-drill-bit").then((m) => m.GgGlassDrillBitComponent),
   "glass-nippers": () =>
     import("./glass-nippers").then((m) => m.GgGlassNippersComponent),
   "glass-partition": () =>
     import("./glass-partition").then((m) => m.GgGlassPartitionComponent),
+  "glass-pivot": () =>
+    import("./glass-pivot").then((m) => m.GgGlassPivotComponent),
   "glass-railing": () =>
     import("./glass-railing").then((m) => m.GgGlassRailingComponent),
   "glass-running-pliers": () =>
     import("./glass-running-pliers").then(
       (m) => m.GgGlassRunningPliersComponent,
     ),
+  "glass-standoff": () =>
+    import("./glass-standoff").then((m) => m.GgGlassStandoffComponent),
   grinder: () => import("./grinder").then((m) => m.GgGrinderComponent),
+  "heat-strengthened-glass": () =>
+    import("./heat-strengthened-glass").then(
+      (m) => m.GgHeatStrengthenedGlassComponent,
+    ),
   "hinged-glass-door": () =>
     import("./hinged-glass-door").then((m) => m.GgHingedGlassDoorComponent),
+  "igu-spacer": () =>
+    import("./igu-spacer").then((m) => m.GgIguSpacerComponent),
   "insulated-glass": () =>
     import("./insulated-glass").then((m) => m.GgInsulatedGlassComponent),
   "laminated-glass": () =>
     import("./laminated-glass").then((m) => m.GgLaminatedGlassComponent),
   lock: () => import("./lock").then((m) => m.GgLockComponent),
+  "low-e-glass": () =>
+    import("./low-e-glass").then((m) => m.GgLowEGlassComponent),
+  "low-iron-glass": () =>
+    import("./low-iron-glass").then((m) => m.GgLowIronGlassComponent),
+  "magnetic-catch": () =>
+    import("./magnetic-catch").then((m) => m.GgMagneticCatchComponent),
   "measuring-tape": () =>
     import("./measuring-tape").then((m) => m.GgMeasuringTapeComponent),
   mirror: () => import("./mirror").then((m) => m.GgMirrorComponent),
+  "patch-fitting": () =>
+    import("./patch-fitting").then((m) => m.GgPatchFittingComponent),
+  "patterned-glass": () =>
+    import("./patterned-glass").then((m) => m.GgPatternedGlassComponent),
   "polishing-machine": () =>
     import("./polishing-machine").then((m) => m.GgPolishingMachineComponent),
+  "reflective-glass": () =>
+    import("./reflective-glass").then((m) => m.GgReflectiveGlassComponent),
   roller: () => import("./roller").then((m) => m.GgRollerComponent),
   "rubber-seal": () =>
     import("./rubber-seal").then((m) => m.GgRubberSealComponent),
   "safety-gloves": () =>
     import("./safety-gloves").then((m) => m.GgSafetyGlovesComponent),
   screw: () => import("./screw").then((m) => m.GgScrewComponent),
+  "setting-block": () =>
+    import("./setting-block").then((m) => m.GgSettingBlockComponent),
   "shower-enclosure": () =>
     import("./shower-enclosure").then((m) => m.GgShowerEnclosureComponent),
+  "shower-hinge": () =>
+    import("./shower-hinge").then((m) => m.GgShowerHingeComponent),
   silicone: () => import("./silicone").then((m) => m.GgSiliconeComponent),
   "silicone-gun": () =>
     import("./silicone-gun").then((m) => m.GgSiliconeGunComponent),
@@ -75,6 +125,10 @@ export const loaders: Record<string, () => Promise<Type<GlyphBase>>> = {
     import("./sliding-track").then((m) => m.GgSlidingTrackComponent),
   "sliding-window": () =>
     import("./sliding-window").then((m) => m.GgSlidingWindowComponent),
+  "spandrel-glass": () =>
+    import("./spandrel-glass").then((m) => m.GgSpandrelGlassComponent),
+  "spider-fitting": () =>
+    import("./spider-fitting").then((m) => m.GgSpiderFittingComponent),
   "spirit-level": () =>
     import("./spirit-level").then((m) => m.GgSpiritLevelComponent),
   "storage-rack": () =>
@@ -83,6 +137,7 @@ export const loaders: Record<string, () => Promise<Type<GlyphBase>>> = {
     import("./straight-edge").then((m) => m.GgStraightEdgeComponent),
   "suction-lifter": () =>
     import("./suction-lifter").then((m) => m.GgSuctionLifterComponent),
+  "tape-roll": () => import("./tape-roll").then((m) => m.GgTapeRollComponent),
   "tempered-glass": () =>
     import("./tempered-glass").then((m) => m.GgTemperedGlassComponent),
   "tinted-glass": () =>
@@ -93,5 +148,10 @@ export const loaders: Record<string, () => Promise<Type<GlyphBase>>> = {
     import("./vacuum-lifter").then((m) => m.GgVacuumLifterComponent),
   "washing-machine": () =>
     import("./washing-machine").then((m) => m.GgWashingMachineComponent),
+  "window-stay": () =>
+    import("./window-stay").then((m) => m.GgWindowStayComponent),
+  "wired-glass": () =>
+    import("./wired-glass").then((m) => m.GgWiredGlassComponent),
+  "wool-pile": () => import("./wool-pile").then((m) => m.GgWoolPileComponent),
 };
 export const aliases: Readonly<Record<string, string>> = {};
